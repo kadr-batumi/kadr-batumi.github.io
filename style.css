@@ -27,3 +27,6 @@ header{position:sticky;top:0;z-index:50;background:#f8f0e3f5;backdrop-filter:blu
 
 /* v0.14: catalog filters scroll with content */
 #filters{position:static;top:auto;z-index:auto}
+
+/* v0.19 basket badge */
+.site-header .basket-icon{position:relative;overflow:visible}.site-header .basket-icon #basket-link:not([hidden]){display:grid;place-items:center;position:absolute;top:-5px;right:-5px;min-width:18px;height:18px;padding:0 4px;box-sizing:border-box;border-radius:999px;background:var(--ink);color:#fff9ef;border:1px solid var(--paper);font:600 10px/1 system-ui;pointer-events:none}.site-header .basket-icon #basket-link[hidden]{display:none}
