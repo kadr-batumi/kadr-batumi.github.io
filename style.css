@@ -50,3 +50,5 @@ header{position:sticky;top:0;z-index:50;background:#f8f0e3f5;backdrop-filter:blu
 
 /* Prevent accidental double-tap zoom on touch controls; retain pinch zoom. */
 button, a, input, select, textarea, summary, .qty-controls { touch-action: manipulation; }
+
+@media(max-width:899px){.site-header .mobile-menu nav{width:190px;padding:8px;gap:0}.site-header .mobile-menu nav>a{justify-content:flex-start;text-align:left;gap:10px;padding:10px 12px}.site-header .mobile-menu nav>a[aria-current="page"]{background:#eee3d2;border-radius:9px;font-weight:600}.mobile-menu nav>a svg{width:19px;height:19px;flex:none}.site-header .mobile-menu .mobile-social{display:flex;justify-content:space-evenly;border-top:1px solid var(--line);margin-top:5px;padding-top:5px}.site-header .mobile-menu .mobile-social a{width:44px;min-height:44px;padding:0;display:flex;align-items:center;justify-content:center}.mobile-social svg{width:22px;height:22px}.mobile-menu .menu-close{display:none!important}.mobile-menu[open] .menu-close{display:block!important}.mobile-menu[open] .menu-open{display:none!important}}
