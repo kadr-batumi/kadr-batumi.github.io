@@ -1,4 +1,5 @@
 const products=[
+{"id":"NYFRAME","cat":"photo","name":"Праздничное фото в рамке А4","desc":"Дизайн, печать и рамка","unit":"шт.","tiers":[[1,2000]]},
   {
     "id": "PH10",
     "cat": "photo",
