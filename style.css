@@ -52,3 +52,9 @@ header{position:sticky;top:0;z-index:50;background:#f8f0e3f5;backdrop-filter:blu
 button, a, input, select, textarea, summary, .qty-controls { touch-action: manipulation; }
 
 @media(max-width:899px){.site-header .mobile-menu nav{width:190px;padding:8px;gap:0}.site-header .mobile-menu nav>a{justify-content:flex-start;text-align:left;gap:10px;padding:10px 12px}.site-header .mobile-menu nav>a[aria-current="page"]{background:#eee3d2;border-radius:9px;font-weight:600}.mobile-menu nav>a svg{width:19px;height:19px;flex:none}.site-header .mobile-menu .mobile-social{display:flex;justify-content:space-evenly;border-top:1px solid var(--line);margin-top:5px;padding-top:5px}.site-header .mobile-menu .mobile-social a{width:44px;min-height:44px;padding:0;display:flex;align-items:center;justify-content:center}.mobile-social svg{width:22px;height:22px}.mobile-menu .menu-close{display:none!important}.mobile-menu[open] .menu-close{display:block!important}.mobile-menu[open] .menu-open{display:none!important}}
+
+/* Language dropdown must not inherit header navigation grid. */
+html body header .lang-menu>nav{display:flex!important;flex-direction:column!important;flex-wrap:nowrap!important;align-items:stretch!important;justify-content:flex-start!important;gap:2px!important;grid-template-columns:none!important;width:max-content!important;min-width:156px!important;max-width:calc(100vw - 24px);box-sizing:border-box;z-index:1100!important}
+html body header .lang-menu:not([open])>nav{display:none!important}
+html body header .lang-menu>nav>a{display:block!important;flex:none!important;width:100%!important;box-sizing:border-box;text-align:left!important;padding:10px 12px!important;line-height:1.4!important;white-space:nowrap!important;text-decoration:none!important;font-size:13px!important;border-radius:6px}
+html body header .lang-menu>nav>a:hover,html body header .lang-menu>nav>a[aria-current]{background:#ede2d2}
