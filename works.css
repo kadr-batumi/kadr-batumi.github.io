@@ -14,3 +14,11 @@
 .works-lightbox button{position:absolute;right:12px;top:12px;min-width:44px;min-height:44px;padding:0;border-radius:50%;background:#fcf7ed;color:#521c20;font-size:26px;line-height:1;border:1px solid #cdbba5}
 @media(max-width:899px){.works-home{margin:28px 0;padding-top:20px}.works-viewport{--work-gap:10px;--work-size:calc((100% - 2 * var(--work-gap))/2.5)}}
 @media(prefers-reduced-motion:reduce){.works-viewport{scroll-behavior:auto}}
+
+/* Continuous gallery: custom horizontal drag, native vertical page scroll. */
+.works-viewport{touch-action:pan-y pinch-zoom;scroll-behavior:auto;overflow-x:hidden;cursor:grab}
+.works-viewport,.works-viewport *{-webkit-user-select:none;user-select:none;-webkit-touch-callout:none;-webkit-tap-highlight-color:transparent}
+.works-tile{cursor:grab;touch-action:pan-y pinch-zoom}
+.works-tile img{pointer-events:none;-webkit-user-drag:none;user-select:none}
+.works-viewport.is-dragging,.works-viewport.is-dragging *{cursor:grabbing}
+@media(prefers-reduced-motion:reduce){.works-viewport{overflow-x:auto}}

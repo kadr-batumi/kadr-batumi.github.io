@@ -27,3 +27,5 @@ Site: https://kadr-batumi.github.io/
 
 ## Homepage portfolio
 - Keep the localized Our work section after Our services and before Get in touch on all three homepages. Shared files: `works.css`, `works.js`, and `assets/works/manifest.json`. Add only approved real work photos to `assets/works/`; manifest entries use {"src":"/assets/works/name.webp","alt":{"ru":"…","en":"…","ka":"…"}}. Prefer optimized square WebP images. Never present catalog mockups or generated images as completed client work. Keep the section hidden when the manifest is empty; preserve mobile swipe, desktop autoplay left to right, reduced-motion support and accessible image viewing. Update the manifest request version when adding images if needed.
+
+- Portfolio autoplay runs continuously left to right at 25 CSS px/sec, pauses only during direct pointer interaction, image viewing, offscreen/background state or reduced-motion preference; resumes immediately after release. Drag must not select text, trigger native image dragging or open the lightbox accidentally.
