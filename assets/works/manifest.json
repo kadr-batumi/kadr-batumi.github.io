@@ -1,1 +1,26 @@
-[]
+[
+  {
+    "src": "/assets/works/ninias-wine-labels.jpeg",
+    "alt": {
+      "ru": "Винные этикетки Ninia’s Garden",
+      "en": "Ninia’s Garden wine labels",
+      "ka": "Ninia’s Garden-ის ღვინის ეტიკეტები"
+    }
+  },
+  {
+    "src": "/assets/works/ktkv-stickers.jpeg",
+    "alt": {
+      "ru": "Стикеры KTKV",
+      "en": "KTKV stickers",
+      "ka": "KTKV-ის სტიკერები"
+    }
+  },
+  {
+    "src": "/assets/works/darius-gift-certificate.jpeg",
+    "alt": {
+      "ru": "Подарочный сертификат Darius Massage",
+      "en": "Darius Massage gift certificate",
+      "ka": "Darius Massage-ის სასაჩუქრე სერტიფიკატი"
+    }
+  }
+]
