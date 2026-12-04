@@ -14,3 +14,18 @@ body>footer.kadr-footer .footer-bottom a{color:inherit;text-decoration:none}
 body>footer.kadr-footer .footer-bottom a[aria-current="page"]{font-weight:700;color:var(--ink)}
 body.basket-embedded>footer.kadr-footer{display:none!important}
 @media(max-width:899px){body>footer.kadr-footer{grid-template-columns:minmax(0,1fr)!important;gap:0!important;padding:24px 16px calc(24px + env(safe-area-inset-bottom))!important}body>footer.kadr-footer .footer-brand{padding-bottom:22px}body>footer.kadr-footer details{border-top:1px solid #cbb8a4;padding:14px 0}body>footer.kadr-footer summary{display:flex;justify-content:space-between;align-items:center;cursor:pointer;min-height:24px}body>footer.kadr-footer summary::after{content:"";width:7px;height:7px;border-right:1.5px solid currentColor;border-bottom:1.5px solid currentColor;transform:rotate(45deg);margin-right:5px}body>footer.kadr-footer details[open] summary::after{transform:rotate(225deg)}body>footer.kadr-footer .footer-links{gap:12px;margin-top:12px}body>footer.kadr-footer .footer-bottom{padding-top:16px}}
+
+/* Align the visible mark, compensating for the transparent logo canvas. */
+body>footer.kadr-footer .footer-brand img{margin-inline-start:-20px}
+@media(max-width:899px){
+ body>footer.kadr-footer .footer-brand{padding-bottom:20px;gap:8px}
+ body>footer.kadr-footer details.footer-section{border:1px solid #cdbba5;border-radius:14px;background:rgba(252,248,239,.68);padding:0;margin:0 0 10px;overflow:hidden}
+ body>footer.kadr-footer summary{min-height:52px;box-sizing:border-box;padding:10px 13px 10px 16px;gap:12px;font-weight:600}
+ body>footer.kadr-footer summary::after{content:"";box-sizing:border-box;width:30px;height:30px;flex:0 0 30px;border:1px solid #cdbba5;border-radius:9px;background:#f5eddf url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='m4 6 4 4 4-4' fill='none' stroke='%23521c20' stroke-width='1.5' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center/16px no-repeat;transform:none;margin:0;transition:transform .18s ease}
+ body>footer.kadr-footer details[open] summary::after{transform:rotate(180deg)}
+ body>footer.kadr-footer details[open] summary{background:#eee1d1}
+ body>footer.kadr-footer .footer-links{margin:0;padding:14px 16px 16px;border-top:1px solid #dfceba;gap:14px}
+ body>footer.kadr-footer .footer-links a,body>footer.kadr-footer .footer-links button{line-height:1.55}
+ body>footer.kadr-footer .footer-bottom{margin-top:10px}
+ @media(prefers-reduced-motion:reduce){body>footer.kadr-footer summary::after{transition:none}}
+}
