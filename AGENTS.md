@@ -24,3 +24,6 @@ Site: https://kadr-batumi.github.io/
 
 ## Shared service landing order sequence (mandatory)
 - Use the document printing landing as the reference for all future service landing pages in RU/EN/KA. Reuse `landing-desktop.css` and its `.lp-order / .lp-steps / .lp-step` rules: three equal-width, equal-height cards with number (01, 02, 03), title and description stacked and left-aligned, and centered connectors on desktop. No SVG icons or pictograms in these cards. Keep localized concise text and the established mobile layout. Do not duplicate desktop styles or introduce inconsistent local layouts. Update the shared stylesheet cache version on all consuming pages when changed.
+
+## Homepage portfolio
+- Keep the localized Our work section after Our services and before Get in touch on all three homepages. Shared files: `works.css`, `works.js`, and `assets/works/manifest.json`. Add only approved real work photos to `assets/works/`; manifest entries use {"src":"/assets/works/name.webp","alt":{"ru":"…","en":"…","ka":"…"}}. Prefer optimized square WebP images. Never present catalog mockups or generated images as completed client work. Keep the section hidden when the manifest is empty; preserve mobile swipe, desktop autoplay left to right, reduced-motion support and accessible image viewing. Update the manifest request version when adding images if needed.
