@@ -50,3 +50,19 @@
  .lp-steps .lp-step{padding:16px 12px;gap:8px}
  .lp-step-number{width:30px;height:30px;flex-basis:30px}
 }
+
+/* Shared desktop ordering sequence: equal cards, icon + step number, aligned copy. */
+@media(min-width:900px){
+ .landing>.lp-order{padding-top:28px}
+ .lp-order h2{margin-bottom:20px}
+ .lp-order .lp-steps{grid-template-columns:repeat(3,minmax(0,1fr));gap:32px;align-items:stretch}
+ .lp-order .lp-steps .lp-step{display:grid;grid-template-columns:minmax(0,1fr) auto;grid-template-rows:44px 1fr;align-items:start;column-gap:12px;row-gap:16px;padding:22px;min-height:172px;border-radius:16px;background:#fcf7ed}
+ .lp-order .lp-step-icon{display:grid!important;grid-column:1;grid-row:1;width:44px;height:44px;background:#ede2d2;color:#521c20;border-radius:12px}
+ .lp-order .lp-step-icon svg{width:24px;height:24px}
+ .lp-order .lp-step-number{grid-column:2;grid-row:1;align-self:center;display:block;width:auto;height:auto;background:none;color:#80675b;font-size:13px;letter-spacing:.08em}
+ .lp-order .lp-step-copy{grid-column:1/-1;grid-row:2;display:grid;grid-template-rows:minmax(2.8em,auto) auto;align-content:start;gap:5px}
+ .lp-order .lp-step-copy b{font-size:16px;line-height:1.4}
+ .lp-order .lp-step-copy p{font-size:14px;line-height:1.55;margin:0}
+ .lp-order .lp-step:not(:last-child):after{content:'→';right:-33px;width:32px;height:32px;font-size:20px;color:#92765b}
+}
+@media(min-width:900px) and (max-width:1050px){.lp-order .lp-steps .lp-step{padding:16px;min-height:172px}.lp-order .lp-step-copy b{font-size:15px}}
