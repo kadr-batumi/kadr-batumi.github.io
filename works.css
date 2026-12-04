@@ -22,3 +22,10 @@
 .works-tile img{pointer-events:none;-webkit-user-drag:none;user-select:none}
 .works-viewport.is-dragging,.works-viewport.is-dragging *{cursor:grabbing}
 @media(prefers-reduced-motion:reduce){.works-viewport{overflow-x:auto}}
+
+/* Precisely centered close mark; no pointer-focus halo or hover fill. */
+.works-lightbox button{box-sizing:border-box;display:grid;place-items:center;width:44px;height:44px;min-width:44px;min-height:44px;padding:0!important;margin:0;position:absolute;right:12px;top:12px;border-radius:50%;background:#fcf7ed!important;color:#521c20!important;border:1px solid #cdbba5;box-shadow:none!important;transform:none!important;opacity:1;transition:none;-webkit-tap-highlight-color:transparent;line-height:1}
+.works-lightbox button:hover,.works-lightbox button:active,.works-lightbox button:focus{background:#fcf7ed!important;box-shadow:none!important;outline:none}
+.works-lightbox button:focus-visible{outline:2px solid #521c20;outline-offset:3px}
+.works-lightbox button::before,.works-lightbox button::after{content:"";position:absolute;left:50%;top:50%;width:15px;height:1.5px;border-radius:2px;background:currentColor;pointer-events:none;transform:translate(-50%,-50%) rotate(45deg)}
+.works-lightbox button::after{transform:translate(-50%,-50%) rotate(-45deg)}
