@@ -58,3 +58,5 @@ html body header .lang-menu>nav{display:flex!important;flex-direction:column!imp
 html body header .lang-menu:not([open])>nav{display:none!important}
 html body header .lang-menu>nav>a{display:block!important;flex:none!important;width:100%!important;box-sizing:border-box;text-align:left!important;padding:10px 12px!important;line-height:1.4!important;white-space:nowrap!important;text-decoration:none!important;font-size:13px!important;border-radius:6px}
 html body header .lang-menu>nav>a:hover,html body header .lang-menu>nav>a[aria-current]{background:#ede2d2}
+
+html body header .lang-menu>summary{display:flex;align-items:center;justify-content:center;gap:7px;line-height:1.2}html body header .lang-menu>summary>span{font-size:0;display:block;width:6px;height:6px;border-right:1.5px solid currentColor;border-bottom:1.5px solid currentColor;transform:rotate(45deg);margin-top:-3px;flex:none}
