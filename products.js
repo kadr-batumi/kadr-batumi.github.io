@@ -630,3 +630,6 @@ const products=[
   }
 ];
 const groups=[["Печать",[["photo","Фотопечать"],["strips","Фотополоски"],["docs","Документы"],["stickers","Стикеры"],["cards","Визитки"],["poly","Полиграфия"]]],["Дизайн",[["DP","Дизайн для печати"],["brand","Брендинг"],["digital","Цифровой дизайн"]]],["Разработка",[["web","Сайты"],["apps","Приложения и системы"],["qr","QR-меню"],["support","Поддержка"]]]];
+
+const kadrWebOfferActive=(()=>{const parts=new Intl.DateTimeFormat('en-CA',{timeZone:'Asia/Tbilisi',year:'numeric',month:'2-digit',day:'2-digit'}).formatToParts(new Date());const get=t=>parts.find(p=>p.type===t).value;const d=get('year')+'-'+get('month')+'-'+get('day');return d>='2026-12-04'&&d<='2026-12-31'})();
+if(kadrWebOfferActive)for(const p of products){if(["S12","S13","S14","S18","S19","S20"].includes(p.id)){p.originalTiers=p.tiers.map(t=>t.slice());p.tiers=p.tiers.map(([q,c])=>[q,Math.round(c*.8)]);}}
