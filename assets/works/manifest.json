@@ -22,5 +22,29 @@
       "en": "Darius Massage gift certificate",
       "ka": "Darius Massage-ის სასაჩუქრე სერტიფიკატი"
     }
+  },
+  {
+    "src": "/assets/works/amedeo-qr-card.jpeg",
+    "alt": {
+      "ru": "QR-карточка ресторана AMEDEO",
+      "en": "AMEDEO restaurant QR card",
+      "ka": "რესტორან AMEDEO-ს QR ბარათი"
+    }
+  },
+  {
+    "src": "/assets/works/amedeo-gift-certificates.jpeg",
+    "alt": {
+      "ru": "Подарочные сертификаты AMEDEO",
+      "en": "AMEDEO gift certificates",
+      "ka": "AMEDEO-ს სასაჩუქრე სერტიფიკატები"
+    }
+  },
+  {
+    "src": "/assets/works/printed-illustrated-portrait.jpeg",
+    "alt": {
+      "ru": "Печать художественного портрета",
+      "en": "Printed illustrated portrait",
+      "ka": "ილუსტრირებული პორტრეტის ბეჭდვა"
+    }
   }
 ]
