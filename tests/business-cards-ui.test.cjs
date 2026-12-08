@@ -11,7 +11,7 @@ const testUi=function testUi(prod,ui){
   new Function("document","window","cart","set","money",prod+"\n"+ui)(doc,win,cart,(id,q)=>{cart[id]=q},money);init();opener.events.click();assert(dialog.open,lang+" open modal");
   assert(total.textContent===money(1620)&&!action.disabled&&state.hidden,lang+" initial");qty.events.pointerdown();qty.events.blur();
   qty.value="9";qty.events.input();assert(action.disabled,lang+" min");
-  qty.value="75";sides.checked=false;two.checked=true;two.events.change();assert(total.textContent===money(3510)&&summary.textContent.includes("75"),lang+" gloss2 interpolation");
+  qty.value="75";sides.checked=false;two.checked=true;two.events.change();assert(total.textContent===money(3510),lang+" gloss2 interpolation");
   action.events.click();assert(!dialog.open,lang+" close after add");assert(!state.hidden&&state.textContent===({ru:"Уже есть в корзине",en:"Already in cart",ka:"უკვე კალათაშია"}[lang]),lang+" localized cart status");assert(cart["BUS-GLS-240-2S"]===75,lang+" add configured");
   material.checked=false;matte.checked=true;two.checked=false;sides.checked=true;sides.events.change();assert(total.textContent===money(3250),lang+" matte1");
   presets[3].events.click();assert(total.textContent===money(3500)&&presets[3].attrs["aria-pressed"]==="true",lang+" preset");

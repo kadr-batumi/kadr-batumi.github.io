@@ -30,8 +30,8 @@ html.bc-modal-open{overflow:hidden;scrollbar-gutter:stable}
 .bc-presets{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:5px}
 .bc-dialog .bc-presets button{min-width:0;min-height:40px;padding:5px 2px;margin:0;background:#f0e6d6;color:#521c20;border:1px solid #cdbba5;border-radius:9px;font-size:13px;box-shadow:none}
 .bc-dialog .bc-presets button[aria-pressed=true]{background:#521c20;color:#fffaf2;border-color:#521c20}
-.bc-result{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:4px 10px;padding:10px 12px;border-radius:10px;background:#f0e6d6}
-.bc-result span{font-size:12px;color:#80675b}.bc-result output{font-weight:700;font-size:22px;overflow-wrap:anywhere}.bc-result small{flex-basis:100%}
+.bc-result{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:56px;box-sizing:border-box;padding:10px 12px;border-radius:10px;background:#f0e6d6}
+.bc-result span{font-size:13px;line-height:1.35;color:#80675b;min-width:0;overflow-wrap:anywhere}.bc-result output{font-weight:700;font-size:22px;line-height:1.25;text-align:right;min-width:0;max-width:65%;overflow-wrap:anywhere;font-variant-numeric:tabular-nums}
 .bc-dialog [data-bc-add]{width:100%;min-height:44px;margin:0}
 .bc-config button:disabled,.bc-cartline button:disabled,#order:disabled{opacity:.55;cursor:not-allowed}
 @media(max-width:480px){.bc-dialog{padding:14px;max-height:calc(100dvh - 16px - env(safe-area-inset-top) - env(safe-area-inset-bottom))}}
