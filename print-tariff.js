@@ -1,6 +1,6 @@
 /* D-024. Monetary values are thousandths of GEL; category coefficient, reserve, retained cost fraction and coverage are integer percentages. Material tuples: [sheet width mm, sheet height mm, cost per sheet, max calculation sides, stock status (true/false/null unknown), confirmed front-side print test]. A tested front with unknown stock is a provisional estimate; all other unverified methods are disabled in the client. */
 const KadrPrintTariff={
-  "version": "D-026-2026-12-09",
+  "version": "D-027-2026-12-09",
   "materials": {
     "A4-GL135": [
       210,
@@ -88,6 +88,8 @@ const KadrPrintTariff={
   "fill": 110,
   "cutMin": 3000,
   "cutLabor": 0,
+  "cutSetup": 2000,
+  "cutLineRates": {"A4-GL120DS":80,"A4-GL135":80,"A4P":100,"A4HEAVY":100,"A4-MAT200":100,"CARD-300":120},
   "cutBase": 0.10,
   "cutStep": 0.05,
   "cutCap": 0.40,
