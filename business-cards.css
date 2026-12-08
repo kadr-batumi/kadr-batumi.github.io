@@ -38,3 +38,14 @@ html.bc-modal-open{overflow:hidden;scrollbar-gutter:stable}
 
 /* Keep the ordinary input border on pointer focus; retain keyboard focus indication. */
 .bc-dialog [data-bc-qty]:focus.bc-pointer-focus,.bc-dialog [data-bc-qty]:focus:not(:focus-visible){outline:none!important;box-shadow:none!important;border-color:#cdbba5!important}
+
+/* Initial focus is a static dialog heading, never a visibly outlined control. */
+.bc-dialog .bc-dialog-head h2[tabindex="-1"]:focus{outline:none!important;box-shadow:none!important}
+.bc-dialog .bc-state:not([hidden]){display:flex;align-items:center;gap:7px;color:#32663d;font-weight:600;min-width:0;overflow-wrap:anywhere}
+.bc-dialog .bc-state:not([hidden])::before{content:"";display:block;flex:0 0 7px;width:7px;height:12px;border:solid #32663d;border-width:0 2px 2px 0;transform:rotate(45deg);margin:0 3px 3px 2px}
+.bc-dialog-head h2{min-width:0;overflow-wrap:anywhere}
+.bc-options label{min-width:0;overflow-wrap:anywhere}
+.bc-options label span{min-width:0}
+.bc-dialog [data-bc-add]{white-space:normal;overflow-wrap:anywhere}
+.bc-dialog{max-height:calc(100vh - 24px);max-height:calc(100dvh - 24px)}
+@media(max-width:480px){.bc-dialog{max-height:calc(100dvh - 16px - env(safe-area-inset-top) - env(safe-area-inset-bottom))}}
