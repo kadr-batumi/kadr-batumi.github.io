@@ -49,3 +49,9 @@ html.bc-modal-open{overflow:hidden;scrollbar-gutter:stable}
 .bc-dialog [data-bc-add]{white-space:normal;overflow-wrap:anywhere}
 .bc-dialog{max-height:calc(100vh - 24px);max-height:calc(100dvh - 24px)}
 @media(max-width:480px){.bc-dialog{max-height:calc(100dvh - 16px - env(safe-area-inset-top) - env(safe-area-inset-bottom))}}
+
+/* Desktop number inputs must not reserve space for redundant native steppers. */
+@media(min-width:900px), (hover:hover) and (pointer:fine){
+ #basket .bc-cartline .bc-qty input[type=number]{appearance:textfield;-moz-appearance:textfield;box-sizing:border-box;width:72px;min-width:72px;flex:0 0 72px;padding-inline:4px;font-variant-numeric:tabular-nums}
+ #basket .bc-cartline .bc-qty input[type=number]::-webkit-inner-spin-button,#basket .bc-cartline .bc-qty input[type=number]::-webkit-outer-spin-button{-webkit-appearance:none;margin:0}
+}
