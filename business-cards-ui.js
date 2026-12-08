@@ -5,7 +5,7 @@ function kadrBusinessCartLine(p,q,trash){
 }
 function kadrBusinessEdit(input,id){const q=Number(input.value);if(!Number.isSafeInteger(q)||q<10){input.value=cart[id];input.setCustomValidity(kadrBusinessText.invalid);input.reportValidity();input.setCustomValidity('');return}set(id,q)}
 document.addEventListener('DOMContentLoaded',()=>{
- const card=document.querySelector('[data-business-card]'),dialog=document.querySelector('.bc-dialog');if(!card||!dialog)return;
+ const card=document.querySelector('[data-business-card]'),dialog=document.querySelector('.bc-dialog[aria-labelledby="bc-title"]');if(!card||!dialog)return;
  const open=card.querySelector('[data-bc-open]'),close=dialog.querySelector('.bc-close'),qty=dialog.querySelector('[data-bc-qty]'),output=dialog.querySelector('[data-bc-total]'),action=dialog.querySelector('[data-bc-add]'),state=dialog.querySelector('[data-bc-state]'),t=kadrBusinessText;
  qty.addEventListener('pointerdown',()=>qty.classList.add('bc-pointer-focus'));qty.addEventListener('keydown',e=>{if(e.key==='Tab')qty.classList.remove('bc-pointer-focus')});qty.addEventListener('blur',()=>qty.classList.remove('bc-pointer-focus'));
  const radios=name=>Array.from(dialog.querySelectorAll('input[name="'+name+'"]'));
