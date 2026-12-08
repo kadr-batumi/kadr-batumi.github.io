@@ -11,3 +11,5 @@
 - Cart displays full configuration and totals, WhatsApp includes canonical SKU/material/sides/quantity; quote-only lines omit price and are excluded from fixed total and packaging eligibility. Navigation drawer cache and dependent HTML updated to v97; new dedicated UI/CSS v1.
 - QA: 12,000 pricing/cart assertions in mock DOM across three languages, 30 UI event assertions, JS syntax checks; live tariff grid checked against D-023. Run both tests with Node. No real-device Safari/Android/desktop rendering, actual WhatsApp send or production deploy verification yet.
 - Production limitations: verify 300 g/m² feeding, 10-up layout with margins/bleed, back-side print quality and alignment, 500–1000 cutting time and NARSURN stock. No public internal cost values. Do not change other tariffs.
+
+2026-12-08 UI refinement: compact standard catalog tile with Calculate button; native responsive dialog, radio choices for 240/300 g/m² and one/two sides, compact quantity presets, closes after cart update. Preserve D-023 pricing and SKU logic. 12,000 pricing/cart checks and 36 mock UI event checks passed. No visual device verification yet.

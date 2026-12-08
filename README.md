@@ -13,3 +13,5 @@ node tests/business-cards.test.cjs
 node tests/business-cards-ui.test.cjs
 ```
 Tests cover actual pricing and cart scripts in a stub DOM, plus configurator events. Physical Safari and browser visual tests are separate.
+
+2026-12-08 UI refinement: compact standard catalog tile with Calculate button; native responsive dialog, radio choices for 240/300 g/m² and one/two sides, compact quantity presets, closes after cart update. Preserve D-023 pricing and SKU logic. 12,000 pricing/cart checks and 36 mock UI event checks passed. No visual device verification yet.
