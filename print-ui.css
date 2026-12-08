@@ -14,3 +14,5 @@
 
 @media(min-width:900px){.poly-dialog .poly-format-group{padding-bottom:66px}.poly-dialog .poly-format-group .poly-custom{position:absolute;top:auto;bottom:0;border:0;box-shadow:none;padding:0;margin:0}.poly-dialog .poly-form>fieldset:nth-of-type(2){align-self:start}}
 .poly-dialog .poly-form input[type=number]:focus-visible{outline:2px solid #521c20!important;outline-offset:2px}.poly-dialog .poly-form input[type=number].poly-pointer:focus{outline:none!important;box-shadow:none!important}
+
+[data-poly-cut-box]{grid-column:1/-1}[data-poly-cut-box][hidden]{display:none}[data-poly-cut-box] small{display:block;font-size:12px;color:#80675b}[data-poly-cut-price]{font-weight:600;white-space:nowrap}.poly-dialog .bc-presets{gap:5px}
