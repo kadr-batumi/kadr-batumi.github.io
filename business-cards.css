@@ -35,3 +35,6 @@ html.bc-modal-open{overflow:hidden;scrollbar-gutter:stable}
 .bc-dialog [data-bc-add]{width:100%;min-height:44px;margin:0}
 .bc-config button:disabled,.bc-cartline button:disabled,#order:disabled{opacity:.55;cursor:not-allowed}
 @media(max-width:480px){.bc-dialog{padding:14px;max-height:calc(100dvh - 16px - env(safe-area-inset-top) - env(safe-area-inset-bottom))}}
+
+/* Keep the ordinary input border on pointer focus; retain keyboard focus indication. */
+.bc-dialog [data-bc-qty]:focus.bc-pointer-focus,.bc-dialog [data-bc-qty]:focus:not(:focus-visible){outline:none!important;box-shadow:none!important;border-color:#cdbba5!important}
