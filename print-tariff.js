@@ -73,6 +73,11 @@ const KadrPrintTariff={
       130
     ]
   },
+  "allowedMaterials": {
+    "POLY-CERT": ["A4-MAT200","CARD-300","A4HEAVY","A4P"],
+    "POLY-FLY": ["A4-GL120DS","A4-GL135","A4-MAT200"],
+    "POLY-CARD": ["A4-MAT200","CARD-300","A4P","A4HEAVY"]
+  },
   "margin": 5,
   "bleed": 2,
   "gap": 2,
