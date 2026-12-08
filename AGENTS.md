@@ -32,3 +32,5 @@ Site: https://kadr-batumi.github.io/
 
 ## WhatsApp order identifiers
 - All selected print and individual-service lines in RU/EN/KA must include a language-independent bracketed code. Use the shared kadrOrderSku helper in products.js, with canonical aliases verified against the live price reconciliation sheet. For services without a confirmed master SKU (currently S0–S22 and seasonal NYFRAME), retain their existing website ID; never invent a master SKU or imply that a decision ID such as D-015 is a product SKU. Update the shared mapping when confirmed master codes become available. Preserve original pricing, quantities, localStorage IDs and localized messages. Bump cache versions for all consumers together.
+
+- Portfolio: touch uses non-passive horizontal touchmove, mouse uses pointer events; hold pauses immediately, vertical gestures remain native, release supports short inertial glide before continuous motion. Keep scroll-behavior auto and test on physical Safari; do not infer device success from source review.
