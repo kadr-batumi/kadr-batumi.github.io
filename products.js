@@ -1,5 +1,17 @@
 const products=[
-{"id":"NYFRAME","cat":"photo","name":"Праздничное фото в рамке А4","desc":"Дизайн, печать и рамка","unit":"шт.","tiers":[[1,2000]]},
+  {
+    "id": "NYFRAME",
+    "cat": "photo",
+    "name": "Праздничное фото в рамке А4",
+    "desc": "Дизайн, печать и рамка",
+    "unit": "шт.",
+    "tiers": [
+      [
+        1,
+        2000
+      ]
+    ]
+  },
   {
     "id": "PH10",
     "cat": "photo",
@@ -15,7 +27,8 @@ const products=[
         50,
         45
       ]
-    ]
+    ],
+    "progressive": true
   },
   {
     "id": "PHA4",
@@ -26,13 +39,14 @@ const products=[
     "tiers": [
       [
         1,
-        200
+        300
       ],
       [
         10,
-        180
+        270
       ]
-    ]
+    ],
+    "progressive": true
   },
   {
     "id": "POL",
@@ -60,7 +74,7 @@ const products=[
     "tiers": [
       [
         1,
-        200
+        250
       ]
     ]
   },
@@ -201,10 +215,166 @@ const products=[
       ]
     ]
   },
-  {"id":"BUS","cat":"cards","name":"Визитки 90×50 мм","desc":"Матовый картон 300 г/м² · Односторонняя печать","unit":"шт.","businessCard":true,"material":"CARD-300","sides":1,"tiers":[[10,1800],[20,2500],[50,3000],[100,3500],[200,6500],[500,14000],[1000,27000]]},
-  {"id":"BUS-MAT-300-2S","cat":"cards","name":"Визитки 90×50 мм","desc":"Матовый картон 300 г/м² · Двусторонняя печать","unit":"шт.","businessCard":true,"material":"CARD-300","sides":2,"tiers":[[10,2160],[20,3000],[50,3600],[100,4200],[200,7800],[500,16800],[1000,32400]]},
-  {"id":"BUS-GLS-240-1S","cat":"cards","name":"Визитки 90×50 мм","desc":"Глянцевая фотобумага NARSURN 240 г/м² · Односторонняя печать","unit":"шт.","businessCard":true,"material":"A4HEAVY","sides":1,"tiers":[[10,1620],[20,2250],[50,2700],[100,3150],[200,5850],[500,12600],[1000,24300]]},
-  {"id":"BUS-GLS-240-2S","cat":"cards","name":"Визитки 90×50 мм","desc":"Глянцевая фотобумага NARSURN 240 г/м² · Двусторонняя печать","unit":"шт.","businessCard":true,"material":"A4HEAVY","sides":2,"tiers":[[10,1944],[20,2700],[50,3240],[100,3780],[200,7020],[500,15120],[1000,29160]]},
+  {
+    "id": "BUS",
+    "cat": "cards",
+    "name": "Визитки 90×50 мм",
+    "desc": "Матовый картон 300 г/м² · Односторонняя печать",
+    "unit": "шт.",
+    "businessCard": true,
+    "material": "CARD-300",
+    "sides": 1,
+    "tiers": [
+      [
+        10,
+        1800
+      ],
+      [
+        20,
+        2500
+      ],
+      [
+        50,
+        3000
+      ],
+      [
+        100,
+        3500
+      ],
+      [
+        200,
+        6500
+      ],
+      [
+        500,
+        14000
+      ],
+      [
+        1000,
+        27000
+      ]
+    ]
+  },
+  {
+    "id": "BUS-MAT-300-2S",
+    "cat": "cards",
+    "name": "Визитки 90×50 мм",
+    "desc": "Матовый картон 300 г/м² · Двусторонняя печать",
+    "unit": "шт.",
+    "businessCard": true,
+    "material": "CARD-300",
+    "sides": 2,
+    "tiers": [
+      [
+        10,
+        2160
+      ],
+      [
+        20,
+        3000
+      ],
+      [
+        50,
+        3600
+      ],
+      [
+        100,
+        4200
+      ],
+      [
+        200,
+        7800
+      ],
+      [
+        500,
+        16800
+      ],
+      [
+        1000,
+        32400
+      ]
+    ]
+  },
+  {
+    "id": "BUS-GLS-240-1S",
+    "cat": "cards",
+    "name": "Визитки 90×50 мм",
+    "desc": "Глянцевая фотобумага NARSURN 240 г/м² · Односторонняя печать",
+    "unit": "шт.",
+    "businessCard": true,
+    "material": "A4HEAVY",
+    "sides": 1,
+    "tiers": [
+      [
+        10,
+        1620
+      ],
+      [
+        20,
+        2250
+      ],
+      [
+        50,
+        2700
+      ],
+      [
+        100,
+        3150
+      ],
+      [
+        200,
+        5850
+      ],
+      [
+        500,
+        12600
+      ],
+      [
+        1000,
+        24300
+      ]
+    ]
+  },
+  {
+    "id": "BUS-GLS-240-2S",
+    "cat": "cards",
+    "name": "Визитки 90×50 мм",
+    "desc": "Глянцевая фотобумага NARSURN 240 г/м² · Двусторонняя печать",
+    "unit": "шт.",
+    "businessCard": true,
+    "material": "A4HEAVY",
+    "sides": 2,
+    "tiers": [
+      [
+        10,
+        1944
+      ],
+      [
+        20,
+        2700
+      ],
+      [
+        50,
+        3240
+      ],
+      [
+        100,
+        3780
+      ],
+      [
+        200,
+        7020
+      ],
+      [
+        500,
+        15120
+      ],
+      [
+        1000,
+        29160
+      ]
+    ]
+  },
   {
     "id": "CERT6",
     "cat": "poly",
@@ -650,3 +820,7 @@ function kadrReadCart(saved){
  }
  return {cart:clean,legacy};
 }
+
+/* D-028: marginal tiers only for explicitly marked products; integer tetri. */
+function kadrLineTotal(p,q){if(!Number.isSafeInteger(q)||q<0)return null;if(q===0)return 0;if(p.businessCard)return kadrBusinessTotal(p,q);if(p.progressive)return p.tiers.reduce((sum,[from,rate],i)=>sum+Math.max(0,Math.min(q,(p.tiers[i+1]?.[0]??(q+1))-1)-from+1)*rate,0);return q*p.tiers.reduce((v,t)=>q>=t[0]?t[1]:v,p.tiers[0][1]);}
+const kadrPhotoNote=({ru:{PH10:"С 50-го снимка — 0,45 ₾",PHA4:"С 10-го снимка — 2,70 ₾"},en:{PH10:"50th photo onward: 0.45 ₾ each",PHA4:"10th photo onward: 2.70 ₾ each"},ka:{PH10:"50-ე ფოტოდან თითო 0,45 ₾",PHA4:"10-ე ფოტოდან თითო 2,70 ₾"}})[kadrLocale]||{};
