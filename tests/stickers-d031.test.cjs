@@ -21,19 +21,29 @@ for(const [lang,file] of [['ru','cart.js'],['en','en/cart.js'],['ka','ka/cart.js
  assert.deepEqual([x.layout.cols,x.layout.rows,x.sheets,x.lines,x.printTotal,x.cutTotal,x.total],[4,6,9,172,4000,1950,5950]);
  assert.equal(c({sku:'ST-PACK-C',width:40,height:40,quantity:1}).minimum,700);
  assert.equal(c({sku:'ST-V-C',width:40,height:40,quantity:1}).minimum,1000);
+ const shapedPaper=c({sku:'ST-PACK-C',width:40,height:40,quantity:200}),shapedVinyl=c({sku:'ST-V-C',width:40,height:40,quantity:200});
+ assert.deepEqual([shapedPaper.sheets,shapedPaper.printTotal,shapedPaper.cutTotal,shapedPaper.total],[9,2450,6600,9050]);
+ assert.deepEqual([shapedVinyl.sheets,shapedVinyl.printTotal,shapedVinyl.cutTotal,shapedVinyl.total],[9,4000,6600,10600]);
+ assert.equal(c({sku:'ST-PACK-C',width:15,height:15,quantity:1}).total,750);
+ assert.equal(c({sku:'ST-V-C',width:15,height:15,quantity:1}).total,1000);
  for(const x of [0,14,284])assert.equal(c({sku:'ST-PACK-S',width:x,height:40,quantity:2}),null);
  assert.equal(c({sku:'__proto__',quantity:1}),null);
  assert.equal(c({sku:'ST-PACK-S',width:196,height:283,quantity:1}).sheets,1);
  assert.equal(c({sku:'ST-PACK-S',width:283,height:196,quantity:1}).sheets,1);
- for(const sku of ['ST-A4','ST-V-A4','ST-PACK-S','ST-V-S']){let prior=0;for(let q=1;q<=250;q++){const price=c({sku,quantity:q,width:40,height:40}).total;assert.ok(price>=prior,lang+' '+sku+' '+q);prior=price}}
+ for(const sku of ['ST-A4','ST-V-A4','ST-PACK-S','ST-V-S','ST-PACK-C','ST-V-C']){let prior=0;for(let q=1;q<=250;q++){const price=c({sku,quantity:q,width:40,height:40}).total;assert.ok(price>=prior,lang+' '+sku+' '+q);prior=price}}
  assert.equal(api.stickerSave([x]),true);api.renderCart();assert.ok(nodes.cart.innerHTML.includes('59,50 ₾'));
  assert.equal(api.totals().sum,5950);assert.equal(nodes['basket-link'].textContent,2);
  api.sendOrder();assert.ok(decodeURIComponent(sent).includes('[ST-V-S]'));assert.ok(decodeURIComponent(sent).includes('59,50 ₾'));
  assert.equal(api.stickerRead(cache['kadr-sticker-v1'])[0].total,5950);
  assert.equal(api.stickerRead(JSON.stringify([{...x,total:50}])).length,0);
- const quote=c({sku:'ST-V-C',width:40,height:40,quantity:20});api.stickerSave([x,quote]);assert.equal(api.totals().sum,5950);assert.ok(api.totals().requests.some(z=>z.includes('[ST-V-C]')));
- api.stickerRemove(0);assert.equal(api.totals().sum,0);
+ api.stickerSave([x,shapedVinyl]);assert.equal(api.totals().sum,16550);api.renderCart();assert.ok(nodes.cart.innerHTML.includes('106,00 ₾'));
+ api.sendOrder();assert.ok(decodeURIComponent(sent).includes('[ST-V-C]')&&decodeURIComponent(sent).includes('106,00 ₾'));
+ const oldShape={...shapedVinyl,version:'D-031-2026-12-09',cutTotal:0,total:null};
+ const legacy=api.stickerRead(JSON.stringify([oldShape]));assert.equal(legacy.length,1);assert.equal(legacy[0].legacy,true);
+ assert.equal(api.stickerRead(JSON.stringify(legacy))[0].legacy,true);
+ api.stickerSave(legacy);assert.equal(api.totals().invalid,true);api.renderCart();assert.ok(nodes.cart.innerHTML.includes('catalog.html#stickers'));
+ api.stickerSave([x,shapedVinyl]);api.stickerRemove(0);assert.equal(api.totals().sum,10600);
  listeners.storage.forEach(fn=>fn({key:'kadr-sticker-v1',newValue:JSON.stringify([x])}));assert.equal(api.get().length,1);
- const html=read(lang==='ru'?'catalog.html':lang+'/catalog.html');assert.equal((html.match(/data-sticker-card=/g)||[]).length,3);assert.ok(html.includes('/sticker.js?v=2'));
+ const html=read(lang==='ru'?'catalog.html':lang+'/catalog.html');assert.equal((html.match(/data-sticker-card=/g)||[]).length,3);assert.ok(html.includes('/sticker.js?v=3'));
 }
 console.log('D-031 sticker calculator, cart and locale checks passed');
