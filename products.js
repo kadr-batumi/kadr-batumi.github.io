@@ -119,7 +119,8 @@ const products=[
         100,
         25
       ]
-    ]
+    ],
+    "progressive": true
   },
   {
     "id": "DOC-BW2",
@@ -136,7 +137,8 @@ const products=[
         100,
         40
       ]
-    ]
+    ],
+    "progressive": true
   },
   {
     "id": "DOC-C1",
@@ -153,7 +155,8 @@ const products=[
         100,
         80
       ]
-    ]
+    ],
+    "progressive": true
   },
   {
     "id": "DOC-C2",
@@ -170,7 +173,8 @@ const products=[
         100,
         140
       ]
-    ]
+    ],
+    "progressive": true
   },
   {
     "id": "ST-A4",
@@ -824,3 +828,5 @@ function kadrReadCart(saved){
 /* D-028: marginal tiers only for explicitly marked products; integer tetri. */
 function kadrLineTotal(p,q){if(!Number.isSafeInteger(q)||q<0)return null;if(q===0)return 0;if(p.businessCard)return kadrBusinessTotal(p,q);if(p.progressive)return p.tiers.reduce((sum,[from,rate],i)=>sum+Math.max(0,Math.min(q,(p.tiers[i+1]?.[0]??(q+1))-1)-from+1)*rate,0);return q*p.tiers.reduce((v,t)=>q>=t[0]?t[1]:v,p.tiers[0][1]);}
 const kadrPhotoNote=({ru:{PH10:"С 50-го снимка — 0,45 ₾",PHA4:"С 10-го снимка — 2,70 ₾"},en:{PH10:"50th photo onward: 0.45 ₾ each",PHA4:"10th photo onward: 2.70 ₾ each"},ka:{PH10:"50-ე ფოტოდან თითო 0,45 ₾",PHA4:"10-ე ფოტოდან თითო 2,70 ₾"}})[kadrLocale]||{};
+
+Object.assign(kadrPhotoNote, ({"ru":{"DOC-BW1":"С 100-го листа — 0,25 ₾","DOC-BW2":"С 100-го листа — 0,40 ₾","DOC-C1":"С 100-го листа — 0,80 ₾","DOC-C2":"С 100-го листа — 1,40 ₾"},"en":{"DOC-BW1":"100th sheet onward: 0.25 ₾ each","DOC-BW2":"100th sheet onward: 0.40 ₾ each","DOC-C1":"100th sheet onward: 0.80 ₾ each","DOC-C2":"100th sheet onward: 1.40 ₾ each"},"ka":{"DOC-BW1":"100-ე ფურცლიდან თითო 0,25 ₾","DOC-BW2":"100-ე ფურცლიდან თითო 0,40 ₾","DOC-C1":"100-ე ფურცლიდან თითო 0,80 ₾","DOC-C2":"100-ე ფურცლიდან თითო 1,40 ₾"}})[kadrLocale]||{});
