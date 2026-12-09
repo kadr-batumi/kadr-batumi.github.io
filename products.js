@@ -87,7 +87,7 @@ const products=[
     "tiers": [
       [
         1,
-        150
+        200
       ]
     ]
   },
@@ -100,7 +100,7 @@ const products=[
     "tiers": [
       [
         1,
-        150
+        250
       ]
     ]
   },
