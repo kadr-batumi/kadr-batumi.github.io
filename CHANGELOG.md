@@ -1,5 +1,10 @@
 # Changelog
 
+## 2026-12-09 — print price reconciliation
+- Verified published photo, document, business-card, polygraphy and sticker calculations against approved D-022–D-033 tariffs. No client tariff or formula changed.
+- Clarified in all three catalog languages that paper availability is confirmed with the order. Updated the shared configurator cache on catalog and basket pages.
+- The price workbook reconciliation and internal order calculator were updated separately; archived fixed polygraphy tariffs are not offered for new orders.
+
 ## 2026-12-08 — business-card configurator (D-022 / D-023)
 - Replaced old per-piece business card with four canonical configurations and approved full-run tariff points. Interpolate total prices between points, block runs below 10, quote above 1000.
 - Added shared localized configuration UI, basket details, canonical SKU WhatsApp lines, legacy draft/link compatibility and versioned resources.
