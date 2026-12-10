@@ -50,6 +50,6 @@ for(const [lang,file] of [['ru','cart.js'],['en','en/cart.js'],['ka','ka/cart.js
  api.stickerSave(legacy);assert.equal(api.totals().invalid,true);api.renderCart();assert.ok(nodes.cart.innerHTML.includes('catalog.html#stickers'));
  api.stickerSave([x,shapedVinyl]);api.stickerRemove(0);assert.equal(api.totals().sum,10600);
  listeners.storage.forEach(fn=>fn({key:'kadr-sticker-v1',newValue:JSON.stringify([x])}));assert.equal(api.get().length,1);
- const html=read(lang==='ru'?'catalog.html':lang+'/catalog.html');assert.equal((html.match(/data-sticker-card=/g)||[]).length,3);assert.ok(html.includes('/sticker.js?v=5'));
+ const html=read(lang==='ru'?'catalog.html':lang+'/catalog.html');assert.equal((html.match(/data-sticker-card=/g)||[]).length,3);assert.ok(html.includes('/sticker.js?v=6'));
 }
 console.log('D-031 / D-033 sticker calculator, cart and locale checks passed');
