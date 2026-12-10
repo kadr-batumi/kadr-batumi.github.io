@@ -1,7 +1,7 @@
 /* D-031 / D-033: isolated, versioned sticker calculator and cart adapter. Prices in tetri. */
-const StickerTariff=Object.freeze({version:'D-031-2026-12-09',shapeVersion:'D-033-shape-2026-12-09',margin:5,bleed:2,gap:2,inkPerA4:10,
+const StickerTariff=Object.freeze({version:'D-031-2026-12-09',shapeVersion:'D-033-shape-2026-12-09',margin:5,bleed:2,gap:2,
  shape:{perSheet:250,setup:400,perItem:15,perSquareMetre:10000,areaCapPerItem:33},
- materials:{A4ST:{cost:30,first:300,later:250},'ESHANG-VINYL-A4':{cost:86.9,first:500,later:400,densityGsmApprox:180}},
+ materials:{A4ST:{first:300,later:250},'ESHANG-VINYL-A4':{first:500,later:400}},
  products:{'ST-A4':['A4ST','none'],'ST-PACK-S':['A4ST','straight'],'ST-PACK-C':['A4ST','shape'],'ST-V-A4':['ESHANG-VINYL-A4','none'],'ST-V-S':['ESHANG-VINYL-A4','straight'],'ST-V-C':['ESHANG-VINYL-A4','shape']}});
 const StickerEngine=(()=>{
  const fit=(w,h)=>{const t=StickerTariff,cols=Math.floor((210-2*t.margin+t.gap)/(w+2*t.bleed+t.gap)),rows=Math.floor((297-2*t.margin+t.gap)/(h+2*t.bleed+t.gap));return {cols,rows,yield:cols*rows}};
