@@ -37,13 +37,13 @@ for(const [lang,file] of [['ru','cart.js'],['en','en/cart.js'],['ka','ka/cart.js
  assert.equal(c({sku:'ST-PACK-S',width:196,height:283,quantity:1}).sheets,1);
  assert.equal(c({sku:'ST-PACK-S',width:283,height:196,quantity:1}).sheets,1);
  for(const sku of ['ST-A4','ST-V-A4','ST-PACK-S','ST-V-S','ST-PACK-C','ST-V-C'])for(const [width,height] of [[40,40],[90,120]]){let prior=0;for(let q=1;q<=250;q++){const price=c({sku,quantity:q,width,height}).total;assert.ok(price>=prior,lang+' '+sku+' '+q+' '+width+'×'+height);prior=price}}
- assert.equal(api.stickerSave([x]),true);api.renderCart();assert.ok(nodes.cart.innerHTML.includes('59,50 ₾'));
+ assert.equal(api.stickerSave([x]),true);api.renderCart();assert.ok(nodes.cart.innerHTML.includes(lang==='en'?'59.50 ₾':'59,50 ₾'));
  assert.equal(api.totals().sum,5950);assert.equal(nodes['basket-link'].textContent,2);
- api.sendOrder();assert.ok(decodeURIComponent(sent).includes('[ST-V-S]'));assert.ok(decodeURIComponent(sent).includes('59,50 ₾'));
+ api.sendOrder();assert.ok(decodeURIComponent(sent).includes('[ST-V-S]'));assert.ok(decodeURIComponent(sent).includes(lang==='en'?'59.50 ₾':'59,50 ₾'));
  assert.equal(api.stickerRead(cache['kadr-sticker-v1'])[0].total,5950);
  assert.equal(api.stickerRead(JSON.stringify([{...x,total:50}])).length,0);
- api.stickerSave([x,shapedVinyl]);assert.equal(api.totals().sum,16550);api.renderCart();assert.ok(nodes.cart.innerHTML.includes('106,00 ₾'));
- api.sendOrder();assert.ok(decodeURIComponent(sent).includes('[ST-V-C]')&&decodeURIComponent(sent).includes('106,00 ₾'));
+ api.stickerSave([x,shapedVinyl]);assert.equal(api.totals().sum,16550);api.renderCart();assert.ok(nodes.cart.innerHTML.includes(lang==='en'?'106.00 ₾':'106,00 ₾'));
+ api.sendOrder();assert.ok(decodeURIComponent(sent).includes('[ST-V-C]')&&decodeURIComponent(sent).includes(lang==='en'?'106.00 ₾':'106,00 ₾'));
  const oldShape={...shapedVinyl,version:'D-031-2026-12-09',cutTotal:0,total:null};
  const legacy=api.stickerRead(JSON.stringify([oldShape]));assert.equal(legacy.length,1);assert.equal(legacy[0].legacy,true);
  assert.equal(api.stickerRead(JSON.stringify(legacy))[0].legacy,true);
