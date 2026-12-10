@@ -79,3 +79,5 @@ D-033 (2026-12-09): After auditing real K-0016 (Nina’s Garden), replace only D
 
 ## Global touch feedback (2026-12-11)
 All public pages and future interactive elements must inherit the shared style.css rule disabling the native WebKit tap highlight. Keep :focus-visible keyboard outlines and intentional active states; never globally remove outlines. Bump shared CSS cache versions on all canonical pages when changing this rule. Real-device Safari verification remains required.
+
+Mobile footer accordion: summary background depends only on details[open], never on :active; preserve keyboard focus and arrow rotation. Avoid transient press backgrounds that flash before native details toggles.
