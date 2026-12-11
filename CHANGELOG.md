@@ -61,3 +61,7 @@ D-027 and D-031/D-033 customer prices and snapshot versions unchanged. Public pr
 
 ## 2026-12-11 — shared CSS extraction
 Extracted identical inline CSS across RU/EN/KA home, catalog, basket and documents pages into 11 versioned root stylesheets. 219 inline blocks removed across 12 pages; two localized catalog mobile overrides retained. Exact expanded stylesheet sequence verified on all 12 pages before commit; net source reduction 155629 characters. Existing selectors, declarations, specificity and stylesheet order preserved. Legal-page CSS and conflicting declarations remain for later visual verification; no blanket !important removal. Browser screenshot comparison and deployment not verified. Do not treat this as complete visual regression testing.
+
+
+## 2026-12-11 — legal CSS extraction and stage 4 boundary
+All nine legal pages now use two versioned shared stylesheets, preserving exact original rule order and the EN/KA overflow-wrap difference. Removed 36 inline blocks. Together with prior extraction, 255 inline blocks removed across 21 canonical pages; two localized catalog overrides retained. No declaration-level conflict removal without visual regression evidence; existing overrides intentionally preserved. Stage 4 structural extraction complete, browser visual regression and deployment pending. Next: shared JavaScript/cart/navigation audit.
