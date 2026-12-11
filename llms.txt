@@ -35,3 +35,8 @@ Catalogs cover photo printing, stickers, business cards, print collateral, graph
 - [Printing services RU](https://kadr-batumi.github.io/printing-services/)
 - [Printing services EN](https://kadr-batumi.github.io/en/printing-services/)
 - [Printing services KA](https://kadr-batumi.github.io/ka/printing-services/)
+
+## Web development
+- https://kadr-batumi.github.io/web-development/
+- https://kadr-batumi.github.io/en/web-development/
+- https://kadr-batumi.github.io/ka/web-development/
