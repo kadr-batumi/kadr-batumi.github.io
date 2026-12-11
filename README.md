@@ -68,3 +68,7 @@ All six catalog/basket pages now load cart-core.js v1. Locale-specific money, qu
 
 ## 2026-12-11 — stage 6 audio and seasonal performance
 Sound v80 defaults off unless explicitly saved on; no automatic AudioContext on page load, muted events cannot activate audio, hidden pages suspend audio. Existing user opt-in retained. Seasonal particle counts reduced from 24/40 to 16/32 (mobile/desktop), hero canvas throttled to about 30 fps and hidden/offscreen sweep work skipped. Existing reduced-motion and visibility guards preserved. Syntax checks and nine mocked audio initialization/gesture checks passed. Actual device performance, Safari audio and Pages deployment not measured. Next: public copy and metadata.
+
+
+## 2026-12-11 — stage 7 copy audit (partial)
+Replaced five generic copy patterns with concrete service descriptions in RU/EN/KA home/catalog and products.js dictionaries. No price or product changes; AI product photography retained. Image inventory: 72 PNG/JPEG/WebP/GIF/SVG files, 16,086,275 bytes total; largest hero-winter.png 3,012,242 bytes. EXIF/GPS and image compression not verified; binary inspection and visual review still pending. Georgian native review pending. Stage 7 remains partial.
