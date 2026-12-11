@@ -141,3 +141,7 @@ Added localized OfferCatalog service identifiers and names from static catalog c
 
 ## 2026-12-11 — document landing reference candidate
 Owner approved progressive tariff wording and 100-sheet example (29.95 GEL). Three localized document landings clarify pricing, order parameters and FAQ; add BreadcrumbList and scoped responsive wrapping. Live tariff workbook reconciliation and 48 boundary calculations previously passed. No prices, calculators or shared components changed. Await owner iPhone approval before creating any new landing. Live deployment and native Georgian review remain to be verified.
+
+
+## 2026-12-11 — reference landing SEO acceptance candidate
+Owner approved visual, content and prices. Nine RU/EN/KA home/catalog/document pages receive localized title, description and matching OG; document title uses base 0.30 GEL, Service offers identify four standard sheet rates for quantities 1–99. Organization geography and alternate name aligned, WebSite and CollectionPage descriptions updated; hero catalog CTA targets docs. Inline JS syntax and JSON parsing passed. Existing canonical/hreflang and static prices preserved. No calculator or visual changes. No tel links found in nine source pages; WhatsApp remains existing contact channel; confirm voice availability before adding visible call CTA. Public HTTP/browser runtime, Safari, external account verification and native Georgian review not confirmed. New landings remain blocked pending owner confirmation. Search snippets and business actions are platform-controlled, not guaranteed.
