@@ -59,3 +59,7 @@ D-027 and D-031/D-033 customer prices and snapshot versions unchanged. Public pr
 
 ## 2026-12-11 — RU/EN/KA localization
 - Georgian sticker cards use localized price suffix -დან and comma decimal separator. English catalog, document landing and cart money formatting use decimal points, including calculator and WhatsApp output; prices remain numerically unchanged. Localized sound button labels, title, invitation and greeting; audio activation behavior unchanged (separate later stage). English cart v101 and sound v79 on all consumers. Localized legal-page brand title/alt to KADR. Product translations checked for Cyrillic leakage in EN/KA: none. Print-cart (54 checks) and sticker cart regression scripts executed successfully in JS isolate with in-memory filesystem/assert adapter; native browser and Georgian native-speaker review pending. Next: CSS refactor.
+
+
+## 2026-12-11 — shared CSS extraction
+Extracted identical inline CSS across RU/EN/KA home, catalog, basket and documents pages into 11 versioned root stylesheets. 219 inline blocks removed across 12 pages; two localized catalog mobile overrides retained. Exact expanded stylesheet sequence verified on all 12 pages before commit; net source reduction 155629 characters. Existing selectors, declarations, specificity and stylesheet order preserved. Legal-page CSS and conflicting declarations remain for later visual verification; no blanket !important removal. Browser screenshot comparison and deployment not verified. Do not treat this as complete visual regression testing.

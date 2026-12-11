@@ -1,0 +1,31 @@
+footer .footer-list{display:flex;flex-direction:column;align-items:flex-start;gap:8px;width:100%;font-size:13px;line-height:1.5;margin-top:8px}footer .footer-list a,footer .footer-list button{font:inherit;color:inherit;text-align:left;text-decoration:underline;text-underline-offset:3px;background:none;border:0;padding:0;margin:0;min-height:0;box-shadow:none}footer .footer-list button{cursor:pointer}
+
+#basket .compact-line{display:grid;grid-template-columns:minmax(0,1fr) 44px;gap:6px 8px;padding:12px 0;align-items:start;min-width:0}
+#basket .line-name{min-width:0;gap:3px;overflow-wrap:anywhere}
+#basket .line-name strong{font-size:16px;line-height:1.3}
+#basket .line-name small,#basket .line-prices small{font-size:13px;color:#765c50}
+#basket .remove-line{grid-column:2;grid-row:1;display:grid;place-items:center;background:transparent;color:var(--ink);border:1px solid var(--line);width:44px;height:44px;padding:0}
+#basket .line-prices{grid-column:1/-1;display:flex;justify-content:space-between;align-items:baseline;gap:8px;flex-wrap:wrap}
+#basket .line-prices strong{font-size:16px;white-space:nowrap}
+#basket .qty-controls{grid-column:1/-1;display:flex;align-items:center;gap:6px}
+#basket .qty-controls button{width:44px;height:44px;padding:0;background:transparent;color:var(--ink);border:1px solid var(--line)}
+#basket .qty-controls input{width:70px;height:44px;text-align:center;padding:4px;font-size:16px}
+#basket #total{font:600 20px/1.4 system-ui}
+#basket [hidden]{display:none!important}
+#undo{font-size:14px;padding:8px 0}#restore{background:none;color:var(--ink);text-decoration:underline;padding:8px}
+#basket .order-group{padding:12px}#basket .order-group h3{margin-bottom:0}
+body:has(#basket:hover) .up{visibility:hidden}
+
+
+#basket .compact-line{padding:9px 0;gap:3px 8px}
+#basket .line-name{gap:1px}
+#basket .line-name strong,#basket .line-name small{margin:0;line-height:1.3}
+#basket .line-prices{display:flex;flex-direction:row;flex-wrap:nowrap;justify-content:flex-start;align-items:center;gap:12px;line-height:1.3}
+#basket .line-prices strong{flex:0 0 auto;margin:0;white-space:nowrap}
+#basket .line-prices small{flex:0 1 auto;margin:0;min-width:0}
+#basket .qty-controls{margin-top:3px;gap:4px}
+#basket .qty-controls input{width:58px;margin:0}
+#basket .qty-controls button{margin:0}
+#basket .request-prices{flex-wrap:wrap;gap:4px 10px}
+#basket .order-group{padding:10px}
+#basket .order-group h3{margin:0 0 4px}
