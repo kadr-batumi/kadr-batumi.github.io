@@ -180,3 +180,7 @@ Follow-up: added missing static docs fragment target to all three catalogs; sour
 
 ## 2026-12-11 — photo printing landing candidate
 Document reference approved. Added RU/EN/KA photo-printing landings using existing shared styles and service-photo.webp. Six permanent SKUs checked against live approved workbook; 126 independent calculator comparisons passed (seven quantities per SKU per locale). Progressive PH10/PHA4 and whole-order POL discount explained; seasonal frame excluded. Static table, five FAQs, Service/Offer/BreadcrumbList, reciprocal language links, catalog photo/strips anchors, footer links, sitemap and llms updated. No tariff/core changes. Browser/Safari, native Georgian review, live HTTP and deployment pending. Await owner approval before next landing; external webmaster setup deferred.
+
+
+## 2026-12-11 — shared mobile landing tariff tables
+Owner screenshots confirmed clipped discount text on photo landings. Shared CSS v2 (max-width 700px): 40/25/35 columns, wrapping discount conditions, nonbreaking currency spans, visible overflow and consistent cell padding. Applied to all six existing landings; desktop CSS, tariffs, metadata and business logic unchanged. Static syntax checked; browser/device acceptance pending. Do not create next landing until owner approval.

@@ -12,3 +12,21 @@ body{background:#f5eddf;color:#521c20} .landing{max-width:1120px;margin:auto;pad
 @media(min-width:701px) and (max-width:899px){.lp-hero{gap:24px}.lp-hero h1{font-size:36px}.lp-steps{grid-template-columns:1fr;gap:26px}.lp-steps .lp-step{align-items:center}.lp-step:not(:last-child):after{content:'↓';left:50%;right:auto;top:100%;transform:translateX(-50%)}}
 @media(max-width:700px){.landing{padding:18px 16px 32px}.lp-hero{grid-template-columns:1fr;gap:16px}.lp-section{margin-top:26px}.lp-steps{grid-template-columns:1fr;gap:26px}.lp-steps .lp-step{padding:12px 14px;align-items:center}.lp-step:not(:last-child):after{content:'↓';left:50%;right:auto;top:100%;bottom:auto;transform:translateX(-50%);font-size:16px}.lp-hero .lp-actions>a{min-width:0;white-space:normal;text-align:center}.lp-table th:first-child{width:44%}.lp-table th,.lp-table td{padding:11px 8px}.lp-end .lp-actions>a{flex:1;text-align:center;justify-content:center}}
 @media(max-width:359px){.landing{padding-inline:12px}.lp-hero .lp-actions{display:grid;grid-template-columns:1fr}.lp-table th,.lp-table td{padding:10px 5px;font-size:12px}.lp-table thead th{font-size:10px}.lp-step-copy b{font-size:14px}.lp-end{padding:14px}}
+
+/* Shared mobile tariff table: preserve currency groups, wrap discount conditions. */
+@media(max-width:700px){
+ .landing .lp-table-wrap{overflow:visible}
+ .landing .lp-table{table-layout:fixed;width:100%}
+ .landing .lp-table th:first-child{width:40%}
+ .landing .lp-table th:nth-child(2){width:25%}
+ .landing .lp-table th:nth-child(3){width:35%}
+ .landing .lp-table th,.landing .lp-table td{padding:12px 8px;vertical-align:middle;line-height:1.4}
+ .landing .lp-table tbody td{font-size:13px;white-space:normal;overflow-wrap:anywhere}
+ .landing .lp-table tbody td:nth-child(2){white-space:nowrap;overflow-wrap:normal}
+ .landing .lp-table .lp-money{white-space:nowrap;overflow-wrap:normal;display:inline-block}
+ .landing .lp-table thead th{white-space:normal;overflow-wrap:anywhere;font-size:11px}
+ .landing .lp-table thead th:first-child{border-start-start-radius:13px}
+ .landing .lp-table thead th:last-child{border-start-end-radius:13px}
+ .landing .lp-table small{overflow-wrap:anywhere}
+}
+@media(max-width:359px){.landing .lp-table th,.landing .lp-table td{padding-inline:6px}}
