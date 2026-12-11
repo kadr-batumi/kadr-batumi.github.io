@@ -45,3 +45,8 @@ Catalogs cover photo printing, stickers, business cards, print collateral, graph
 - [Graphic design RU](https://kadr-batumi.github.io/graphic-design/)
 - [Graphic design EN](https://kadr-batumi.github.io/en/graphic-design/)
 - [Graphic design KA](https://kadr-batumi.github.io/ka/graphic-design/)
+
+## QR menu development
+- [QR menu development RU](https://kadr-batumi.github.io/qr-menu/)
+- [QR menu development EN](https://kadr-batumi.github.io/en/qr-menu/)
+- [QR menu development KA](https://kadr-batumi.github.io/ka/qr-menu/)
