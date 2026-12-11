@@ -1,5 +1,27 @@
 # KADR — maintenance guide
 
+## Current status — owner acceptance, 2026-12-11
+
+**Main technical refactoring: COMPLETE. Price reconciliation: ACCEPTED AND CLOSED. Operating mode: maintenance.**
+
+The owner explicitly accepted the independent reconciliation of the 2026-12-09 tariff revision (18,685 comparisons, zero discrepancies in tested scope). Acceptance includes the documented limitations; it is not a claim that every combination or physical browser behavior was tested. The owner will perform remaining manual checks. Commercial offers remain valid through December 31, 2026 inclusive (Tbilisi UTC+04; end exclusive January 1, 2027 00:00). No tariff changes.
+
+This status supersedes historical stage-open, next-stage and acceptance-blocking instructions below. Preserve historical results as records, not active work orders. Do not restart the refactor or repeat audits. Do not modify source code, prices, design or business logic without an explicit owner assignment. Future work is task-specific, based on actual operation and reported issues. Work directly in main when authorized; document and verify only the relevant change.
+
+### Remaining manual checks (owner; not refactor blockers)
+- iPhone/Safari: RU/EN/KA layout, navigation, dialogs, language switching with basket, direct links, keyboard and VoiceOver, audio and performance.
+- All calculators, boundary quantities, technical material descriptions and native Georgian wording; remaining straight-sticker cutting combinations (full independent formula unavailable in exported tariff text).
+- Mixed basket totals, storage/reload, legacy drafts and WhatsApp preview without sending; untested combinations and packaging/design additions.
+- Regular web prices after promotion expiry, live-session expiry, cached clients and seasonal visuals/decorations lifecycle.
+- Cookie reject/accept/revoke, actual GA4 delivery and reporting/key-event configuration; external links and real browser runtime. Checkout clicks are intent, not confirmed leads.
+- Native Node execution was previously blocked by DNS; historical mock tests are not physical browser evidence.
+
+### Separate technical backlog — GPS metadata cleanup (open, not authorized for execution)
+Earlier inspection reported GPS fields in Amedeo QR and Ninias portfolio images; 10 of 72 images inspected, 62 outstanding at that checkpoint. Findings not independently reverified; no image bytes changed. On explicit assignment, inspect current binary inventory, remove GPS/location metadata safely, verify removal and preserve ICC/color profiles, authorship, licensing and provenance. Check visual integrity and image references; assess historical Git exposure separately, without rewriting history or force pushing unless separately authorized. Never emit image Base64 or coordinates into model context or public documentation. Image compression and visual review remain separate pending checks, not authorization to alter assets.
+
+Canonical tariff source remains the approved price workbook. Do not publish internal costs or private commercial data. For a new chat, start with this status and the specific new assignment; read only relevant files. No automatic follow-on task.
+
+
 The main branch is the canonical source. Static HTML/CSS/JS on GitHub Pages; no build step.
 
 - index.html: homepage
