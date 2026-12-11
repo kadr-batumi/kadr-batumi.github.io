@@ -67,3 +67,7 @@ Extracted identical inline CSS across RU/EN/KA home, catalog, basket and documen
 
 ## 2026-12-11 — legal CSS extraction and stage 4 boundary
 All nine legal pages now use two versioned shared stylesheets, preserving exact original rule order and the EN/KA overflow-wrap difference. Removed 36 inline blocks. Together with prior extraction, 255 inline blocks removed across 21 canonical pages; two localized catalog overrides retained. No declaration-level conflict removal without visual regression evidence; existing overrides intentionally preserved. Stage 4 structural extraction complete, browser visual regression and deployment pending. Next: shared JavaScript/cart/navigation audit.
+
+
+## 2026-12-11 — stage 5 navigation consolidation (partial)
+Shared navigation-core.js v1 replaces localized navigation references on canonical pages that used v106. Original locale labels, URLs, drawer markup and active-page matching preserved through a language dictionary. Legacy navigation files retained for compatibility. Syntax checked; real browser interaction not verified. Cart consolidation remains pending; do not mark stage 5 complete.
