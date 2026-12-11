@@ -137,3 +137,7 @@ Cancel Google Sheets automation, service accounts, Secrets, tariff generators an
 
 ## 2026-12-11 — simplified SEO/GEO: catalog schema and llms.txt
 Added localized OfferCatalog service identifiers and names from static catalog cards, without fixed price claims; excluded seasonal frame from schema. Added frame expiry text and navigation-only llms.txt. No calculator or tariff changes. Remaining: seven localized landings, reciprocal links, sitemap and live verification; homepage seasonal wording still to check.
+
+
+## 2026-12-11 — document landing reference candidate
+Owner approved progressive tariff wording and 100-sheet example (29.95 GEL). Three localized document landings clarify pricing, order parameters and FAQ; add BreadcrumbList and scoped responsive wrapping. Live tariff workbook reconciliation and 48 boundary calculations previously passed. No prices, calculators or shared components changed. Await owner iPhone approval before creating any new landing. Live deployment and native Georgian review remain to be verified.
