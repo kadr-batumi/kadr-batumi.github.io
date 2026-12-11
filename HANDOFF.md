@@ -155,3 +155,7 @@ Document reference approved. Added RU/EN/KA photo-printing landings using existi
 
 ## 2026-12-11 — shared mobile landing tariff tables
 Owner screenshots confirmed clipped discount text on photo landings. Shared CSS v2 (max-width 700px): 40/25/35 columns, wrapping discount conditions, nonbreaking currency spans, visible overflow and consistent cell padding. Applied to all six existing landings; desktop CSS, tariffs, metadata and business logic unchanged. Static syntax checked; browser/device acceptance pending. Do not create next landing until owner approval.
+
+
+## 2026-12-11 — sticker printing landing candidate
+Owner accepted document/photo landings and mobile tariff table v2. Added three sticker-printing locales using shared CSS and existing service-stickers.webp; live workbook D-031/D-033 checked. Uncut sheet rates and cut order minima distinguished; cut offers omit fixed price. 36 engine comparisons of print tiers and minimum/total composition passed; not a full independent cutting formula audit. Catalog anchors verified in three locales; footer links, sitemap and llms updated. JSON-LD and inline JS parsed. No calculator, tariff or shared CSS changes. Browser/device, native Georgian and live HTTP checks pending. Await owner acceptance before next landing.
