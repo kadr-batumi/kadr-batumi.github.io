@@ -111,3 +111,7 @@ Shared navigation-core.js v1 replaces localized navigation references on canonic
 
 ## 2026-12-11 — shared cart core
 All six catalog/basket pages now load cart-core.js v1. Locale-specific money, quantity, order text and URLs selected by document language; common calculation, storage and checkout logic retained. Legacy cart scripts retained for cached clients. Regression checks against shared core: print cart 54, sticker D031/D033, business cards 12000, UI 39, documents 120312, photo 120150, strips 60120. Three older suites had stale EN comma expectations, corrected to decimal point. Tests executed with in-memory JS adapter, not browser. Stage 5 shared cart/navigation integration complete; browser and deployment verification pending.
+
+
+## 2026-12-11 — stage 6 audio and seasonal performance
+Sound v80 defaults off unless explicitly saved on; no automatic AudioContext on page load, muted events cannot activate audio, hidden pages suspend audio. Existing user opt-in retained. Seasonal particle counts reduced from 24/40 to 16/32 (mobile/desktop), hero canvas throttled to about 30 fps and hidden/offscreen sweep work skipped. Existing reduced-motion and visibility guards preserved. Syntax checks and nine mocked audio initialization/gesture checks passed. Actual device performance, Safari audio and Pages deployment not measured. Next: public copy and metadata.
