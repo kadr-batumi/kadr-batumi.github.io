@@ -5,7 +5,8 @@ The main branch is the canonical source. Static HTML/CSS/JS on GitHub Pages; no 
 - index.html: homepage
 - catalog.html: catalog and cart interface
 - products.js: product data; verify prices against https://docs.google.com/spreadsheets/d/1nSzupuFxqx2JImjR7eXQmKTP2uWS6wok9hXCI23-n4k/edit before changing
-- cart.js: cart, quantities, discounts, WhatsApp checkout
+- cart-core.js: shared localized cart, quantities, discounts, WhatsApp checkout
+- navigation-core.js: shared localized navigation and basket drawer
 - style.css: shared design
 - consent.js: privacy preferences; analytics must remain disabled until configured and consented
 - legal.css and terms*, privacy*, personal-data*: legal pages in RU, EN, KA
@@ -119,3 +120,7 @@ Sound v80 defaults off unless explicitly saved on; no automatic AudioContext on 
 
 ## 2026-12-11 — stage 7 copy audit (partial)
 Replaced five generic copy patterns with concrete service descriptions in RU/EN/KA home/catalog and products.js dictionaries. No price or product changes; AI product photography retained. Image inventory: 72 PNG/JPEG/WebP/GIF/SVG files, 16,086,275 bytes total; largest hero-winter.png 3,012,242 bytes. EXIF/GPS and image compression not verified; binary inspection and visual review still pending. Georgian native review pending. Stage 7 remains partial.
+
+
+## 2026-12-11 — stage 7 documentation checkpoint
+Current production architecture: shared cart-core.js and navigation-core.js; legacy localized scripts retained for compatibility only. Previous handoff reports GPS fields in Amedeo QR and Ninias portfolio photos (10 of 72 images inspected; 62 outstanding). This finding has not been independently reverified in this pass. No image bytes changed. GPS removal and remaining metadata audit are deferred until safe binary processing is available; preserve ICC, authorship, licensing and provenance. Never emit image Base64 into model context. Stage 7 remains open; proceed to stage 8 SEO, analytics and accessibility without repeating stages 1–6. Documentation-only change; browser and deployment checks not performed.
