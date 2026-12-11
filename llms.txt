@@ -1,0 +1,17 @@
+# KADR / КАДР
+
+> Printing, graphic design and web development studio serving Batumi, Georgia. Website languages: Russian, English and Georgian.
+
+Contact: WhatsApp +995 568 997 063 (https://wa.me/995568997063); Instagram https://instagram.com/kadr.batumi
+
+## Catalogs
+- [Russian](https://kadr-batumi.github.io/catalog.html)
+- [English](https://kadr-batumi.github.io/en/catalog.html)
+- [Georgian](https://kadr-batumi.github.io/ka/catalog.html)
+
+## Services
+- [Document printing](https://kadr-batumi.github.io/print-documents/)
+- [Document printing EN](https://kadr-batumi.github.io/en/print-documents/)
+- [Document printing KA](https://kadr-batumi.github.io/ka/print-documents/)
+
+Catalogs cover photo printing, stickers, business cards, print collateral, graphic design, websites, apps and QR menus. Client prices are in GEL; consult the catalog for current rates, quantities and conditions. Custom work requires a quote. Orders are confirmed via WhatsApp.

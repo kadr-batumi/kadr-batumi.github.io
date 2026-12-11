@@ -114,3 +114,7 @@ Separate maintenance assignment; refactor remains closed. Sitemap has 18 canonic
 
 ## 2026-12-11 — simplified SEO/GEO plan (owner approved)
 Cancel Google Sheets automation, service accounts, Secrets, tariff generators and catalog.json. Existing static catalog is sufficient; retain calculators and tariff core. Search/user crawlers allowed; GPTBot, ClaudeBot and Google-Extended disallowed in robots.txt. Sitemap currently retains 18 canonical URLs; baskets remain noindex. Next: localized schema, llms.txt, seven service landings in three languages, internal links and sitemap expansion. Static seasonal content must state expiry through Dec 31 inclusive and be manually updated after expiry. No additional services. This supersedes the earlier automation proposal.
+
+
+## 2026-12-11 — simplified SEO/GEO: catalog schema and llms.txt
+Added localized OfferCatalog service identifiers and names from static catalog cards, without fixed price claims; excluded seasonal frame from schema. Added frame expiry text and navigation-only llms.txt. No calculator or tariff changes. Remaining: seven localized landings, reciprocal links, sitemap and live verification; homepage seasonal wording still to check.
