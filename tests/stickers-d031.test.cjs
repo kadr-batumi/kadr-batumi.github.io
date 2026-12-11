@@ -9,7 +9,7 @@ for(const [lang,file] of [['ru','cart.js'],['en','en/cart.js'],['ka','ka/cart.js
  const window={location,addEventListener:(type,fn)=>(listeners[type]||=[]).push(fn)};window.parent=window;
  const localStorage={getItem:k=>cache[k]??null,setItem:(k,v)=>cache[k]=v,removeItem:k=>delete cache[k]};
  const sessionStorage={getItem:()=>null,setItem(){}};
- const api=new Function('document','window','localStorage','sessionStorage','location','setTimeout','clearTimeout',prefix+'\n'+read(file)+'\nreturn {StickerEngine,stickerSave,stickerRead,stickerRemove,totals,renderCart,sendOrder,get:()=>stickerOrders};')(document,window,localStorage,sessionStorage,location,()=>0,()=>{});
+ const api=new Function('document','window','localStorage','sessionStorage','location','setTimeout','clearTimeout',prefix+'\n'+read('cart-core.js')+'\nreturn {StickerEngine,stickerSave,stickerRead,stickerRemove,totals,renderCart,sendOrder,get:()=>stickerOrders};')(document,window,localStorage,sessionStorage,location,()=>0,()=>{});
  const c=api.StickerEngine.calculate;
  assert.equal(api.totals().sum,0,'legacy sticker cannot silently reprice');
  assert.ok(api.totals().requests[0].includes('ST-A4'));

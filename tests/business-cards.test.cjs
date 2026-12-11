@@ -24,4 +24,4 @@ const testCore=(prod,ui,carts)=>{
  }
  return checks;
 };
-const carts=Object.fromEntries(['cart.js','en/cart.js','ka/cart.js'].map(p=>[p,read(p)]));console.log('Business card checks passed:',testCore(read('products.js'),read('business-cards-ui.js'),carts));
+const carts=Object.fromEntries(['cart.js','en/cart.js','ka/cart.js'].map(p=>[p,read('cart-core.js')]));console.log('Business card checks passed:',testCore(read('products.js'),read('business-cards-ui.js'),carts));

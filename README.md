@@ -60,3 +60,7 @@ All nine legal pages now use two versioned shared stylesheets, preserving exact 
 
 ## 2026-12-11 — stage 5 navigation consolidation (partial)
 Shared navigation-core.js v1 replaces localized navigation references on canonical pages that used v106. Original locale labels, URLs, drawer markup and active-page matching preserved through a language dictionary. Legacy navigation files retained for compatibility. Syntax checked; real browser interaction not verified. Cart consolidation remains pending; do not mark stage 5 complete.
+
+
+## 2026-12-11 — shared cart core
+All six catalog/basket pages now load cart-core.js v1. Locale-specific money, quantity, order text and URLs selected by document language; common calculation, storage and checkout logic retained. Legacy cart scripts retained for cached clients. Regression checks against shared core: print cart 54, sticker D031/D033, business cards 12000, UI 39, documents 120312, photo 120150, strips 60120. Three older suites had stale EN comma expectations, corrected to decimal point. Tests executed with in-memory JS adapter, not browser. Stage 5 shared cart/navigation integration complete; browser and deployment verification pending.
