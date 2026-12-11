@@ -188,3 +188,7 @@ Owner screenshots confirmed clipped discount text on photo landings. Shared CSS 
 
 ## 2026-12-11 — sticker printing landing candidate
 Owner accepted document/photo landings and mobile tariff table v2. Added three sticker-printing locales using shared CSS and existing service-stickers.webp; live workbook D-031/D-033 checked. Uncut sheet rates and cut order minima distinguished; cut offers omit fixed price. 36 engine comparisons of print tiers and minimum/total composition passed; not a full independent cutting formula audit. Catalog anchors verified in three locales; footer links, sitemap and llms updated. JSON-LD and inline JS parsed. No calculator, tariff or shared CSS changes. Browser/device, native Georgian and live HTTP checks pending. Await owner acceptance before next landing.
+
+
+## 2026-12-11 — business card landing candidate
+Owner accepted stickers. Added RU/EN/KA business-cards landings with two compact three-column tables, shared mobile CSS v2, service-cards.webp. Live workbook D-022/D-023: 84 calculator anchor comparisons passed (4 SKUs × 7 quantities × 3 locales). Visible totals for 10/50/100, cutting included, design from 30 GEL separately, availability and production confirmed per order. Added missing cards catalog anchors and footer links, sitemap 27 URLs, llms. JSON-LD and inline JS parsed. No tariff/core changes. Browser, Safari, live HTTP and native Georgian review pending. Await owner approval before next landing.
