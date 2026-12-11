@@ -192,3 +192,7 @@ Owner accepted document/photo landings and mobile tariff table v2. Added three s
 
 ## 2026-12-11 — business card landing candidate
 Owner accepted stickers. Added RU/EN/KA business-cards landings with two compact three-column tables, shared mobile CSS v2, service-cards.webp. Live workbook D-022/D-023: 84 calculator anchor comparisons passed (4 SKUs × 7 quantities × 3 locales). Visible totals for 10/50/100, cutting included, design from 30 GEL separately, availability and production confirmed per order. Added missing cards catalog anchors and footer links, sitemap 27 URLs, llms. JSON-LD and inline JS parsed. No tariff/core changes. Browser, Safari, live HTTP and native Georgian review pending. Await owner approval before next landing.
+
+
+## 2026-12-11 — printing services landing candidate
+Owner accepted business cards. Added RU/EN/KA printing-services landings using shared mobile CSS v2 and service-certificates.webp. Live workbook D-027 and independent formula compared against engine for three examples: 50 A6 flyers glossy 135 = 27.50 GEL, 10 A5 certificates glossy 200 = 23 GEL, 10 A6 postcards glossy 200 = 18 GEL, single side, normal coverage, artwork supplied, straight cutting included. Offers omit fixed prices. Added poly anchors and footer links; sitemap 30 URLs, llms updated. JSON-LD and inline JS parsed. No tariff/core changes. Local clone blocked by DNS; Chromium installed but complete local copy unavailable. Browser/device, runtime, live HTTP and native Georgian review pending. Await owner approval before next landing.
