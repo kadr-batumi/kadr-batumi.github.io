@@ -6,3 +6,6 @@
 
 /* Suppress native touch/focus rings on modal chrome; retain keyboard focus on close controls. */
 .portfolio-dialog,.portfolio-zoom,.portfolio-close,.portfolio-zoom button{-webkit-tap-highlight-color:transparent;outline:none!important;box-shadow:none!important}.portfolio-dialog:focus,.portfolio-zoom:focus,.portfolio-close:focus,.portfolio-zoom button:focus{outline:none!important;box-shadow:none!important}.portfolio-close:focus-visible,.portfolio-zoom button:focus-visible{background:#e8ddcb}.portfolio-close:active,.portfolio-zoom button:active{box-shadow:none!important;transform:none;outline:none!important}
+
+/* Geometrically centered gallery chevron, independent of font metrics. */
+.portfolio-next{display:grid;place-items:center;box-sizing:border-box;font-size:0;line-height:0;padding:0}.portfolio-next::before{content:'';display:block;width:7px;height:7px;border-top:2px solid currentColor;border-right:2px solid currentColor;transform:translateX(-1.5px) rotate(45deg);box-sizing:border-box}

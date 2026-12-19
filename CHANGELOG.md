@@ -1,3 +1,7 @@
+## 2026-12-19 — Portfolio gallery arrow alignment
+
+- Centered gallery chevron geometrically using CSS rather than font glyph metrics.
+
 ## 2026-12-19 — Cognitioverum portfolio case
 
 - Added five-image design and print case with confirmed quantities; sign production attributed to external contractor. Homepage carousel unchanged.
