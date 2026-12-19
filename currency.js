@@ -61,6 +61,14 @@
         b.setAttribute('aria-pressed',String(b.dataset.currency===(disabled?'GEL':current)));
       }
     }
+    // Catalog-wide contact links inherit the selected remote currency only
+    // while a remote direction is active; general printing contacts stay unchanged.
+    if(document.getElementById('filters'))for(const a of document.querySelectorAll('a[href^="https://wa.me/"]')){
+      if(!a.dataset.currencyWa)a.dataset.currencyWa=a.getAttribute('href');
+      const u=new URL(a.dataset.currencyWa);
+      if(!disabled)u.searchParams.set('text',(u.searchParams.get('text')||'')+'\n\n'+copy.preferred+current);
+      a.href=u.href;
+    }
   }
   function landing(){
     const scope=document.querySelector('[data-currency-landing]');
