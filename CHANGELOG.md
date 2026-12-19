@@ -1,3 +1,7 @@
+## 2026-12-19 — Portfolio control icon alignment
+
+- Replaced glyph and grid-dependent alignment with absolutely positioned geometric icons for gallery and both close controls.
+
 ## 2026-12-19 — Portfolio gallery arrow alignment
 
 - Centered gallery chevron geometrically using CSS rather than font glyph metrics.
