@@ -1,3 +1,7 @@
+## 2026-12-19 — Portfolio modal focus styling
+
+- Removed native outlines, shadows and tap highlights on modal chrome; retained subtle keyboard focus background on close controls.
+
 ## 2026-12-19 — Portfolio scroll lock
 
 - Lock background scrolling while project dialog is open, preserve page position, keep lock during nested photo zoom, restore on close. Browser QA pending.
