@@ -200,3 +200,7 @@ Owner visually accepted all eight service directions (24 localized landings): do
 ### Seasonal maintenance deadlines (Batumi UTC+4)
 Commercial offers end 2027-01-01 00:00: products.js kadrSeasonalActive and S12/S13/S14/S18/S19/S20 discount logic, cart-core.js sendOrder stale-offer guard; retain regular prices. Remove/archive expired offer text and third table column in web-development/index.html and qr-menu/index.html plus en/ and ka/ equivalents (six files); retain regular Service/Offer values, check catalog OfferCatalog for expired offers, remove expired NYFRAME and holiday collection references in index.html/en/index.html/ka/index.html and catalog equivalents if present. Home blocks #web-new-year-offer and #new-year use runtime gating; static offer markup still needs cleanup. Winter decoration ends 2027-01-08 00:00; inspect home/catalog seasonal hero/footer/snow/garland and sound.js; do not remove early. No separate AI price list. Owner to configure search consoles independently; no guaranteed recommendations or indexing.
 
+
+
+## 2026-12-19 — review translations
+Added manually stored EN/KA translations for four existing reviews, localized original/translation controls and language attributes. Original text, ratings, authors, dates and Google links preserved. No external translation service. Georgian wording awaits native review.

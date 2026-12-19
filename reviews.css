@@ -19,3 +19,7 @@
 @media(max-width:899px){.kadr-reviews .reviews-list{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:650px){.kadr-reviews{margin:28px 0;padding-top:20px}.kadr-reviews .reviews-list{display:grid;grid-template-columns:none;grid-auto-flow:column;grid-auto-columns:min(85%,320px);overflow-x:auto;scroll-snap-type:x proximity;overscroll-behavior-inline:contain;scrollbar-width:thin;scrollbar-color:#cdbba5 transparent;padding:0 0 8px;gap:10px}.kadr-reviews .review-card{scroll-snap-align:start;padding:15px}.kadr-reviews .reviews-actions a{padding:9px 8px;font-size:13px}}
 @media(max-width:359px){.kadr-reviews .reviews-actions{grid-template-columns:1fr}}
+
+.kadr-reviews .review-translation{display:flex;flex-wrap:wrap;align-items:center;gap:4px 10px;margin-top:auto;font-size:12px;color:#765c50}
+.kadr-reviews .review-translation-toggle{appearance:none;background:none;border:0;padding:6px 0;min-height:32px;color:var(--ink,#521c20);font:inherit;text-decoration:underline;cursor:pointer;text-align:start}
+.kadr-reviews .review-translation-toggle:focus-visible{outline:2px solid var(--ink,#521c20);outline-offset:3px}

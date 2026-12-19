@@ -39,10 +39,32 @@
         stars.setAttribute('aria-label',(starLabels[locale] || starLabels.en).replace('{n}',String(r.rating)));
         card.append(header,stars);
         if (r.text.trim()) {
-          const quote = create('p','review-text',r.text);
-          if (typeof r.lang === 'string') quote.lang = r.lang;
+          const originalLang = typeof r.lang === 'string' ? r.lang : 'ru';
+          const translation = locale !== originalLang && r.translations && typeof r.translations[locale] === 'string' ? r.translations[locale].trim() : '';
+          const quote = create('p','review-text',translation || r.text);
+          quote.lang = translation ? locale : originalLang;
           quote.dir = 'auto';
           card.append(quote);
+          if (translation) {
+            const labels = {ru:['Перевод','Показать оригинал','Показать перевод'],en:['Translation','Show original','Show translation'],ka:['თარგმანი','ორიგინალის ჩვენება','თარგმანის ჩვენება']}[locale];
+            const controls = create('div','review-translation');
+            const note = create('span','review-translation-note',labels[0]);
+            const toggle = create('button','review-translation-toggle',labels[1]);
+            toggle.type = 'button';
+            quote.id = 'review-text-' + fragment.childNodes.length;
+            toggle.setAttribute('aria-controls',quote.id);
+            quote.setAttribute('aria-live','polite');
+            let original = false;
+            toggle.addEventListener('click',() => {
+              original = !original;
+              quote.textContent = original ? r.text : translation;
+              quote.lang = original ? originalLang : locale;
+              note.hidden = original;
+              toggle.textContent = labels[original ? 2 : 1];
+            });
+            controls.append(note,toggle);
+            card.append(controls);
+          }
         }
         fragment.append(card);
       });
