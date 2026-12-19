@@ -1,3 +1,7 @@
+## 2026-12-19 — Portfolio visual refinement
+
+- Reduced dialog dimensions, separated close control from gallery, compacted typography and tags, full-width mobile CTA, removed redundant descriptions. Visual recheck pending.
+
 ## 2026-12-19 — RU portfolio
 
 - Added Russian portfolio, category filters, project dialogs, image galleries, deep links and WhatsApp CTA. Existing photos reused; unconfirmed specifications omitted. EN/KA pages unchanged. Browser QA pending.
