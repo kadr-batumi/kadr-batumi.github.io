@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-12-19 — customer reviews (maintenance)
+
+Added the homepage customer reviews block after portfolio on RU/EN/KA. `/reviews.json` is the single manually maintained data source: `id`, `author`, `rating` (1–5), `month` (YYYY-MM), `lang`, `text` (empty for rating-only). Original text is shown unchanged; month precision is intentional because supplied screenshots had relative dates. Add/edit/remove entries in this file and deploy; no Google API, third-party widget, avatar downloads or aggregate rating structured data. Google profile: https://maps.app.goo.gl/otsNgVLXDfnFTNmD6?g_st=ic ; review form: https://g.page/r/Cbt5QA9vPduWECE/review. Links always remain available if JSON fails. No changes to commercial data or landing pages.
+
 ## Current status — owner acceptance, 2026-12-11
 
 **Main technical refactoring: COMPLETE. Price reconciliation: ACCEPTED AND CLOSED. Operating mode: maintenance.**

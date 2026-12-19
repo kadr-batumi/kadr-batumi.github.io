@@ -1,0 +1,21 @@
+/* Homepage reviews. Only local assets; no Google API or third-party embeds. */
+.kadr-reviews{margin:36px 0 28px;padding:24px 0 0;border-top:1px solid var(--line,#cdbba5);min-width:0}
+.kadr-reviews h2{text-align:center;margin:0 0 8px}
+.kadr-reviews .reviews-source{text-align:center;font-size:14px;color:#765c50;margin:0 0 20px}
+.kadr-reviews .reviews-list[hidden]{display:none!important}
+.kadr-reviews .reviews-list{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;list-style:none;padding:0;margin:0 0 20px}
+.kadr-reviews .review-card{display:flex;flex-direction:column;gap:12px;padding:18px;border:1px solid var(--line,#cdbba5);border-radius:16px;background:#fcf7ed;min-width:0;overflow-wrap:anywhere}
+.kadr-reviews .review-header{display:flex;align-items:center;gap:10px;min-width:0}
+.kadr-reviews .review-initial{width:40px;height:40px;flex:0 0 40px;border-radius:50%;display:grid;place-items:center;background:#eaddca;color:var(--ink,#521c20);font-weight:700;font-size:15px}
+.kadr-reviews .review-person{min-width:0;display:flex;flex-direction:column;gap:2px}
+.kadr-reviews .review-name{font-size:15px;line-height:1.35;font-weight:650}
+.kadr-reviews .review-date{font-size:12px;color:#765c50;line-height:1.4}
+.kadr-reviews .review-stars{color:#a16b19;font-size:19px;letter-spacing:2px;line-height:1.1;white-space:nowrap}
+.kadr-reviews .review-text{font-size:15px;line-height:1.55;color:var(--ink,#521c20);margin:0;white-space:pre-line}
+.kadr-reviews .reviews-actions{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;max-width:560px;margin:0 auto}
+.kadr-reviews .reviews-actions a{display:flex;align-items:center;justify-content:center;box-sizing:border-box;min-height:46px;padding:10px 14px;border:1px solid var(--line,#cdbba5);border-radius:12px;text-align:center;text-decoration:none;font-size:14px;line-height:1.4;overflow-wrap:anywhere}
+.kadr-reviews .reviews-actions a.btn{border-color:#551e20}
+.kadr-reviews .reviews-actions a:focus-visible,.kadr-reviews .reviews-list:focus-visible{outline:2px solid var(--ink,#521c20);outline-offset:3px}
+@media(max-width:899px){.kadr-reviews .reviews-list{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:650px){.kadr-reviews{margin:28px 0;padding-top:20px}.kadr-reviews .reviews-list{display:grid;grid-template-columns:none;grid-auto-flow:column;grid-auto-columns:min(85%,320px);overflow-x:auto;scroll-snap-type:x proximity;overscroll-behavior-inline:contain;scrollbar-width:thin;scrollbar-color:#cdbba5 transparent;padding:0 0 8px;gap:10px}.kadr-reviews .review-card{scroll-snap-align:start;padding:15px}.kadr-reviews .reviews-actions a{padding:9px 8px;font-size:13px}}
+@media(max-width:359px){.kadr-reviews .reviews-actions{grid-template-columns:1fr}}
