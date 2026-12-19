@@ -1,3 +1,7 @@
+## 2026-12-19 — Portfolio scroll lock
+
+- Lock background scrolling while project dialog is open, preserve page position, keep lock during nested photo zoom, restore on close. Browser QA pending.
+
 ## 2026-12-19 — Portfolio visual refinement
 
 - Reduced dialog dimensions, separated close control from gallery, compacted typography and tags, full-width mobile CTA, removed redundant descriptions. Visual recheck pending.
