@@ -5,6 +5,22 @@
       "ru": "Карточки благодарности EFIRALE",
       "en": "EFIRALE thank-you cards",
       "ka": "EFIRALE-ის სამადლობელი ბარათები"
+    },
+    "id": "efirale-thank-you-cards",
+    "featured": true,
+    "categories": [
+      "print"
+    ],
+    "images": [
+      "/assets/works/efirale-thank-you-cards.webp"
+    ],
+    "description": {
+      "ru": "Карточки благодарности для EFIRALE."
+    },
+    "tags": {
+      "ru": [
+        "Карточки"
+      ]
     }
   },
   {
@@ -13,6 +29,24 @@
       "ru": "Визитки Atmosphere by Natali",
       "en": "Atmosphere by Natali business cards",
       "ka": "Atmosphere by Natali-ის სავიზიტო ბარათები"
+    },
+    "id": "atmosphere-business-cards",
+    "featured": true,
+    "categories": [
+      "print",
+      "design"
+    ],
+    "images": [
+      "/assets/works/atmosphere-business-cards.webp"
+    ],
+    "description": {
+      "ru": "Визитки для салона Atmosphere by Natali."
+    },
+    "tags": {
+      "ru": [
+        "Визитки",
+        "Дизайн"
+      ]
     }
   },
   {
@@ -21,6 +55,22 @@
       "ru": "Сертификаты Good Girls",
       "en": "Good Girls gift certificates",
       "ka": "Good Girls-ის სასაჩუქრე სერტიფიკატები"
+    },
+    "id": "good-girls-gift-certificates",
+    "featured": true,
+    "categories": [
+      "print"
+    ],
+    "images": [
+      "/assets/works/good-girls-gift-certificates.webp"
+    ],
+    "description": {
+      "ru": "Подарочные сертификаты Good Girls."
+    },
+    "tags": {
+      "ru": [
+        "Сертификаты"
+      ]
     }
   },
   {
@@ -29,6 +79,22 @@
       "ru": "Винные этикетки Ninia’s Garden",
       "en": "Ninia’s Garden wine labels",
       "ka": "Ninia’s Garden-ის ღვინის ეტიკეტები"
+    },
+    "id": "ninias-garden-wine-labels",
+    "featured": true,
+    "categories": [
+      "print"
+    ],
+    "images": [
+      "/assets/works/ninias-garden-wine-labels.webp"
+    ],
+    "description": {
+      "ru": "Винные этикетки Ninia’s Garden."
+    },
+    "tags": {
+      "ru": [
+        "Этикетки"
+      ]
     }
   },
   {
@@ -37,6 +103,22 @@
       "ru": "Подарочные сертификаты",
       "en": "Gift certificates",
       "ka": "სასაჩუქრე სერტიფიკატები"
+    },
+    "id": "gift-certificates-100-gel",
+    "featured": true,
+    "categories": [
+      "print"
+    ],
+    "images": [
+      "/assets/works/gift-certificates-100-gel.webp"
+    ],
+    "description": {
+      "ru": "Печать подарочных сертификатов."
+    },
+    "tags": {
+      "ru": [
+        "Сертификаты"
+      ]
     }
   },
   {
@@ -45,6 +127,22 @@
       "ru": "Визитки Alexander Grudinin",
       "en": "Alexander Grudinin business cards",
       "ka": "Alexander Grudinin-ის სავიზიტო ბარათები"
+    },
+    "id": "ag-business-cards",
+    "featured": true,
+    "categories": [
+      "print"
+    ],
+    "images": [
+      "/assets/works/ag-business-cards.webp"
+    ],
+    "description": {
+      "ru": "Визитки Alexander Grudinin."
+    },
+    "tags": {
+      "ru": [
+        "Визитки"
+      ]
     }
   },
   {
@@ -53,6 +151,22 @@
       "ru": "Карточки Halisi",
       "en": "Halisi cards",
       "ka": "Halisi-ის ბარათები"
+    },
+    "id": "halisi-cards",
+    "featured": true,
+    "categories": [
+      "print"
+    ],
+    "images": [
+      "/assets/works/halisi-cards.webp"
+    ],
+    "description": {
+      "ru": "Карточки Halisi."
+    },
+    "tags": {
+      "ru": [
+        "Карточки"
+      ]
     }
   },
   {
@@ -61,6 +175,22 @@
       "ru": "Художественная печать",
       "en": "Art print",
       "ka": "მხატვრული ნამუშევრის ბეჭდვა"
+    },
+    "id": "sea-art-print",
+    "featured": true,
+    "categories": [
+      "print"
+    ],
+    "images": [
+      "/assets/works/sea-art-print.webp"
+    ],
+    "description": {
+      "ru": "Печать художественной иллюстрации."
+    },
+    "tags": {
+      "ru": [
+        "Художественная печать"
+      ]
     }
   },
   {
@@ -69,6 +199,22 @@
       "ru": "Стикеры KTKV",
       "en": "KTKV stickers",
       "ka": "KTKV-ის სტიკერები"
+    },
+    "id": "ktkv-stickers",
+    "featured": true,
+    "categories": [
+      "print"
+    ],
+    "images": [
+      "/assets/works/ktkv-stickers.webp"
+    ],
+    "description": {
+      "ru": "Печать стикеров KTKV."
+    },
+    "tags": {
+      "ru": [
+        "Стикеры"
+      ]
     }
   },
   {
@@ -77,6 +223,22 @@
       "ru": "Наклейки с орнаментом",
       "en": "Ornamental stickers",
       "ka": "ორნამენტული სტიკერები"
+    },
+    "id": "ornamental-stickers",
+    "featured": true,
+    "categories": [
+      "print"
+    ],
+    "images": [
+      "/assets/works/ornamental-stickers.webp"
+    ],
+    "description": {
+      "ru": "Печать наклеек с орнаментом."
+    },
+    "tags": {
+      "ru": [
+        "Наклейки"
+      ]
     }
   }
 ]

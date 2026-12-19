@@ -1,3 +1,7 @@
+## 2026-12-19 — RU portfolio
+
+- Added Russian portfolio, category filters, project dialogs, image galleries, deep links and WhatsApp CTA. Existing photos reused; unconfirmed specifications omitted. EN/KA pages unchanged. Browser QA pending.
+
 # Changelog
 
 ## 2026-12-19 — international starting prices (maintenance)
