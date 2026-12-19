@@ -1,3 +1,7 @@
+## 2026-12-19 — Portfolio catalog visual consistency
+
+- Matched catalog dialog palette, backdrop, close button geometry, typography and control radii. Browser visual QA pending.
+
 ## 2026-12-19 — Portfolio control icon alignment
 
 - Replaced glyph and grid-dependent alignment with absolutely positioned geometric icons for gallery and both close controls.

@@ -17,3 +17,13 @@
 .portfolio-next::before{clip-path:polygon(25% 12%,37% 0,87% 50%,37% 100%,25% 88%,63% 50%);width:10px!important;height:12px!important;left:47.5%!important}
 .portfolio-next::after,.portfolio-close::after,.portfolio-zoom button::after{content:none!important}
 .portfolio-close:focus:not(:focus-visible),.portfolio-zoom button:focus:not(:focus-visible){background:#fcf7ed}
+
+/* Match catalog calculator visual tokens and close geometry. */
+.portfolio-dialog,.portfolio-zoom{background:#fcf8ef;color:#521c20;border:1px solid #cdbba5;border-radius:16px}
+.portfolio-dialog::backdrop,.portfolio-zoom::backdrop{background:#29151199}
+.portfolio-close,.portfolio-zoom button{width:40px;height:40px;min-width:40px;min-height:40px;border:1px solid #cdbba5;border-radius:50%;background:transparent!important;color:#521c20;box-shadow:none!important;transition:none;-webkit-tap-highlight-color:transparent}
+.portfolio-close::before,.portfolio-close::after,.portfolio-zoom button::before,.portfolio-zoom button::after{content:''!important;position:absolute!important;display:block!important;left:50%!important;top:50%!important;width:14px!important;height:1.5px!important;background:currentColor!important;clip-path:none!important;border:0!important;margin:0!important;transform:translate(-50%,-50%) rotate(45deg)!important;pointer-events:none}
+.portfolio-close::after,.portfolio-zoom button::after{transform:translate(-50%,-50%) rotate(-45deg)!important}
+.portfolio-close:focus-visible,.portfolio-zoom button:focus-visible{outline:2px solid #79645a!important;outline-offset:2px}
+.portfolio-content h2{font-family:inherit;font-weight:600;font-size:clamp(20px,3vw,24px);line-height:1.3;color:#521c20}
+.portfolio-content h3{font-family:inherit;font-weight:600;color:#521c20}.portfolio-content p{color:#79645a}.portfolio-tags span{background:#f0e6d6;border-color:#cdbba5;border-radius:9px;color:#521c20}.portfolio-actions a{border-radius:12px}.portfolio-actions .order{background:#521c20;color:#fff}.portfolio-gallery.more:not(.at-end)::after{background:linear-gradient(90deg,transparent,#fcf8ef)}.portfolio-next{background:#fcf8ef;outline:none;box-shadow:none;-webkit-tap-highlight-color:transparent}.portfolio-next::before{left:50%!important;clip-path:polygon(19% 12%,35% 0,81% 50%,35% 100%,19% 88%,57% 50%)}
