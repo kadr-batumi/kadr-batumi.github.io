@@ -1,3 +1,7 @@
+## 2026-12-19 — Cognitioverum portfolio case
+
+- Added five-image design and print case with confirmed quantities; sign production attributed to external contractor. Homepage carousel unchanged.
+
 ## 2026-12-19 — Kimbap design case
 
 - Added two-image Russian design-only case. Homepage carousel respects featured=false; existing ten featured photos retained.

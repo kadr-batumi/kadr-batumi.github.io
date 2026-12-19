@@ -399,5 +399,44 @@
         "QR-код"
       ]
     }
+  },
+  {
+    "id": "cognitioverum",
+    "src": "/assets/works/bookshop-printed-products.webp",
+    "alt": {
+      "ru": "Независимый книжный магазин «Cognitioverum»"
+    },
+    "featured": false,
+    "categories": [
+      "design",
+      "print"
+    ],
+    "images": [
+      "/assets/works/bookshop-printed-products.webp",
+      "/assets/works/bookshop-sign-design.webp",
+      "/assets/works/bookshop-sign-installed.webp",
+      "/assets/works/bookshop-business-card.webp",
+      "/assets/works/bookshop-loyalty-card.webp"
+    ],
+    "title": {
+      "ru": "Независимый книжный магазин «Cognitioverum»"
+    },
+    "description": {
+      "ru": "Разработка фирменного оформления независимого книжного магазина в Краснодаре и изготовление полиграфии и объёмных стикеров."
+    },
+    "task": {
+      "ru": "Объединить оформление магазина, рекламные материалы и программу лояльности в едином визуальном стиле."
+    },
+    "solution": {
+      "ru": "Разработали макеты вывески, визиток и карт лояльности с оливковой палитрой и литературной символикой. Изготовили полиграфию и объёмные стикеры. Вывеску изготовил сторонний подрядчик."
+    },
+    "tags": {
+      "ru": [
+        "Фирменный стиль",
+        "Дизайн вывески",
+        "Визитки и карты лояльности · 1000 шт.",
+        "Объёмные стикеры · 200 шт."
+      ]
+    }
   }
 ]
