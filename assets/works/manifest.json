@@ -1,6 +1,30 @@
 [
   {
-    "src": "/assets/works/ninias-wine-labels.jpeg",
+    "src": "/assets/works/efirale-thank-you-cards.webp",
+    "alt": {
+      "ru": "Карточки благодарности EFIRALE",
+      "en": "EFIRALE thank-you cards",
+      "ka": "EFIRALE-ის სამადლობელი ბარათები"
+    }
+  },
+  {
+    "src": "/assets/works/atmosphere-business-cards.webp",
+    "alt": {
+      "ru": "Визитки Atmosphere by Natali",
+      "en": "Atmosphere by Natali business cards",
+      "ka": "Atmosphere by Natali-ის სავიზიტო ბარათები"
+    }
+  },
+  {
+    "src": "/assets/works/good-girls-gift-certificates.webp",
+    "alt": {
+      "ru": "Сертификаты Good Girls",
+      "en": "Good Girls gift certificates",
+      "ka": "Good Girls-ის სასაჩუქრე სერტიფიკატები"
+    }
+  },
+  {
+    "src": "/assets/works/ninias-garden-wine-labels.webp",
     "alt": {
       "ru": "Винные этикетки Ninia’s Garden",
       "en": "Ninia’s Garden wine labels",
@@ -8,7 +32,39 @@
     }
   },
   {
-    "src": "/assets/works/ktkv-stickers.jpeg",
+    "src": "/assets/works/gift-certificates-100-gel.webp",
+    "alt": {
+      "ru": "Подарочные сертификаты",
+      "en": "Gift certificates",
+      "ka": "სასაჩუქრე სერტიფიკატები"
+    }
+  },
+  {
+    "src": "/assets/works/ag-business-cards.webp",
+    "alt": {
+      "ru": "Визитки Alexander Grudinin",
+      "en": "Alexander Grudinin business cards",
+      "ka": "Alexander Grudinin-ის სავიზიტო ბარათები"
+    }
+  },
+  {
+    "src": "/assets/works/halisi-cards.webp",
+    "alt": {
+      "ru": "Карточки Halisi",
+      "en": "Halisi cards",
+      "ka": "Halisi-ის ბარათები"
+    }
+  },
+  {
+    "src": "/assets/works/sea-art-print.webp",
+    "alt": {
+      "ru": "Художественная печать",
+      "en": "Art print",
+      "ka": "მხატვრული ნამუშევრის ბეჭდვა"
+    }
+  },
+  {
+    "src": "/assets/works/ktkv-stickers.webp",
     "alt": {
       "ru": "Стикеры KTKV",
       "en": "KTKV stickers",
@@ -16,35 +72,11 @@
     }
   },
   {
-    "src": "/assets/works/darius-gift-certificate.jpeg",
+    "src": "/assets/works/ornamental-stickers.webp",
     "alt": {
-      "ru": "Подарочный сертификат Darius Massage",
-      "en": "Darius Massage gift certificate",
-      "ka": "Darius Massage-ის სასაჩუქრე სერტიფიკატი"
-    }
-  },
-  {
-    "src": "/assets/works/amedeo-qr-card.jpeg",
-    "alt": {
-      "ru": "QR-карточка ресторана AMEDEO",
-      "en": "AMEDEO restaurant QR card",
-      "ka": "რესტორან AMEDEO-ს QR ბარათი"
-    }
-  },
-  {
-    "src": "/assets/works/amedeo-gift-certificates.jpeg",
-    "alt": {
-      "ru": "Подарочные сертификаты AMEDEO",
-      "en": "AMEDEO gift certificates",
-      "ka": "AMEDEO-ს სასაჩუქრე სერტიფიკატები"
-    }
-  },
-  {
-    "src": "/assets/works/printed-illustrated-portrait.jpeg",
-    "alt": {
-      "ru": "Печать художественного портрета",
-      "en": "Printed illustrated portrait",
-      "ka": "ილუსტრირებული პორტრეტის ბეჭდვა"
+      "ru": "Наклейки с орнаментом",
+      "en": "Ornamental stickers",
+      "ka": "ორნამენტული სტიკერები"
     }
   }
 ]
