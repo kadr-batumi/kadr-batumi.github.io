@@ -1,5 +1,12 @@
 # Changelog
 
+## 2026-12-19 — international starting prices (maintenance)
+
+Owner approved fixed GEL/RUB/USD prices for S0–S22, with base GEL tariffs unchanged. Public international rates are in `currency.js`; the approved master workbook tab is «Валютный прайс». Existing print product and calculator tariffs remain in GEL. Selection is stored independently of locale in `kadr-currency-v1`; print temporarily locks the control to GEL without overwriting the remote choice. Direct links accept `?currency=GEL|RUB|USD` alongside existing product query/hash. Cart and WhatsApp retain separate fixed print sums and individual quote requests; the latter use chosen currency, ISO codes in messages, and no artificial total or payment guarantee. Checkout analytics reports GEL print value only and quote_currency separately. Design/web/QR pages share the control and retain GEL static HTML/JSON-LD, canonical links, hreflang and sitemap. Six approved SKUs retain exact 20% promotion until 2027-01-01 00:00 Tbilisi. Terms clause 3 and corresponding legal Markdown synchronized; currency/payment method agreed with client before work.
+
+Tests: all eight existing native Node regression suites passed, with expected WhatsApp print suffix updated from ₾ to GEL; new tests/currency.test.cjs (990 checks) passed. Physical Safari and live WhatsApp delivery not verified; no messages sent. Keep manual pricing updates in the master workbook and currency.js synchronized. No external exchange API, backend, or ongoing refactor.
+
+
 ## 2026-12-19 — simplify New Year homepage section (maintenance)
 
 Removed the New Year collection heading and three consumer cards (gift box, postcards, framed photo) from the RU/EN/KA homepage markup. Preserved the divider, corporate New Year card and its existing dialog, date gating and analytics. The 20% web/QR offer, catalog, pricing and other homepage sections are unchanged.
@@ -192,3 +199,4 @@ Owner visually accepted all eight service directions (24 localized landings): do
 
 ### Seasonal maintenance deadlines (Batumi UTC+4)
 Commercial offers end 2027-01-01 00:00: products.js kadrSeasonalActive and S12/S13/S14/S18/S19/S20 discount logic, cart-core.js sendOrder stale-offer guard; retain regular prices. Remove/archive expired offer text and third table column in web-development/index.html and qr-menu/index.html plus en/ and ka/ equivalents (six files); retain regular Service/Offer values, check catalog OfferCatalog for expired offers, remove expired NYFRAME and holiday collection references in index.html/en/index.html/ka/index.html and catalog equivalents if present. Home blocks #web-new-year-offer and #new-year use runtime gating; static offer markup still needs cleanup. Winter decoration ends 2027-01-08 00:00; inspect home/catalog seasonal hero/footer/snow/garland and sound.js; do not remove early. No separate AI price list. Owner to configure search consoles independently; no guaranteed recommendations or indexing.
+

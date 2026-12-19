@@ -4,7 +4,7 @@
 
 1. Providers: Rybka Dmitrii and Rybka Bella. Printing and graphic design services are provided remotely; there is no physical retail outlet.
 2. Adding items to the cart or opening WhatsApp does not constitute acceptance of an order. Orders are accepted after the items, price, deadlines and payment terms are agreed in correspondence.
-3. Prices are in GEL according to the catalogue and quantity-based rates. Non-standard orders are quoted separately before work begins. A 50% advance payment applies; regular customers may pay afterwards by agreement. Payment is accepted in cash or by bank transfer.
+3. Printing prices are listed in GEL. Starting prices for design and development are available in GEL, RUB and USD. The final price, payment currency and payment method are agreed before work starts. Non-standard orders are quoted separately before work begins. A 50% advance payment applies; regular customers may pay afterwards by agreement. Payment is accepted in cash or by bank transfer.
 4. Deadlines are agreed individually. Collection takes place at an agreed location or through a courier arranged by the customer. Completed products are stored free of charge for 30 calendar days following notification; further storage is agreed separately.
 5. Customers are warned about inadequate source quality before printing; printing proceeds after approval. Restoration and resolution enhancement may cost extra. Acceptable differences between screen and print colours do not remove liability for defects.
 6. All revisions within the original brief are included. New requirements and concepts are charged separately by agreement. Editable source files are supplied only by separate agreement for an additional fee.
@@ -45,3 +45,4 @@ Rybka Dmitrii, Rybka Bella.
 dmitriy.ribka.02@gmail.com
 WhatsApp: +995 568 99 70 63
 https://kadr-batumi.github.io
+

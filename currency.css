@@ -1,0 +1,16 @@
+/* Scoped to the catalog, custom-service landings and basket. */
+.kadr-currency-heading{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.kadr-currency-heading>h1,.kadr-currency-heading>h2{margin:0;min-width:0}
+.catalog-intro.kadr-currency-heading{display:flex;align-items:center;justify-content:space-between}
+.kadr-currency-control{display:inline-flex;align-items:center;flex:none;gap:3px;padding:4px;border:1px solid #cbb9a7;border-radius:14px;background:transparent}
+.kadr-currency-control[hidden],[data-currency-offer-column][hidden]{display:none!important}
+.kadr-currency-control button{font:inherit;font-size:18px;font-weight:600;min-width:38px;min-height:38px;padding:4px 8px;border:0;border-radius:10px;background:transparent;color:#501d22;cursor:pointer}
+.kadr-currency-control button[aria-pressed="true"]{background:#501d22;color:#fff9ed}
+.kadr-currency-control button:disabled{color:#9c9187;background:transparent;opacity:.65;cursor:default}
+.kadr-currency-control button:focus-visible{outline:2px solid #501d22;outline-offset:2px}
+.kadr-currency-heading .kadr-currency-control{margin-left:auto}
+.kadr-basket-currency{display:flex;justify-content:flex-end;margin:0 0 12px}
+.kadr-basket-currency[hidden]{display:none}
+@media(max-width:360px){.kadr-currency-control{gap:1px;padding:3px}.kadr-currency-control button{min-width:32px;min-height:36px;padding:3px 6px}.kadr-currency-heading{gap:8px}}
+
+.catalog-page .catalog-intro.kadr-currency-heading{margin-bottom:24px}.catalog-page .catalog-intro.kadr-currency-heading h1{margin-bottom:0}
