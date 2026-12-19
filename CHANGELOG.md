@@ -1,3 +1,7 @@
+## 2026-12-19 — Approved RU portfolio content
+
+- Filled ten existing projects with approved titles, descriptions, tags and features; preserved image paths and IDs. EFIRALE consent confirmed; HALISI link withheld pending verification. EN/KA unchanged.
+
 ## 2026-12-19 — Portfolio modal focus styling
 
 - Removed native outlines, shadows and tap highlights on modal chrome; retained subtle keyboard focus background on close controls.
