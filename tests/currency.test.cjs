@@ -34,7 +34,7 @@ for(const lang of ['ru','en','ka'])for(const active of [true,false]){
    eq(message.includes(c.product(api.products.find(p=>p.id==='S12'),false,true)),true);
    eq(message.includes(c.preferred()),true);
  }
- cache['kadr-currency-v1']='USD';listeners.storage.forEach(fn=>fn({key:'kadr-currency-v1',newValue:'USD'}));eq(c.current,'USD');
+ cache['kadr-currency-v1']='RUB';listeners.storage.forEach(fn=>fn({key:'kadr-currency-v1',newValue:'RUB'}));eq(c.current,'RUB');eq(replaced,location.href.replace('currency=USD','currency=RUB'));
  eq(api.totals().sum,1000);
 }
 console.log('Currency price, promotion boundary, cart, storage and WhatsApp checks:',n);

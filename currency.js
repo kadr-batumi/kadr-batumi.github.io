@@ -26,9 +26,14 @@
   function select(v){
     if(!codes.includes(v))return;
     save(v);
-    const u=new URL(location.href);
-    if(u.searchParams.has('currency')){u.searchParams.set('currency',v);history.replaceState(history.state,'',u)}
+    syncUrl();
     window.dispatchEvent(new Event('kadr-currency-change'));
+  }
+  function syncUrl(){
+    const u=new URL(location.href);
+    if(u.searchParams.has('currency')&&u.searchParams.get('currency')!==current){
+      u.searchParams.set('currency',current);history.replaceState(history.state,'',u.href);
+    }
   }
   function remote(id){return Object.prototype.hasOwnProperty.call(prices,id)}
   function amount(p,regular=false,currency=current){
@@ -85,8 +90,8 @@
     }
   }
   window.KadrCurrency={key,prices,remote,amount,format,product,select,controls,landing,get current(){return current},preferred:()=>copy.preferred+current};
-  window.addEventListener('storage',e=>{if(e.key===key||e.key===null){current=read();window.dispatchEvent(new Event('kadr-currency-change'))}});
-  window.addEventListener('pageshow',()=>{const v=read();if(v!==current){current=v;window.dispatchEvent(new Event('kadr-currency-change'))}landing()});
+  window.addEventListener('storage',e=>{if(e.key===key||e.key===null){current=read();syncUrl();window.dispatchEvent(new Event('kadr-currency-change'))}});
+  window.addEventListener('pageshow',()=>{const v=read();if(v!==current){current=v;syncUrl();window.dispatchEvent(new Event('kadr-currency-change'))}landing()});
   window.addEventListener('kadr-currency-change',landing);
   document.addEventListener('DOMContentLoaded',landing);
 })();
