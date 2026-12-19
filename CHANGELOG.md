@@ -204,3 +204,7 @@ Commercial offers end 2027-01-01 00:00: products.js kadrSeasonalActive and S12/S
 
 ## 2026-12-19 — review translations
 Added manually stored EN/KA translations for four existing reviews, localized original/translation controls and language attributes. Original text, ratings, authors, dates and Google links preserved. No external translation service. Georgian wording awaits native review.
+
+
+## 2026-12-19 — homepage positioning
+Updated visible hero heading and copy in RU/EN/KA to distinguish local printing from worldwide design and web development. Metadata, structured data, URLs and styles unchanged.
