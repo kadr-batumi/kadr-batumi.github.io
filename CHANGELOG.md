@@ -1,3 +1,7 @@
+## 2026-12-19 — Kimbap design case
+
+- Added two-image Russian design-only case. Homepage carousel respects featured=false; existing ten featured photos retained.
+
 ## 2026-12-19 — Approved RU portfolio content
 
 - Filled ten existing projects with approved titles, descriptions, tags and features; preserved image paths and IDs. EFIRALE consent confirmed; HALISI link withheld pending verification. EN/KA unchanged.
