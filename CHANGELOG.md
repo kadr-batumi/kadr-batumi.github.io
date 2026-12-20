@@ -1,3 +1,8 @@
+## 2026-12-20 — Localized portfolio navigation and footer
+
+- Matched EN/KA portfolio footer accordion initialization to RU (collapsed on mobile, expanded on desktop).
+- Added localized portfolio links to mobile and desktop catalog navigation in RU/EN/KA.
+
 ## 2026-12-20 — Portfolio logo fix
 
 - Corrected shared logo paths in English and Georgian portfolio headers and footers.
