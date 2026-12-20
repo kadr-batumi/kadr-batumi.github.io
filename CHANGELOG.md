@@ -273,3 +273,8 @@ Added manually stored EN/KA translations for four existing reviews, localized or
 
 ## 2026-12-19 — homepage positioning
 Updated visible hero heading and copy in RU/EN/KA to distinguish local printing from worldwide design and web development. Metadata, structured data, URLs and styles unchanged.
+
+## 2026-12-20 — legal documents completion
+- Updated RU, EN and KA privacy policies to disclose Cloudflare Pages as the primary host and GitHub Pages as the active backup host.
+- Recorded completion of the legal-document update and final audit in README and HANDOFF.
+- Added `TECHNICAL_BACKLOG.md` for follow-up work intentionally outside this legal-document change.
