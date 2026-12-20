@@ -1,3 +1,7 @@
+## 2026-12-20 — Portfolio logo fix
+
+- Corrected shared logo paths in English and Georgian portfolio headers and footers.
+
 ## 2026-12-20 — English and Georgian portfolio
 
 - Localized all 17 cases, filters, modal controls and order messages; added localized portfolio pages, home navigation and sitemap alternates. Shared CSS and images retained.
