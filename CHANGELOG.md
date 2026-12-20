@@ -1,3 +1,7 @@
+## 2026-12-20 — Development portfolio
+
+- Added five Russian development cases with uploaded covers, no external project links or status labels. Existing carousel and other locales unchanged.
+
 ## 2026-12-19 — Portfolio catalog visual consistency
 
 - Matched catalog dialog palette, backdrop, close button geometry, typography and control radii. Browser visual QA pending.

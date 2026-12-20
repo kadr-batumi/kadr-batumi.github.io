@@ -438,5 +438,183 @@
         "Объёмные стикеры · 200 шт."
       ]
     }
+  },
+  {
+    "id": "kadr-web",
+    "src": "/assets/works/KADR-portfolio-v2.webp",
+    "alt": {
+      "ru": "КАДР · интернет-каталог"
+    },
+    "featured": false,
+    "categories": [
+      "web"
+    ],
+    "images": [
+      "/assets/works/KADR-portfolio-v2.webp"
+    ],
+    "title": {
+      "ru": "КАДР · интернет-каталог"
+    },
+    "description": {
+      "ru": "Многоязычный сайт студии печати и дизайна с интерактивным каталогом услуг."
+    },
+    "task": {
+      "ru": "Упростить расчёт стоимости и оформление заявок."
+    },
+    "solution": {
+      "ru": "Калькуляторы стоимости, корзина, интеграция WhatsApp, переключение валют, портфолио, SEO и аналитика."
+    },
+    "tags": {
+      "ru": [
+        "HTML",
+        "CSS",
+        "JavaScript",
+        "JSON",
+        "GitHub Pages",
+        "GA4",
+        "SEO",
+        "RU / EN / KA"
+      ]
+    }
+  },
+  {
+    "id": "velora-estate",
+    "src": "/assets/works/VELORA-Estate-portfolio.webp",
+    "alt": {
+      "ru": "VELORA Estate · каталог недвижимости"
+    },
+    "featured": false,
+    "categories": [
+      "web"
+    ],
+    "images": [
+      "/assets/works/VELORA-Estate-portfolio.webp"
+    ],
+    "title": {
+      "ru": "VELORA Estate · каталог недвижимости"
+    },
+    "description": {
+      "ru": "Адаптивный сайт для поиска и просмотра недвижимости."
+    },
+    "task": {
+      "ru": "Упростить подбор объектов и отправку заявок."
+    },
+    "solution": {
+      "ru": "Интерактивный каталог, фильтрация, избранное, карточки объектов и механизм отправки заявок."
+    },
+    "tags": {
+      "ru": [
+        "HTML",
+        "CSS",
+        "JavaScript",
+        "JSON",
+        "UI/UX",
+        "Интерактивный каталог"
+      ]
+    }
+  },
+  {
+    "id": "mono-finance",
+    "src": "/assets/works/MONO-portfolio.webp",
+    "alt": {
+      "ru": "MONO Finance · финансовое приложение"
+    },
+    "featured": false,
+    "categories": [
+      "web"
+    ],
+    "images": [
+      "/assets/works/MONO-portfolio.webp"
+    ],
+    "title": {
+      "ru": "MONO Finance · финансовое приложение"
+    },
+    "description": {
+      "ru": "Приложение для учёта личных финансов и анализа денежных потоков."
+    },
+    "task": {
+      "ru": "Объединить операции, счета и аналитику в одном интерфейсе."
+    },
+    "solution": {
+      "ru": "Мультивалютный учёт, категоризация операций, финансовая аналитика и локальное хранение данных."
+    },
+    "tags": {
+      "ru": [
+        "FinTech",
+        "Local-first",
+        "Мультивалютность",
+        "Product Design",
+        "UI/UX"
+      ]
+    }
+  },
+  {
+    "id": "do-it-app",
+    "src": "/assets/works/do-it-app.webp",
+    "alt": {
+      "ru": "DO IT. · управление задачами"
+    },
+    "featured": false,
+    "categories": [
+      "web"
+    ],
+    "images": [
+      "/assets/works/do-it-app.webp"
+    ],
+    "title": {
+      "ru": "DO IT. · управление задачами"
+    },
+    "description": {
+      "ru": "Приложение для организации задач, проектов и рабочего времени."
+    },
+    "task": {
+      "ru": "Упростить ежедневное планирование."
+    },
+    "solution": {
+      "ru": "Единый интерфейс задач, календаря, проектов и инструментов планирования."
+    },
+    "tags": {
+      "ru": [
+        "Веб-приложение",
+        "Product Design",
+        "UI/UX",
+        "Управление задачами"
+      ]
+    }
+  },
+  {
+    "id": "quiet-bay-app",
+    "src": "/assets/works/quiet-bay-app.webp",
+    "alt": {
+      "ru": "Тихая бухта · интерактивный мир"
+    },
+    "featured": false,
+    "categories": [
+      "web"
+    ],
+    "images": [
+      "/assets/works/quiet-bay-app.webp"
+    ],
+    "title": {
+      "ru": "Тихая бухта · интерактивный мир"
+    },
+    "description": {
+      "ru": "Интерактивное веб-приложение с исследованием острова, персонажами и игровыми механиками."
+    },
+    "task": {
+      "ru": "Создать атмосферное цифровое пространство для мобильных устройств."
+    },
+    "solution": {
+      "ru": "Интерактивная карта, исследование локаций, взаимодействие с персонажами и индивидуальное визуальное оформление."
+    },
+    "tags": {
+      "ru": [
+        "Веб-приложение",
+        "Game Design",
+        "Интерактивная карта",
+        "UI/UX",
+        "Игровые механики"
+      ]
+    }
   }
 ]
