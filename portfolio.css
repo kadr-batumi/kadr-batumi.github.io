@@ -27,3 +27,15 @@
 .portfolio-close:focus-visible,.portfolio-zoom button:focus-visible{outline:2px solid #79645a!important;outline-offset:2px}
 .portfolio-content h2{font-family:inherit;font-weight:600;font-size:clamp(20px,3vw,24px);line-height:1.3;color:#521c20}
 .portfolio-content h3{font-family:inherit;font-weight:600;color:#521c20}.portfolio-content p{color:#79645a}.portfolio-tags span{background:#f0e6d6;border-color:#cdbba5;border-radius:9px;color:#521c20}.portfolio-actions a{border-radius:12px}.portfolio-actions .order{background:#521c20;color:#fff}.portfolio-gallery.more:not(.at-end)::after{background:linear-gradient(90deg,transparent,#fcf8ef)}.portfolio-next{background:#fcf8ef;outline:none;box-shadow:none;-webkit-tap-highlight-color:transparent}.portfolio-next::before{left:50%!important;clip-path:polygon(19% 12%,35% 0,81% 50%,35% 100%,19% 88%,57% 50%)}
+
+/* Final modal chrome: no touch focus halo; separate image toolbar. */
+.portfolio-dialog .portfolio-close,.portfolio-zoom > button,.portfolio-dialog .portfolio-next{outline:none!important;outline-offset:0!important;box-shadow:none!important;filter:none!important;-webkit-tap-highlight-color:transparent;background:#fcf8ef!important;color:#521c20;}
+.portfolio-dialog .portfolio-close:focus-visible,.portfolio-zoom > button:focus-visible,.portfolio-dialog .portfolio-next:focus-visible{outline:none!important;box-shadow:none!important;border-color:#79645a;}
+.portfolio-dialog .portfolio-close:hover,.portfolio-zoom > button:hover,.portfolio-dialog .portfolio-next:hover{background:#f0e6d6!important;}
+.portfolio-zoom{width:min(calc(100% - 28px),900px);max-height:88dvh;padding:12px 14px 14px;overflow:hidden;box-sizing:border-box;}
+.portfolio-zoom[open]{display:flex;flex-direction:column;align-items:center;gap:10px;}
+.portfolio-zoom > button{position:relative;top:auto;right:auto;align-self:flex-end;flex:none;margin:0;}
+.portfolio-zoom > img{width:auto;max-width:100%;height:auto;max-height:calc(88dvh - 80px);min-height:0;object-fit:contain;border-radius:10px;flex:0 1 auto;}
+.portfolio-zoom::backdrop{background:rgba(41,21,17,.25);}
+.portfolio-content{scroll-padding-bottom:20px;}
+@media(hover:none){.portfolio-dialog .portfolio-close:hover,.portfolio-zoom > button:hover,.portfolio-dialog .portfolio-next:hover{background:#fcf8ef!important;}}

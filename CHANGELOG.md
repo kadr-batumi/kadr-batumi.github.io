@@ -1,3 +1,7 @@
+## 2026-12-20 — Portfolio modal polish
+
+- Removed close-control focus halos, separated photo zoom toolbar from image, reduced stacked backdrop opacity.
+
 ## 2026-12-20 — Development portfolio
 
 - Added five Russian development cases with uploaded covers, no external project links or status labels. Existing carousel and other locales unchanged.
