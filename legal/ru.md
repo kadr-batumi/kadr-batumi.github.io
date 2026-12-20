@@ -44,5 +44,5 @@
 6010, Грузия, Аджария, Батуми, ул. Пиросмани, 19.
 dmitriy.ribka.02@gmail.com
 WhatsApp: +995 568 99 70 63
-https://kadr-batumi.github.io
+https://kadr.services
 

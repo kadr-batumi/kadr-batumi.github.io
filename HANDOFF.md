@@ -30,7 +30,7 @@ Canonical tariff source remains the approved price workbook. Do not publish inte
 
 
 ## Current architecture
-- Static GitHub Pages, main branch, RU/EN/KA. Shared products.js, cart-core.js and navigation-core.js, shared footer and portfolio components. Public URL https://kadr-batumi.github.io/.
+- Static Cloudflare Pages (primary), GitHub Pages (legacy), main branch, RU/EN/KA. Shared products.js, cart-core.js and navigation-core.js, shared footer and portfolio components. Public URL https://kadr.services/.
 - Canonical price source: https://docs.google.com/spreadsheets/d/1nSzupuFxqx2JImjR7eXQmKTP2uWS6wok9hXCI23-n4k/edit. Business-card tab: gid=1400000013. D-023 verified 2026-12-08 in project decision registry.
 
 ## Latest change: business cards D-022/D-023 (2026-12-08)

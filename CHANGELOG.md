@@ -1,3 +1,7 @@
+## 2026-12-20 — Primary domain migration
+
+- Switch public absolute URLs to https://kadr.services across localized HTML, sitemap, robots and llms. Preserve paths, prices, design and functionality. Legacy GitHub Pages remains available; HTTP redirects and search console migration require separate verification.
+
 ## 2026-12-20 — Localized portfolio navigation and footer
 
 - Matched EN/KA portfolio footer accordion initialization to RU (collapsed on mobile, expanded on desktop).

@@ -22,7 +22,7 @@ Earlier inspection reported GPS fields in Amedeo QR and Ninias portfolio images;
 Canonical tariff source remains the approved price workbook. Do not publish internal costs or private commercial data. For a new chat, start with this status and the specific new assignment; read only relevant files. No automatic follow-on task.
 
 
-The main branch is the canonical source. Static HTML/CSS/JS on GitHub Pages; no build step.
+The main branch is the canonical source. Static HTML/CSS/JS on Cloudflare Pages (primary), GitHub Pages (legacy); no build step.
 
 - index.html: homepage
 - catalog.html: catalog and cart interface
@@ -37,7 +37,7 @@ The main branch is the canonical source. Static HTML/CSS/JS on GitHub Pages; no 
 
 Before edits, fetch current files and their SHAs. Preserve existing functionality and data. Use commits with descriptive messages; never force push. Check local links, JS syntax, mobile Safari layout, cart totals and WhatsApp checkout after relevant changes. Do not claim tests not performed. Do not add paid services or publish customer data. Legal translations require professional review. GA4 is configured and consent-gated; real-device QA and actual event delivery remain pending.
 
-Site: https://kadr-batumi.github.io/
+Site: https://kadr.services/
 
 ## Shared public footer (mandatory)
 - Every canonical public HTML page in RU, EN and KA, including all future SEO landing pages and legal pages, must use the same `footer.kadr-footer` structure and shared `/footer.css?v=3` (or its latest version). The three localized homepages are the canonical markup references. Never create a separate footer layout or local footer CSS.

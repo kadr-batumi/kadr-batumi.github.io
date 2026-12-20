@@ -44,5 +44,5 @@ Rybka Dmitrii, Rybka Bella.
 6010, საქართველო, აჭარა, ბათუმი, ფიროსმანის ქუჩა 19.
 dmitriy.ribka.02@gmail.com
 WhatsApp: +995 568 99 70 63
-https://kadr-batumi.github.io
+https://kadr.services
 
