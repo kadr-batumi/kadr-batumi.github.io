@@ -1,3 +1,7 @@
+## 2026-12-20 — English and Georgian portfolio
+
+- Localized all 17 cases, filters, modal controls and order messages; added localized portfolio pages, home navigation and sitemap alternates. Shared CSS and images retained.
+
 ## 2026-12-20 — Portfolio modal polish
 
 - Removed close-control focus halos, separated photo zoom toolbar from image, reduced stacked backdrop opacity.

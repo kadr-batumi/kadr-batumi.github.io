@@ -3,8 +3,8 @@
     "src": "/assets/works/efirale-thank-you-cards.webp",
     "alt": {
       "ru": "Карточки благодарности EFIRALE",
-      "en": "EFIRALE thank-you cards",
-      "ka": "EFIRALE-ის სამადლობელი ბარათები"
+      "en": "EFIRALE · thank-you cards",
+      "ka": "EFIRALE · მადლობის ბარათები"
     },
     "id": "efirale-thank-you-cards",
     "featured": true,
@@ -15,7 +15,9 @@
       "/assets/works/efirale-thank-you-cards.webp"
     ],
     "description": {
-      "ru": "Фирменные карточки благодарности для парфюмерного бутика. Печать на плотном матовом картоне с сохранением минималистичной стилистики бренда."
+      "ru": "Фирменные карточки благодарности для парфюмерного бутика. Печать на плотном матовом картоне с сохранением минималистичной стилистики бренда.",
+      "en": "Branded thank-you cards for a perfume boutique, printed on thick matte cardstock while preserving the brand’s minimalist style.",
+      "ka": "პარფიუმერიის ბუტიკის ბრენდირებული მადლობის ბარათები, დაბეჭდილი სქელ მქრქალ მუყაოზე ბრენდის მინიმალისტური სტილის დაცვით."
     },
     "tags": {
       "ru": [
@@ -24,15 +26,39 @@
         "90 × 50 мм",
         "100 шт.",
         "Односторонняя печать"
+      ],
+      "en": [
+        "Matte cardstock",
+        "300 gsm",
+        "90 × 50 mm",
+        "100 pcs",
+        "Single-sided printing"
+      ],
+      "ka": [
+        "მქრქალი მუყაო",
+        "300 გ/მ²",
+        "90 × 50 მმ",
+        "100 ც.",
+        "ცალმხრივი ბეჭდვა"
       ]
     },
     "title": {
-      "ru": "EFIRALE · карточки благодарности"
+      "ru": "EFIRALE · карточки благодарности",
+      "en": "EFIRALE · thank-you cards",
+      "ka": "EFIRALE · მადლობის ბარათები"
     },
     "features": {
       "ru": [
         "Допечатная подготовка макетов с вылетами 2 мм",
         "Раскладка и метки для резки"
+      ],
+      "en": [
+        "Prepress with 2 mm bleed",
+        "Print layout and cutting marks"
+      ],
+      "ka": [
+        "მაკეტის მომზადება 2 მმ გადაცილებით",
+        "განლაგება და ჭრის ნიშნები"
       ]
     },
     "clientUrl": "https://www.instagram.com/efirale_aroma_care/"
@@ -41,8 +67,8 @@
     "src": "/assets/works/atmosphere-business-cards.webp",
     "alt": {
       "ru": "Визитки Atmosphere by Natali",
-      "en": "Atmosphere by Natali business cards",
-      "ka": "Atmosphere by Natali-ის სავიზიტო ბარათები"
+      "en": "Atmosphere by Natali · business cards",
+      "ka": "Atmosphere by Natali · სავიზიტო ბარათები"
     },
     "id": "atmosphere-business-cards",
     "featured": true,
@@ -54,7 +80,9 @@
       "/assets/works/atmosphere-business-cards.webp"
     ],
     "description": {
-      "ru": "Разработка индивидуального дизайна двусторонних визиток для салона красоты. Создание стилизованной карты расположения салона, подготовка макетов и печать тиража."
+      "ru": "Разработка индивидуального дизайна двусторонних визиток для салона красоты. Создание стилизованной карты расположения салона, подготовка макетов и печать тиража.",
+      "en": "Custom double-sided business cards for a beauty salon, including a stylized location map, prepress and printing.",
+      "ka": "სილამაზის სალონის ორმხრივი სავიზიტო ბარათების ინდივიდუალური დიზაინი, მდებარეობის სტილიზებული რუკა, მაკეტის მომზადება და ბეჭდვა."
     },
     "tags": {
       "ru": [
@@ -63,31 +91,59 @@
         "90 × 50 мм",
         "200 шт.",
         "Двусторонняя печать"
+      ],
+      "en": [
+        "Matte cardstock",
+        "300 gsm",
+        "90 × 50 mm",
+        "200 pcs",
+        "Double-sided printing"
+      ],
+      "ka": [
+        "მქრქალი მუყაო",
+        "300 გ/მ²",
+        "90 × 50 მმ",
+        "200 ც.",
+        "ორმხრივი ბეჭდვა"
       ]
     },
     "title": {
-      "ru": "Atmosphere by Natali · визитки"
+      "ru": "Atmosphere by Natali · визитки",
+      "en": "Atmosphere by Natali · business cards",
+      "ka": "Atmosphere by Natali · სავიზიტო ბარათები"
     },
     "features": {
       "ru": [
         "Индивидуальный дизайн обеих сторон",
         "Стилизованная карта расположения салона"
+      ],
+      "en": [
+        "Custom design on both sides",
+        "Stylized location map"
+      ],
+      "ka": [
+        "ორივე მხარის ინდივიდუალური დიზაინი",
+        "მდებარეობის სტილიზებული რუკა"
       ]
     },
     "clientUrl": "https://www.instagram.com/atmosphere_by_natali/",
     "task": {
-      "ru": "Создать фирменные визитки с контактной информацией и понятной схемой расположения салона."
+      "ru": "Создать фирменные визитки с контактной информацией и понятной схемой расположения салона.",
+      "en": "Create branded cards with contact details and a clear location map.",
+      "ka": "საკონტაქტო ინფორმაციითა და გასაგები რუკით ბრენდირებული ბარათების შექმნა."
     },
     "solution": {
-      "ru": "Разработали композицию обеих сторон и картографическую иллюстрацию, подготовили макеты для двусторонней печати."
+      "ru": "Разработали композицию обеих сторон и картографическую иллюстрацию, подготовили макеты для двусторонней печати.",
+      "en": "Designed both sides and the map illustration and prepared files for double-sided printing.",
+      "ka": "ორივე მხარის კომპოზიციისა და რუკის ილუსტრაციის შექმნა, ორმხრივი ბეჭდვისთვის მომზადება."
     }
   },
   {
     "src": "/assets/works/good-girls-gift-certificates.webp",
     "alt": {
       "ru": "Сертификаты Good Girls",
-      "en": "Good Girls gift certificates",
-      "ka": "Good Girls-ის სასაჩუქრე სერტიფიკატები"
+      "en": "Good Girls · gift certificates and envelopes",
+      "ka": "Good Girls · სასაჩუქრე სერტიფიკატები და კონვერტები"
     },
     "id": "good-girls-gift-certificates",
     "featured": true,
@@ -98,7 +154,9 @@
       "/assets/works/good-girls-gift-certificates.webp"
     ],
     "description": {
-      "ru": "Изготовление комплектов подарочных сертификатов и фирменных конвертов для танцевальной студии. Допечатная подготовка, печать, биговка и ручная сборка."
+      "ru": "Изготовление комплектов подарочных сертификатов и фирменных конвертов для танцевальной студии. Допечатная подготовка, печать, биговка и ручная сборка.",
+      "en": "Gift certificate and branded envelope sets for a dance studio, including prepress, printing, creasing and manual assembly.",
+      "ka": "ცეკვის სტუდიის სასაჩუქრე სერტიფიკატებისა და ბრენდირებული კონვერტების კომპლექტები: მაკეტის მომზადება, ბეჭდვა, ბიგოვკა და ხელით აწყობა."
     },
     "tags": {
       "ru": [
@@ -109,15 +167,43 @@
         "Двусторонняя печать сертификатов",
         "Биговка",
         "Ручная сборка"
+      ],
+      "en": [
+        "Certificates 300 gsm",
+        "Envelopes 240 gsm",
+        "Certificates 150 × 90 mm",
+        "15 sets",
+        "Double-sided certificate printing",
+        "Creasing",
+        "Manual assembly"
+      ],
+      "ka": [
+        "სერტიფიკატები 300 გ/მ²",
+        "კონვერტები 240 გ/მ²",
+        "სერტიფიკატები 150 × 90 მმ",
+        "15 კომპლექტი",
+        "სერტიფიკატების ორმხრივი ბეჭდვა",
+        "ბიგოვკა",
+        "ხელით აწყობა"
       ]
     },
     "title": {
-      "ru": "Good Girls · подарочные сертификаты и конверты"
+      "ru": "Good Girls · подарочные сертификаты и конверты",
+      "en": "Good Girls · gift certificates and envelopes",
+      "ka": "Good Girls · სასაჩუქრე სერტიფიკატები და კონვერტები"
     },
     "features": {
       "ru": [
         "Адаптация клиентских макетов",
         "Биговка и ручная сборка конвертов"
+      ],
+      "en": [
+        "Adaptation of client artwork",
+        "Envelope creasing and manual assembly"
+      ],
+      "ka": [
+        "კლიენტის მაკეტების ადაპტაცია",
+        "კონვერტების ბიგოვკა და ხელით აწყობა"
       ]
     },
     "clientUrl": "https://www.instagram.com/good.girls.dance/"
@@ -126,8 +212,8 @@
     "src": "/assets/works/ninias-garden-wine-labels.webp",
     "alt": {
       "ru": "Винные этикетки Ninia’s Garden",
-      "en": "Ninia’s Garden wine labels",
-      "ka": "Ninia’s Garden-ის ღვინის ეტიკეტები"
+      "en": "Ninia’s Garden · wine labels",
+      "ka": "Ninia’s Garden · ღვინის ეტიკეტები"
     },
     "id": "ninias-garden-wine-labels",
     "featured": true,
@@ -138,7 +224,9 @@
       "/assets/works/ninias-garden-wine-labels.webp"
     ],
     "description": {
-      "ru": "Изготовление самоклеящихся этикеток для вин Rkatsiteli и Saperavi. Печать на матовом виниле с фигурной резкой по контуру и предварительным тестированием материала на стекле."
+      "ru": "Изготовление самоклеящихся этикеток для вин Rkatsiteli и Saperavi. Печать на матовом виниле с фигурной резкой по контуру и предварительным тестированием материала на стекле.",
+      "en": "Self-adhesive labels for Rkatsiteli and Saperavi wines, printed on matte vinyl with contour cutting and prior material testing on glass.",
+      "ka": "რქაწითელისა და საფერავის თვითწებვადი ეტიკეტები, მქრქალ ვინილზე ბეჭდვით, კონტურული ჭრითა და მასალის მინაზე წინასწარი გამოცდით."
     },
     "tags": {
       "ru": [
@@ -146,16 +234,40 @@
         "310 шт.",
         "2 тиража",
         "Фигурная резка"
+      ],
+      "en": [
+        "Matte vinyl",
+        "310 pcs",
+        "2 print runs",
+        "Contour cutting"
+      ],
+      "ka": [
+        "მქრქალი ვინილი",
+        "310 ც.",
+        "2 ტირაჟი",
+        "კონტურული ჭრა"
       ]
     },
     "title": {
-      "ru": "Ninia’s Garden · винные этикетки"
+      "ru": "Ninia’s Garden · винные этикетки",
+      "en": "Ninia’s Garden · wine labels",
+      "ka": "Ninia’s Garden · ღვინის ეტიკეტები"
     },
     "features": {
       "ru": [
         "Первая партия: 180 Rkatsiteli и 20 Saperavi",
         "Вторая партия: 110 Rkatsiteli",
         "Материал проверен на адгезию к стеклу и кратковременный контакт с проточной водой"
+      ],
+      "en": [
+        "First batch: 180 Rkatsiteli and 20 Saperavi",
+        "Second batch: 110 Rkatsiteli",
+        "Material tested for adhesion to glass and brief contact with running water"
+      ],
+      "ka": [
+        "პირველი პარტია: 180 რქაწითელი და 20 საფერავი",
+        "მეორე პარტია: 110 რქაწითელი",
+        "მასალა შემოწმდა მინაზე მიწებებისა და გამდინარე წყალთან ხანმოკლე კონტაქტისთვის"
       ]
     },
     "clientUrl": "https://www.instagram.com/ninias_garden_batumi/"
@@ -164,8 +276,8 @@
     "src": "/assets/works/gift-certificates-100-gel.webp",
     "alt": {
       "ru": "Подарочные сертификаты",
-      "en": "Gift certificates",
-      "ka": "სასაჩუქრე სერტიფიკატები"
+      "en": "Amedeo · gift certificates",
+      "ka": "Amedeo · სასაჩუქრე სერტიფიკატები"
     },
     "id": "gift-certificates-100-gel",
     "featured": true,
@@ -176,7 +288,9 @@
       "/assets/works/gift-certificates-100-gel.webp"
     ],
     "description": {
-      "ru": "Печать фирменных подарочных сертификатов для ресторана Amedeo. Два номинала в единой визуальной стилистике на плотном матовом картоне."
+      "ru": "Печать фирменных подарочных сертификатов для ресторана Amedeo. Два номинала в единой визуальной стилистике на плотном матовом картоне.",
+      "en": "Branded gift certificates for Amedeo restaurant, with two denominations in a consistent visual style on thick matte cardstock.",
+      "ka": "რესტორან Amedeo-ს ბრენდირებული სასაჩუქრე სერტიფიკატები ორი ნომინალით, ერთიან ვიზუალურ სტილში, სქელ მქრქალ მუყაოზე."
     },
     "tags": {
       "ru": [
@@ -184,15 +298,37 @@
         "300 г/м²",
         "160 × 90 мм",
         "20 шт."
+      ],
+      "en": [
+        "Matte cardstock",
+        "300 gsm",
+        "160 × 90 mm",
+        "20 pcs"
+      ],
+      "ka": [
+        "მქრქალი მუყაო",
+        "300 გ/მ²",
+        "160 × 90 მმ",
+        "20 ც."
       ]
     },
     "title": {
-      "ru": "Amedeo · подарочные сертификаты"
+      "ru": "Amedeo · подарочные сертификаты",
+      "en": "Amedeo · gift certificates",
+      "ka": "Amedeo · სასაჩუქრე სერტიფიკატები"
     },
     "features": {
       "ru": [
         "10 сертификатов номиналом 100 GEL и 10 сертификатов номиналом 200 GEL",
         "Двуязычный макет клиента"
+      ],
+      "en": [
+        "10 certificates of 100 GEL and 10 of 200 GEL",
+        "Bilingual client artwork"
+      ],
+      "ka": [
+        "10 სერტიფიკატი 100 GEL და 10 სერტიფიკატი 200 GEL ნომინალით",
+        "კლიენტის ორენოვანი მაკეტი"
       ]
     },
     "clientUrl": "https://amedeo.ge/"
@@ -201,8 +337,8 @@
     "src": "/assets/works/ag-business-cards.webp",
     "alt": {
       "ru": "Визитки Alexander Grudinin",
-      "en": "Alexander Grudinin business cards",
-      "ka": "Alexander Grudinin-ის სავიზიტო ბარათები"
+      "en": "Alexander Grudinin · business cards",
+      "ka": "Alexander Grudinin · სავიზიტო ბარათები"
     },
     "id": "ag-business-cards",
     "featured": true,
@@ -213,7 +349,9 @@
       "/assets/works/ag-business-cards.webp"
     ],
     "description": {
-      "ru": "Двусторонние визитки с графической имитацией рельефной фактуры. Цветная печать на гладком матовом картоне без физического тиснения."
+      "ru": "Двусторонние визитки с графической имитацией рельефной фактуры. Цветная печать на гладком матовом картоне без физического тиснения.",
+      "en": "Double-sided business cards with a printed relief effect on smooth matte cardstock, without physical embossing.",
+      "ka": "ორმხრივი სავიზიტო ბარათები რელიეფის გრაფიკული იმიტაციით, გლუვ მქრქალ მუყაოზე ფიზიკური ტვიფვრის გარეშე."
     },
     "tags": {
       "ru": [
@@ -222,14 +360,36 @@
         "90 × 50 мм",
         "10 шт.",
         "Двусторонняя печать"
+      ],
+      "en": [
+        "Matte cardstock",
+        "300 gsm",
+        "90 × 50 mm",
+        "10 pcs",
+        "Double-sided printing"
+      ],
+      "ka": [
+        "მქრქალი მუყაო",
+        "300 გ/მ²",
+        "90 × 50 მმ",
+        "10 ც.",
+        "ორმხრივი ბეჭდვა"
       ]
     },
     "title": {
-      "ru": "Alexander Grudinin · визитки"
+      "ru": "Alexander Grudinin · визитки",
+      "en": "Alexander Grudinin · business cards",
+      "ka": "Alexander Grudinin · სავიზიტო ბარათები"
     },
     "features": {
       "ru": [
         "Графическая имитация рельефа"
+      ],
+      "en": [
+        "Printed relief effect"
+      ],
+      "ka": [
+        "რელიეფის გრაფიკული იმიტაცია"
       ]
     }
   },
@@ -237,8 +397,8 @@
     "src": "/assets/works/halisi-cards.webp",
     "alt": {
       "ru": "Карточки Halisi",
-      "en": "Halisi cards",
-      "ka": "Halisi-ის ბარათები"
+      "en": "HALISI Coffee · message cards",
+      "ka": "HALISI Coffee · სურვილების ბარათები"
     },
     "id": "halisi-cards",
     "featured": true,
@@ -249,7 +409,9 @@
       "/assets/works/halisi-cards.webp"
     ],
     "description": {
-      "ru": "Серия новогодних мини-карточек с пожеланиями для праздничной подачи напитков. Печать на плотном материале с фигурной резкой."
+      "ru": "Серия новогодних мини-карточек с пожеланиями для праздничной подачи напитков. Печать на плотном материале с фигурной резкой.",
+      "en": "New Year mini cards with wishes for festive drink presentation, printed on thick stock and contour cut.",
+      "ka": "საახალწლო მინი ბარათები სურვილებით სასმელების სადღესასწაულო მიწოდებისთვის, სქელ მასალაზე ბეჭდვითა და კონტურული ჭრით."
     },
     "tags": {
       "ru": [
@@ -258,14 +420,36 @@
         "50 × 50 мм",
         "72 шт.",
         "Фигурная резка"
+      ],
+      "en": [
+        "Heavyweight paper",
+        "300 gsm",
+        "50 × 50 mm",
+        "72 pcs",
+        "Contour cutting"
+      ],
+      "ka": [
+        "სქელი ქაღალდი",
+        "300 გ/მ²",
+        "50 × 50 მმ",
+        "72 ც.",
+        "კონტურული ჭრა"
       ]
     },
     "title": {
-      "ru": "HALISI Coffee · карточки с пожеланиями"
+      "ru": "HALISI Coffee · карточки с пожеланиями",
+      "en": "HALISI Coffee · message cards",
+      "ka": "HALISI Coffee · სურვილების ბარათები"
     },
     "features": {
       "ru": [
         "Новогодняя серия пожеланий"
+      ],
+      "en": [
+        "New Year wishes series"
+      ],
+      "ka": [
+        "საახალწლო სურვილების სერია"
       ]
     }
   },
@@ -273,8 +457,8 @@
     "src": "/assets/works/sea-art-print.webp",
     "alt": {
       "ru": "Художественная печать",
-      "en": "Art print",
-      "ka": "მხატვრული ნამუშევრის ბეჭდვა"
+      "en": "Art print · whale",
+      "ka": "მხატვრული ბეჭდვა · ვეშაპი"
     },
     "id": "sea-art-print",
     "featured": true,
@@ -285,17 +469,31 @@
       "/assets/works/sea-art-print.webp"
     ],
     "description": {
-      "ru": "Художественная печать иллюстрации с изображением кита на фактурном картоне."
+      "ru": "Художественная печать иллюстрации с изображением кита на фактурном картоне.",
+      "en": "Art print of a whale illustration on textured cardstock.",
+      "ka": "ვეშაპის ილუსტრაციის მხატვრული ბეჭდვა ფაქტურულ მუყაოზე."
     },
     "tags": {
       "ru": [
         "Фактурный картон",
         "280 г/м²",
         "A6"
+      ],
+      "en": [
+        "Textured cardstock",
+        "280 gsm",
+        "A6"
+      ],
+      "ka": [
+        "ფაქტურული მუყაო",
+        "280 გ/მ²",
+        "A6"
       ]
     },
     "title": {
-      "ru": "Художественная печать · кит"
+      "ru": "Художественная печать · кит",
+      "en": "Art print · whale",
+      "ka": "მხატვრული ბეჭდვა · ვეშაპი"
     },
     "features": {
       "ru": []
@@ -305,8 +503,8 @@
     "src": "/assets/works/ktkv-stickers.webp",
     "alt": {
       "ru": "Стикеры KTKV",
-      "en": "KTKV stickers",
-      "ka": "KTKV-ის სტიკერები"
+      "en": "KTKV · stickers",
+      "ka": "KTKV · სტიკერები"
     },
     "id": "ktkv-stickers",
     "featured": true,
@@ -317,17 +515,31 @@
       "/assets/works/ktkv-stickers.webp"
     ],
     "description": {
-      "ru": "Изготовление серии стикеров с графикой KTKV на глянцевой самоклеящейся бумаге с фигурной резкой."
+      "ru": "Изготовление серии стикеров с графикой KTKV на глянцевой самоклеящейся бумаге с фигурной резкой.",
+      "en": "KTKV graphic stickers printed on glossy self-adhesive paper with contour cutting.",
+      "ka": "KTKV-ის გრაფიკული სტიკერები პრიალა თვითწებვად ქაღალდზე კონტურული ჭრით."
     },
     "tags": {
       "ru": [
         "Глянцевая самоклейка",
         "48 шт.",
         "Фигурная резка"
+      ],
+      "en": [
+        "Glossy adhesive paper",
+        "48 pcs",
+        "Contour cutting"
+      ],
+      "ka": [
+        "პრიალა თვითწებვადი ქაღალდი",
+        "48 ც.",
+        "კონტურული ჭრა"
       ]
     },
     "title": {
-      "ru": "KTKV · стикеры"
+      "ru": "KTKV · стикеры",
+      "en": "KTKV · stickers",
+      "ka": "KTKV · სტიკერები"
     },
     "features": {
       "ru": []
@@ -337,8 +549,8 @@
     "src": "/assets/works/ornamental-stickers.webp",
     "alt": {
       "ru": "Наклейки с орнаментом",
-      "en": "Ornamental stickers",
-      "ka": "ორნამენტული სტიკერები"
+      "en": "Decorative stickers · ornament and blue horn",
+      "ka": "დეკორატიული სტიკერები · ორნამენტი და ლურჯი ყანწი"
     },
     "id": "ornamental-stickers",
     "featured": true,
@@ -349,16 +561,28 @@
       "/assets/works/ornamental-stickers.webp"
     ],
     "description": {
-      "ru": "Печать декоративных наклеек с орнаментальной графикой и изображением синего рога на глянцевой самоклеящейся бумаге."
+      "ru": "Печать декоративных наклеек с орнаментальной графикой и изображением синего рога на глянцевой самоклеящейся бумаге.",
+      "en": "Decorative stickers featuring ornamental graphics and a blue horn, printed on glossy self-adhesive paper.",
+      "ka": "დეკორატიული სტიკერები ორნამენტითა და ლურჯი ყანწის გამოსახულებით, პრიალა თვითწებვად ქაღალდზე."
     },
     "tags": {
       "ru": [
         "Глянцевая самоклейка",
         "50 × 50 мм"
+      ],
+      "en": [
+        "Glossy adhesive paper",
+        "50 × 50 mm"
+      ],
+      "ka": [
+        "პრიალა თვითწებვადი ქაღალდი",
+        "50 × 50 მმ"
       ]
     },
     "title": {
-      "ru": "Декоративные наклейки · орнамент и синий рог"
+      "ru": "Декоративные наклейки · орнамент и синий рог",
+      "en": "Decorative stickers · ornament and blue horn",
+      "ka": "დეკორატიული სტიკერები · ორნამენტი და ლურჯი ყანწი"
     },
     "features": {
       "ru": []
@@ -368,7 +592,9 @@
     "id": "kimbap-menu",
     "src": "/assets/works/kimbap-menu-1.webp",
     "alt": {
-      "ru": "Кимбап — дизайн меню-буклета"
+      "ru": "Кимбап — дизайн меню-буклета",
+      "en": "Kimbap · menu brochure design",
+      "ka": "Kimbap · მენიუს ბუკლეტის დიზაინი"
     },
     "featured": false,
     "categories": [
@@ -379,16 +605,24 @@
       "/assets/works/kimbap-menu-2.webp"
     ],
     "title": {
-      "ru": "Кимбап · дизайн меню-буклета"
+      "ru": "Кимбап · дизайн меню-буклета",
+      "en": "Kimbap · menu brochure design",
+      "ka": "Kimbap · მენიუს ბუკლეტის დიზაინი"
     },
     "description": {
-      "ru": "Дизайн меню и рекламной листовки для кафе корейской кухни «Кимбап» в Сочи."
+      "ru": "Дизайн меню и рекламной листовки для кафе корейской кухни «Кимбап» в Сочи.",
+      "en": "Menu and promotional leaflet design for Kimbap, a Korean cuisine café in Sochi.",
+      "ka": "კორეული სამზარეულოს კაფე Kimbap-ის მენიუსა და სარეკლამო ფლაერის დიზაინი სოჭში."
     },
     "task": {
-      "ru": "Объединить ассортимент блюд и информацию для заказа в компактном трёхсекционном буклете."
+      "ru": "Объединить ассортимент блюд и информацию для заказа в компактном трёхсекционном буклете.",
+      "en": "Combine the menu and ordering information in a compact three-panel brochure.",
+      "ka": "მენიუსა და შეკვეთის ინფორმაციის გაერთიანება კომპაქტურ სამნაწილიან ბუკლეტში."
     },
     "solution": {
-      "ru": "Разработали композицию внешней и внутренней сторон, структурировали меню по категориям, оформили фотографии блюд и интегрировали QR-код. Подготовили макеты к печати."
+      "ru": "Разработали композицию внешней и внутренней сторон, структурировали меню по категориям, оформили фотографии блюд и интегрировали QR-код. Подготовили макеты к печати.",
+      "en": "Designed both sides, organized menu categories, arranged food photography and integrated a QR code. Prepared print-ready artwork.",
+      "ka": "ორივე მხარის დიზაინი, მენიუს კატეგორიებად დაყოფა, კერძების ფოტოების განლაგება და QR კოდის ინტეგრაცია. მაკეტების ბეჭდვისთვის მომზადება."
     },
     "tags": {
       "ru": [
@@ -397,6 +631,20 @@
         "Трёхсекционный буклет",
         "Двусторонний макет",
         "QR-код"
+      ],
+      "en": [
+        "Menu design",
+        "HoReCa",
+        "Three-panel brochure",
+        "Double-sided artwork",
+        "QR code"
+      ],
+      "ka": [
+        "მენიუს დიზაინი",
+        "HoReCa",
+        "სამნაწილიანი ბუკლეტი",
+        "ორმხრივი მაკეტი",
+        "QR კოდი"
       ]
     }
   },
@@ -404,7 +652,9 @@
     "id": "cognitioverum",
     "src": "/assets/works/bookshop-printed-products.webp",
     "alt": {
-      "ru": "Независимый книжный магазин «Cognitioverum»"
+      "ru": "Независимый книжный магазин «Cognitioverum»",
+      "en": "Cognitioverum · independent bookstore",
+      "ka": "დამოუკიდებელი წიგნის მაღაზია Cognitioverum"
     },
     "featured": false,
     "categories": [
@@ -419,16 +669,24 @@
       "/assets/works/bookshop-loyalty-card.webp"
     ],
     "title": {
-      "ru": "Независимый книжный магазин «Cognitioverum»"
+      "ru": "Независимый книжный магазин «Cognitioverum»",
+      "en": "Cognitioverum · independent bookstore",
+      "ka": "დამოუკიდებელი წიგნის მაღაზია Cognitioverum"
     },
     "description": {
-      "ru": "Разработка фирменного оформления независимого книжного магазина в Краснодаре и изготовление полиграфии и объёмных стикеров."
+      "ru": "Разработка фирменного оформления независимого книжного магазина в Краснодаре и изготовление полиграфии и объёмных стикеров.",
+      "en": "Brand identity for an independent bookstore in Krasnodar, with printed materials and raised stickers.",
+      "ka": "კრასნოდარის დამოუკიდებელი წიგნის მაღაზიის ვიზუალური იდენტობა, პოლიგრაფიული მასალები და მოცულობითი სტიკერები."
     },
     "task": {
-      "ru": "Объединить оформление магазина, рекламные материалы и программу лояльности в едином визуальном стиле."
+      "ru": "Объединить оформление магазина, рекламные материалы и программу лояльности в едином визуальном стиле.",
+      "en": "Unify store signage, promotional materials and the loyalty program.",
+      "ka": "მაღაზიის გაფორმების, სარეკლამო მასალებისა და ლოიალობის პროგრამის ერთ სტილში გაერთიანება."
     },
     "solution": {
-      "ru": "Разработали макеты вывески, визиток и карт лояльности с оливковой палитрой и литературной символикой. Изготовили полиграфию и объёмные стикеры. Вывеску изготовил сторонний подрядчик."
+      "ru": "Разработали макеты вывески, визиток и карт лояльности с оливковой палитрой и литературной символикой. Изготовили полиграфию и объёмные стикеры. Вывеску изготовил сторонний подрядчик.",
+      "en": "Designed signage, business and loyalty cards with an olive palette and literary motifs. Produced printed materials and raised stickers. Signage was produced by an external contractor.",
+      "ka": "აბრის, სავიზიტო და ლოიალობის ბარათების დიზაინი ზეთისხილისფერი პალიტრითა და ლიტერატურული სიმბოლიკით. პოლიგრაფიისა და მოცულობითი სტიკერების დამზადება. აბრა გარე კონტრაქტორმა დაამზადა."
     },
     "tags": {
       "ru": [
@@ -436,6 +694,18 @@
         "Дизайн вывески",
         "Визитки и карты лояльности · 1000 шт.",
         "Объёмные стикеры · 200 шт."
+      ],
+      "en": [
+        "Brand identity",
+        "Signage design",
+        "Business and loyalty cards · 1000 pcs",
+        "Raised stickers · 200 pcs"
+      ],
+      "ka": [
+        "ბრენდის იდენტობა",
+        "აბრის დიზაინი",
+        "სავიზიტო და ლოიალობის ბარათები · 1000 ც.",
+        "მოცულობითი სტიკერები · 200 ც."
       ]
     }
   },
@@ -443,7 +713,9 @@
     "id": "kadr-web",
     "src": "/assets/works/KADR-portfolio-v2.webp",
     "alt": {
-      "ru": "КАДР · интернет-каталог"
+      "ru": "КАДР · интернет-каталог",
+      "en": "KADR · online catalog",
+      "ka": "KADR · ონლაინ კატალოგი"
     },
     "featured": false,
     "categories": [
@@ -453,19 +725,47 @@
       "/assets/works/KADR-portfolio-v2.webp"
     ],
     "title": {
-      "ru": "КАДР · интернет-каталог"
+      "ru": "КАДР · интернет-каталог",
+      "en": "KADR · online catalog",
+      "ka": "KADR · ონლაინ კატალოგი"
     },
     "description": {
-      "ru": "Многоязычный сайт студии печати и дизайна с интерактивным каталогом услуг."
+      "ru": "Многоязычный сайт студии печати и дизайна с интерактивным каталогом услуг.",
+      "en": "Multilingual website for a print and design studio with an interactive service catalog.",
+      "ka": "ბეჭდვისა და დიზაინის სტუდიის მრავალენოვანი ვებსაიტი მომსახურების ინტერაქტიული კატალოგით."
     },
     "task": {
-      "ru": "Упростить расчёт стоимости и оформление заявок."
+      "ru": "Упростить расчёт стоимости и оформление заявок.",
+      "en": "Simplify pricing and order inquiries.",
+      "ka": "ღირებულების გამოთვლისა და შეკვეთის მოთხოვნის გამარტივება."
     },
     "solution": {
-      "ru": "Калькуляторы стоимости, корзина, интеграция WhatsApp, переключение валют, портфолио, SEO и аналитика."
+      "ru": "Калькуляторы стоимости, корзина, интеграция WhatsApp, переключение валют, портфолио, SEO и аналитика.",
+      "en": "Price calculators, cart, WhatsApp integration, currency switching, portfolio, SEO and analytics.",
+      "ka": "ფასის კალკულატორები, კალათა, WhatsApp-ის ინტეგრაცია, ვალუტის შეცვლა, პორტფოლიო, SEO და ანალიტიკა."
     },
     "tags": {
       "ru": [
+        "HTML",
+        "CSS",
+        "JavaScript",
+        "JSON",
+        "GitHub Pages",
+        "GA4",
+        "SEO",
+        "RU / EN / KA"
+      ],
+      "en": [
+        "HTML",
+        "CSS",
+        "JavaScript",
+        "JSON",
+        "GitHub Pages",
+        "GA4",
+        "SEO",
+        "RU / EN / KA"
+      ],
+      "ka": [
         "HTML",
         "CSS",
         "JavaScript",
@@ -481,7 +781,9 @@
     "id": "velora-estate",
     "src": "/assets/works/VELORA-Estate-portfolio.webp",
     "alt": {
-      "ru": "VELORA Estate · каталог недвижимости"
+      "ru": "VELORA Estate · каталог недвижимости",
+      "en": "VELORA Estate · property catalog",
+      "ka": "VELORA Estate · უძრავი ქონების კატალოგი"
     },
     "featured": false,
     "categories": [
@@ -491,16 +793,24 @@
       "/assets/works/VELORA-Estate-portfolio.webp"
     ],
     "title": {
-      "ru": "VELORA Estate · каталог недвижимости"
+      "ru": "VELORA Estate · каталог недвижимости",
+      "en": "VELORA Estate · property catalog",
+      "ka": "VELORA Estate · უძრავი ქონების კატალოგი"
     },
     "description": {
-      "ru": "Адаптивный сайт для поиска и просмотра недвижимости."
+      "ru": "Адаптивный сайт для поиска и просмотра недвижимости.",
+      "en": "Responsive website for browsing and finding properties.",
+      "ka": "ადაპტური ვებსაიტი უძრავი ქონების ძიებისა და დათვალიერებისთვის."
     },
     "task": {
-      "ru": "Упростить подбор объектов и отправку заявок."
+      "ru": "Упростить подбор объектов и отправку заявок.",
+      "en": "Simplify property selection and inquiries.",
+      "ka": "უძრავი ქონების შერჩევისა და მოთხოვნის გაგზავნის გამარტივება."
     },
     "solution": {
-      "ru": "Интерактивный каталог, фильтрация, избранное, карточки объектов и механизм отправки заявок."
+      "ru": "Интерактивный каталог, фильтрация, избранное, карточки объектов и механизм отправки заявок.",
+      "en": "Interactive catalog, filters, favorites, property cards and inquiry submission.",
+      "ka": "ინტერაქტიული კატალოგი, ფილტრები, რჩეულები, ობიექტების ბარათები და მოთხოვნის გაგზავნა."
     },
     "tags": {
       "ru": [
@@ -510,6 +820,22 @@
         "JSON",
         "UI/UX",
         "Интерактивный каталог"
+      ],
+      "en": [
+        "HTML",
+        "CSS",
+        "JavaScript",
+        "JSON",
+        "UI/UX",
+        "Interactive catalog"
+      ],
+      "ka": [
+        "HTML",
+        "CSS",
+        "JavaScript",
+        "JSON",
+        "UI/UX",
+        "ინტერაქტიული კატალოგი"
       ]
     }
   },
@@ -517,7 +843,9 @@
     "id": "mono-finance",
     "src": "/assets/works/MONO-portfolio.webp",
     "alt": {
-      "ru": "MONO Finance · финансовое приложение"
+      "ru": "MONO Finance · финансовое приложение",
+      "en": "MONO Finance · finance app",
+      "ka": "MONO Finance · ფინანსური აპლიკაცია"
     },
     "featured": false,
     "categories": [
@@ -527,22 +855,44 @@
       "/assets/works/MONO-portfolio.webp"
     ],
     "title": {
-      "ru": "MONO Finance · финансовое приложение"
+      "ru": "MONO Finance · финансовое приложение",
+      "en": "MONO Finance · finance app",
+      "ka": "MONO Finance · ფინანსური აპლიკაცია"
     },
     "description": {
-      "ru": "Приложение для учёта личных финансов и анализа денежных потоков."
+      "ru": "Приложение для учёта личных финансов и анализа денежных потоков.",
+      "en": "App for personal finance tracking and cash flow analysis.",
+      "ka": "პირადი ფინანსების აღრიცხვისა და ფულადი ნაკადების ანალიზის აპლიკაცია."
     },
     "task": {
-      "ru": "Объединить операции, счета и аналитику в одном интерфейсе."
+      "ru": "Объединить операции, счета и аналитику в одном интерфейсе.",
+      "en": "Bring transactions, accounts and analytics into one interface.",
+      "ka": "ოპერაციების, ანგარიშებისა და ანალიტიკის ერთ ინტერფეისში გაერთიანება."
     },
     "solution": {
-      "ru": "Мультивалютный учёт, категоризация операций, финансовая аналитика и локальное хранение данных."
+      "ru": "Мультивалютный учёт, категоризация операций, финансовая аналитика и локальное хранение данных.",
+      "en": "Multi-currency tracking, transaction categories, financial analytics and local data storage.",
+      "ka": "მრავალვალუტიანი აღრიცხვა, ოპერაციების კატეგორიები, ფინანსური ანალიტიკა და მონაცემების ლოკალური შენახვა."
     },
     "tags": {
       "ru": [
         "FinTech",
         "Local-first",
         "Мультивалютность",
+        "Product Design",
+        "UI/UX"
+      ],
+      "en": [
+        "FinTech",
+        "Local-first",
+        "Multi-currency",
+        "Product Design",
+        "UI/UX"
+      ],
+      "ka": [
+        "FinTech",
+        "Local-first",
+        "მრავალვალუტიანი",
         "Product Design",
         "UI/UX"
       ]
@@ -552,7 +902,9 @@
     "id": "do-it-app",
     "src": "/assets/works/do-it-app.webp",
     "alt": {
-      "ru": "DO IT. · управление задачами"
+      "ru": "DO IT. · управление задачами",
+      "en": "DO IT. · task management",
+      "ka": "DO IT. · ამოცანების მართვა"
     },
     "featured": false,
     "categories": [
@@ -562,16 +914,24 @@
       "/assets/works/do-it-app.webp"
     ],
     "title": {
-      "ru": "DO IT. · управление задачами"
+      "ru": "DO IT. · управление задачами",
+      "en": "DO IT. · task management",
+      "ka": "DO IT. · ამოცანების მართვა"
     },
     "description": {
-      "ru": "Приложение для организации задач, проектов и рабочего времени."
+      "ru": "Приложение для организации задач, проектов и рабочего времени.",
+      "en": "App for organizing tasks, projects and working time.",
+      "ka": "ამოცანების, პროექტებისა და სამუშაო დროის ორგანიზების აპლიკაცია."
     },
     "task": {
-      "ru": "Упростить ежедневное планирование."
+      "ru": "Упростить ежедневное планирование.",
+      "en": "Simplify daily planning.",
+      "ka": "ყოველდღიური დაგეგმვის გამარტივება."
     },
     "solution": {
-      "ru": "Единый интерфейс задач, календаря, проектов и инструментов планирования."
+      "ru": "Единый интерфейс задач, календаря, проектов и инструментов планирования.",
+      "en": "A unified interface for tasks, calendar, projects and planning tools.",
+      "ka": "ამოცანების, კალენდრის, პროექტებისა და დაგეგმვის ინსტრუმენტების ერთიანი ინტერფეისი."
     },
     "tags": {
       "ru": [
@@ -579,6 +939,18 @@
         "Product Design",
         "UI/UX",
         "Управление задачами"
+      ],
+      "en": [
+        "Web app",
+        "Product Design",
+        "UI/UX",
+        "Task management"
+      ],
+      "ka": [
+        "ვებაპლიკაცია",
+        "Product Design",
+        "UI/UX",
+        "ამოცანების მართვა"
       ]
     }
   },
@@ -586,7 +958,9 @@
     "id": "quiet-bay-app",
     "src": "/assets/works/quiet-bay-app.webp",
     "alt": {
-      "ru": "Тихая бухта · интерактивный мир"
+      "ru": "Тихая бухта · интерактивный мир",
+      "en": "Quiet Bay · interactive world",
+      "ka": "მშვიდი ყურე · ინტერაქტიული სამყარო"
     },
     "featured": false,
     "categories": [
@@ -596,16 +970,24 @@
       "/assets/works/quiet-bay-app.webp"
     ],
     "title": {
-      "ru": "Тихая бухта · интерактивный мир"
+      "ru": "Тихая бухта · интерактивный мир",
+      "en": "Quiet Bay · interactive world",
+      "ka": "მშვიდი ყურე · ინტერაქტიული სამყარო"
     },
     "description": {
-      "ru": "Интерактивное веб-приложение с исследованием острова, персонажами и игровыми механиками."
+      "ru": "Интерактивное веб-приложение с исследованием острова, персонажами и игровыми механиками.",
+      "en": "Interactive web app featuring island exploration, characters and game mechanics.",
+      "ka": "ინტერაქტიული ვებაპლიკაცია კუნძულის კვლევით, პერსონაჟებითა და თამაშის მექანიკით."
     },
     "task": {
-      "ru": "Создать атмосферное цифровое пространство для мобильных устройств."
+      "ru": "Создать атмосферное цифровое пространство для мобильных устройств.",
+      "en": "Create an atmospheric digital space for mobile devices.",
+      "ka": "მობილური მოწყობილობებისთვის ატმოსფერული ციფრული სივრცის შექმნა."
     },
     "solution": {
-      "ru": "Интерактивная карта, исследование локаций, взаимодействие с персонажами и индивидуальное визуальное оформление."
+      "ru": "Интерактивная карта, исследование локаций, взаимодействие с персонажами и индивидуальное визуальное оформление.",
+      "en": "Interactive map, location exploration, character interactions and custom visual design.",
+      "ka": "ინტერაქტიული რუკა, ადგილების კვლევა, პერსონაჟებთან ურთიერთქმედება და ინდივიდუალური ვიზუალური დიზაინი."
     },
     "tags": {
       "ru": [
@@ -614,6 +996,20 @@
         "Интерактивная карта",
         "UI/UX",
         "Игровые механики"
+      ],
+      "en": [
+        "Web app",
+        "Game Design",
+        "Interactive map",
+        "UI/UX",
+        "Game mechanics"
+      ],
+      "ka": [
+        "ვებაპლიკაცია",
+        "Game Design",
+        "ინტერაქტიული რუკა",
+        "UI/UX",
+        "თამაშის მექანიკა"
       ]
     }
   }
