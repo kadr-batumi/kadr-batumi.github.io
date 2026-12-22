@@ -1,6 +1,30 @@
 {
   "reviews": [
     {
+      "id": "venok-2026-12",
+      "author": "VENok_",
+      "rating": 5,
+      "month": "2026-12",
+      "lang": "ru",
+      "text": "Всё ок, делали сайт каталог . В срок, на двух языках, форма заказа и интеграция с amoCRM, SEO в подарок базовое сделали . все работает 👍",
+      "translations": {
+        "en": "Everything is good. They created a catalogue website on time, in two languages, with an order form and amoCRM integration. They also included basic SEO as a gift. Everything works 👍",
+        "ka": "ყველაფერი კარგია. დროულად გააკეთეს კატალოგის ვებგვერდი ორ ენაზე, შეკვეთის ფორმითა და amoCRM-ის ინტეგრაციით. საჩუქრად საბაზისო SEO-ც დაამატეს. ყველაფერი მუშაობს 👍"
+      }
+    },
+    {
+      "id": "danil-koltsov-2026-12",
+      "author": "Данил Кольцов",
+      "rating": 5,
+      "month": "2026-12",
+      "lang": "ru",
+      "text": "заказывал в ноябре 2026 редизайн сайта, SEO и разработку новых страниц (22 страницы + 15 посадочных), все супер, по срокам за 9 дней сделали за 560$, спасибо👏",
+      "translations": {
+        "en": "In November 2026, I ordered a website redesign, SEO and development of new pages (22 pages plus 15 landing pages). Everything was great: it was completed in 9 days for $560. Thank you 👏",
+        "ka": "2026 წლის ნოემბერში შევუკვეთე ვებსაიტის რედიზაინი, SEO და ახალი გვერდების შექმნა (22 გვერდი და 15 ლენდინგი). ყველაფერი შესანიშნავი იყო: 9 დღეში 560 დოლარად გააკეთეს. მადლობა 👏"
+      }
+    },
+    {
       "id": "alena-vezhnavets-2026-12",
       "author": "Alena Vezhnavets",
       "rating": 5,
@@ -46,18 +70,6 @@
       "translations": {
         "en": "Everything was done to a high standard. I recommend them!",
         "ka": "ყველაფერი ხარისხიანად გაკეთდა. გირჩევთ!"
-      }
-    },
-    {
-      "id": "danil-koltsov-2026-12",
-      "author": "Данил Кольцов",
-      "rating": 5,
-      "month": "2026-12",
-      "lang": "ru",
-      "text": "заказывал в ноябре 2026 редизайн сайта, SEO и разработку новых страниц (22 страницы + 15 посадочных), все супер, по срокам за 9 дней сделали за 560$, спасибо👏",
-      "translations": {
-        "en": "In November 2026, I ordered a website redesign, SEO and development of new pages (22 pages plus 15 landing pages). Everything was great: it was completed in 9 days for $560. Thank you 👏",
-        "ka": "2026 წლის ნოემბერში შევუკვეთე ვებსაიტის რედიზაინი, SEO და ახალი გვერდების შექმნა (22 გვერდი და 15 ლენდინგი). ყველაფერი შესანიშნავი იყო: 9 დღეში 560 დოლარად გააკეთეს. მადლობა 👏"
       }
     },
     {
