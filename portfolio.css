@@ -82,3 +82,19 @@
     box-sizing:border-box;
   }
 }
+
+/* Stage 4: editorial project index. Original assets and square crops remain unchanged. */
+.portfolio-main{max-width:1200px;padding:clamp(28px,4vw,56px) 20px 64px}
+.portfolio-main h1{font-family:Georgia,serif;font-weight:400;font-size:clamp(36px,4.5vw,54px);letter-spacing:-.025em}
+.portfolio-intro{margin-bottom:28px;line-height:1.6}
+.portfolio-filters{padding-bottom:22px;border-bottom:1px solid #cdbba5;margin-bottom:28px}
+.portfolio-grid{column-gap:clamp(14px,2vw,28px);row-gap:clamp(24px,3vw,38px)}
+.portfolio-card img{border:0;border-radius:8px;box-shadow:none;background:transparent;aspect-ratio:1;object-fit:cover}
+.portfolio-card span{padding:11px 0 0;font-size:clamp(14px,1.15vw,16px);line-height:1.4;font-weight:500;letter-spacing:0;overflow-wrap:break-word}
+.portfolio-card:hover span{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:4px}
+.portfolio-card:focus-visible{outline:2px solid #521c20;outline-offset:5px;border-radius:4px}
+.portfolio-photos img{background:transparent;border-radius:6px}
+.portfolio-tags{border-top:1px solid #cdbba5;padding-top:12px}
+.portfolio-tags span{border:0;background:transparent;padding:2px 0;border-radius:0;color:#79645a}
+.portfolio-tags span+span::before{content:"·";margin:0 9px;color:#a48d79}
+@media(max-width:600px){.portfolio-main{padding-inline:16px}.portfolio-grid{column-gap:14px;row-gap:26px}.portfolio-card span{padding-top:9px;font-size:14px}.portfolio-filters{justify-content:flex-start}}
