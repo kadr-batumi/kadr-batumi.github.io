@@ -4,84 +4,42 @@
 
 .portfolio-dialog,.portfolio-zoom,.portfolio-content{overscroll-behavior:contain}.portfolio-photos{overscroll-behavior-x:contain}
 
-/* Suppress native touch/focus rings on modal chrome; retain keyboard focus on close controls. */
-.portfolio-dialog,.portfolio-zoom,.portfolio-close,.portfolio-zoom button{-webkit-tap-highlight-color:transparent;outline:none!important;box-shadow:none!important}.portfolio-dialog:focus,.portfolio-zoom:focus,.portfolio-close:focus,.portfolio-zoom button:focus{outline:none!important;box-shadow:none!important}.portfolio-close:focus-visible,.portfolio-zoom button:focus-visible{background:#e8ddcb}.portfolio-close:active,.portfolio-zoom button:active{box-shadow:none!important;transform:none;outline:none!important}
-
-/* Geometrically centered gallery chevron, independent of font metrics. */
-.portfolio-next{display:grid;place-items:center;box-sizing:border-box;font-size:0;line-height:0;padding:0}.portfolio-next::before{content:'';display:block;width:7px;height:7px;border-top:2px solid currentColor;border-right:2px solid currentColor;transform:translateX(-1.5px) rotate(45deg);box-sizing:border-box}
-
-/* Explicit absolute icon positioning: no grid tracks or glyph baselines. */
-.portfolio-next,.portfolio-close,.portfolio-zoom button{display:block!important;box-sizing:border-box!important;padding:0!important;font-size:0!important;line-height:0!important;text-indent:0!important;appearance:none;-webkit-appearance:none;min-width:0;min-height:0}
-.portfolio-next::before,.portfolio-close::before,.portfolio-zoom button::before{content:'';position:absolute!important;display:block!important;left:50%!important;top:50%!important;width:16px!important;height:16px!important;margin:0!important;padding:0!important;border:0!important;transform:translate(-50%,-50%)!important;background:currentColor!important;clip-path:polygon(30% 12%,42% 0,92% 50%,42% 100%,30% 88%,68% 50%);pointer-events:none}
-.portfolio-close::before,.portfolio-zoom button::before{clip-path:polygon(12% 0,50% 38%,88% 0,100% 12%,62% 50%,100% 88%,88% 100%,50% 62%,12% 100%,0 88%,38% 50%,0 12%)}
-.portfolio-next::before{clip-path:polygon(25% 12%,37% 0,87% 50%,37% 100%,25% 88%,63% 50%);width:10px!important;height:12px!important;left:47.5%!important}
-.portfolio-next::after,.portfolio-close::after,.portfolio-zoom button::after{content:none!important}
-.portfolio-close:focus:not(:focus-visible),.portfolio-zoom button:focus:not(:focus-visible){background:#fcf7ed}
-
-/* Match catalog calculator visual tokens and close geometry. */
+/* Portfolio dialog controls: one stable circle and one CSS cross for all input modes. */
+.portfolio-dialog,.portfolio-zoom,.portfolio-content{overscroll-behavior:contain}
+.portfolio-photos{overscroll-behavior-x:contain}
 .portfolio-dialog,.portfolio-zoom{background:#fcf8ef;color:#521c20;border:1px solid #cdbba5;border-radius:16px}
 .portfolio-dialog::backdrop,.portfolio-zoom::backdrop{background:#29151199}
-.portfolio-close,.portfolio-zoom button{width:40px;height:40px;min-width:40px;min-height:40px;border:1px solid #cdbba5;border-radius:50%;background:transparent!important;color:#521c20;box-shadow:none!important;transition:none;-webkit-tap-highlight-color:transparent}
-.portfolio-close::before,.portfolio-close::after,.portfolio-zoom button::before,.portfolio-zoom button::after{content:''!important;position:absolute!important;display:block!important;left:50%!important;top:50%!important;width:14px!important;height:1.5px!important;background:currentColor!important;clip-path:none!important;border:0!important;margin:0!important;transform:translate(-50%,-50%) rotate(45deg)!important;pointer-events:none}
-.portfolio-close::after,.portfolio-zoom button::after{transform:translate(-50%,-50%) rotate(-45deg)!important}
-.portfolio-close:focus-visible,.portfolio-zoom button:focus-visible{outline:2px solid #79645a!important;outline-offset:2px}
-.portfolio-content h2{font-family:inherit;font-weight:600;font-size:clamp(20px,3vw,24px);line-height:1.3;color:#521c20}
-.portfolio-content h3{font-family:inherit;font-weight:600;color:#521c20}.portfolio-content p{color:#79645a}.portfolio-tags span{background:#f0e6d6;border-color:#cdbba5;border-radius:9px;color:#521c20}.portfolio-actions a{border-radius:12px}.portfolio-actions .order{background:#521c20;color:#fff}.portfolio-gallery.more:not(.at-end)::after{background:linear-gradient(90deg,transparent,#fcf8ef)}.portfolio-next{background:#fcf8ef;outline:none;box-shadow:none;-webkit-tap-highlight-color:transparent}.portfolio-next::before{left:50%!important;clip-path:polygon(19% 12%,35% 0,81% 50%,35% 100%,19% 88%,57% 50%)}
-
-/* Final modal chrome: no touch focus halo; separate image toolbar. */
-.portfolio-dialog .portfolio-close,.portfolio-zoom > button,.portfolio-dialog .portfolio-next{outline:none!important;outline-offset:0!important;box-shadow:none!important;filter:none!important;-webkit-tap-highlight-color:transparent;background:#fcf8ef!important;color:#521c20;}
-.portfolio-dialog .portfolio-close:focus-visible,.portfolio-zoom > button:focus-visible,.portfolio-dialog .portfolio-next:focus-visible{outline:none!important;box-shadow:none!important;border-color:#79645a;}
-.portfolio-dialog .portfolio-close:hover,.portfolio-zoom > button:hover,.portfolio-dialog .portfolio-next:hover{background:#f0e6d6!important;}
-.portfolio-zoom{width:min(calc(100% - 28px),900px);max-height:88dvh;padding:12px 14px 14px;overflow:hidden;box-sizing:border-box;}
-.portfolio-zoom[open]{display:flex;flex-direction:column;align-items:center;gap:10px;}
-.portfolio-zoom > button{position:relative;top:auto;right:auto;align-self:flex-end;flex:none;margin:0;}
-.portfolio-zoom > img{width:auto;max-width:100%;height:auto;max-height:calc(88dvh - 80px);min-height:0;object-fit:contain;border-radius:10px;flex:0 1 auto;}
-.portfolio-zoom::backdrop{background:rgba(41,21,17,.25);}
-.portfolio-content{scroll-padding-bottom:20px;}
-@media(hover:none){.portfolio-dialog .portfolio-close:hover,.portfolio-zoom > button:hover,.portfolio-dialog .portfolio-next:hover{background:#fcf8ef!important;}}
-
-
-/* Portfolio modal close matches the catalog calculator close:
-   one fine circular border, 14px cross, no decorative double ring.
-   Keyboard focus uses a stronger border only; touch/click does not draw an outline. */
-.portfolio-dialog .portfolio-close,
-.portfolio-zoom > button{
-  position:relative;
-  flex:0 0 44px;
-  width:44px!important;
-  height:44px!important;
-  min-width:44px!important;
-  min-height:44px!important;
-  padding:0!important;
-  margin-right:12px;
-  border:1px solid #cdbba5!important;
-  border-radius:50%;
-  background:transparent!important;
-  color:#521c20;
-  box-shadow:none!important;
-  outline:none!important;
-  -webkit-tap-highlight-color:transparent;
+.portfolio-dialog .portfolio-close,.portfolio-zoom>button{
+ appearance:none;-webkit-appearance:none;position:relative;top:auto;right:auto;
+ display:block;box-sizing:border-box;align-self:flex-end;flex:0 0 44px;
+ width:44px;height:44px;min-width:44px;min-height:44px;
+ margin:10px 12px 6px;padding:0;border:1px solid #cdbba5;
+ border-radius:50%;background:#fcf8ef;color:#521c20;
+ font-size:0;line-height:0;box-shadow:none;outline:none;
+ transform:none;transition:none;-webkit-tap-highlight-color:transparent;
 }
-.portfolio-dialog .portfolio-close:focus-visible,
-.portfolio-zoom > button:focus-visible{
-  outline:none!important;
-  box-shadow:none!important;
-  border:2px solid #521c20!important;
+.portfolio-dialog .portfolio-close::before,.portfolio-dialog .portfolio-close::after,
+.portfolio-zoom>button::before,.portfolio-zoom>button::after{
+ content:'';position:absolute;display:block;left:50%;top:50%;
+ width:14px;height:1.5px;margin:0;padding:0;border:0;
+ background:currentColor;clip-path:none;pointer-events:none;
+ transform:translate(-50%,-50%) rotate(45deg);
 }
-.portfolio-dialog .portfolio-next:focus-visible{
-  outline:2px solid #521c20!important;
-  outline-offset:2px!important;
-  box-shadow:none!important;
-}
-@media(max-width:899px){
-  .portfolio-dialog .portfolio-next{
-    min-width:44px!important;
-    min-height:44px!important;
-    width:44px!important;
-    height:44px!important;
-    box-sizing:border-box;
-  }
-}
+.portfolio-dialog .portfolio-close::after,.portfolio-zoom>button::after{transform:translate(-50%,-50%) rotate(-45deg)}
+.portfolio-dialog .portfolio-close:hover,.portfolio-zoom>button:hover{background:#f0e6d6}
+@media(hover:none){.portfolio-dialog .portfolio-close:hover,.portfolio-zoom>button:hover{background:#fcf8ef}}
+.portfolio-dialog .portfolio-close:active,.portfolio-zoom>button:active{background:#fcf8ef;box-shadow:none;transform:none}
+.portfolio-dialog .portfolio-close:focus:not(:focus-visible),.portfolio-zoom>button:focus:not(:focus-visible){outline:none;box-shadow:none}
+.portfolio-dialog .portfolio-close:focus-visible,.portfolio-zoom>button:focus-visible{outline:2px solid #521c20;outline-offset:3px}
+.portfolio-next{background:#fcf8ef;box-shadow:none;-webkit-tap-highlight-color:transparent}
+.portfolio-next:focus-visible{outline:2px solid #521c20;outline-offset:2px}
+.portfolio-zoom{width:min(calc(100% - 28px),900px);max-height:88dvh;padding:12px 14px 14px;overflow:hidden;box-sizing:border-box}
+.portfolio-zoom[open]{display:flex;flex-direction:column;align-items:center;gap:10px}
+.portfolio-zoom>button{margin:0}
+.portfolio-zoom>img{width:auto;max-width:100%;height:auto;max-height:calc(88dvh - 80px);min-height:0;object-fit:contain;border-radius:10px;flex:0 1 auto}
+.portfolio-zoom::backdrop{background:rgba(41,21,17,.25)}
+.portfolio-content{scroll-padding-bottom:20px}
+@media(max-width:899px){.portfolio-next{min-width:44px;min-height:44px;width:44px;height:44px;box-sizing:border-box}}
 
 /* Stage 4: editorial project index. Original assets and square crops remain unchanged. */
 .portfolio-main{max-width:1200px;padding:clamp(28px,4vw,56px) 20px 64px}
@@ -103,14 +61,3 @@
 .portfolio-tags{display:flex;flex-wrap:wrap;align-items:baseline;column-gap:14px;row-gap:7px;margin:14px 0 18px;padding-top:14px}
 .portfolio-tags span{display:inline-block;flex:0 0 auto;max-width:100%;white-space:nowrap;overflow-wrap:normal;word-break:normal;hyphens:none;line-height:1.45;font-size:12px;padding:0;border:0;background:transparent;color:#79645a}
 .portfolio-tags span+span::before{content:none}
-/* Stable close icon geometry through zoom open/close, pointer and keyboard focus. */
-.portfolio-dialog .portfolio-close,.portfolio-zoom>button,
-.portfolio-dialog .portfolio-close:hover,.portfolio-zoom>button:hover,
-.portfolio-dialog .portfolio-close:active,.portfolio-zoom>button:active,
-.portfolio-dialog .portfolio-close:focus,.portfolio-zoom>button:focus,
-.portfolio-dialog .portfolio-close:focus-visible,.portfolio-zoom>button:focus-visible{
- border:1px solid #521c20!important;outline:0!important;outline-offset:0!important;box-shadow:none!important;background:#fcf8ef!important;color:#521c20!important;transform:none!important;transition:none!important;
-}
-.portfolio-dialog .portfolio-close:focus-visible,.portfolio-zoom>button:focus-visible{outline:2px solid #521c20!important;outline-offset:3px!important}
-.portfolio-dialog .portfolio-close::before,.portfolio-dialog .portfolio-close::after,
-.portfolio-zoom>button::before,.portfolio-zoom>button::after{width:14px!important;height:1.5px!important;left:50%!important;top:50%!important;background:currentColor!important;border:0!important;clip-path:none!important}
