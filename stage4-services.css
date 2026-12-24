@@ -1,0 +1,13 @@
+/* Stage 4: real project references on commercial landing pages. */
+.lp-cases{border-top:1px solid #cdbba5;padding-top:26px}
+.lp-cases>h2{font-family:Georgia,serif;font-weight:400;letter-spacing:-.02em}
+.lp-cases>p{max-width:66ch;margin:0 0 20px}
+.lp-case-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(18px,3vw,34px)}
+.lp-case{display:block;min-width:0;color:#521c20;text-decoration:none}
+.lp-case img{display:block;width:100%;aspect-ratio:1;object-fit:cover;border:0;border-radius:8px}
+.lp-case strong{display:block;font-weight:600;font-size:clamp(15px,1.3vw,18px);line-height:1.4;margin:12px 0 3px}
+.lp-case span{display:block;font-size:14px;line-height:1.55;color:#765c50}
+.lp-case:hover strong{text-decoration:underline;text-underline-offset:3px}
+.lp-case:focus-visible{outline:2px solid #521c20;outline-offset:5px}
+.lp-case-more{display:inline-flex;align-items:center;min-height:44px;margin-top:16px;color:#521c20;text-underline-offset:4px}
+@media(max-width:600px){.lp-case-list{gap:16px}.lp-case strong{font-size:14px}.lp-case span{font-size:13px}}
