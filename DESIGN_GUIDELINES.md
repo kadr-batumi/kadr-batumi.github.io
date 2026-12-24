@@ -59,3 +59,15 @@ These values document approved candidates. Do **not** inject the block globally 
 - Do not bulk-delete CSS overrides. Determine computed cascade, reason for the override, and effect on each language and breakpoint first.
 - Before changing UI: capture current state, scope the smallest change, check keyboard/mobile/reduced motion and all three languages, and report limitations honestly.
 - Stage 1 authorization is limited to this standard, opaque non-blurred header with identical geometry/sticky/menu/garland, and confirmed accessibility corrections. Stop for owner acceptance before broader visual normalization.
+
+
+## Stage 2 implementation log (2026-12-24)
+Scope: targeted normalization, not a redesign. Approved tokens were defined in `style.css` without replacing legacy component styling globally.
+- `style.css`: palette/spacing/radius/motion tokens, catalog tile border/radius and disabled button semantics.
+- `business-cards.css`: 44px catalog modal close and quantity preset touch targets; consistent 8px preset radii, quiet hover/active and keyboard focus.
+- `portfolio.css`: 8px filter radii, 44px filter targets, controlled hover/active/focus/disabled states; 44px close target with unchanged 14px cross and no double halo.
+- `legal.css`: consent panel 12px radius, restrained existing shadow token, 44px consent buttons and language link radius.
+- HTML pages updated only to bump CSS cache keys; no content, SEO, links, business logic or seasonal scripts were changed.
+- Preserved deliberately: site hero geometry, grid columns, image assets, portfolio data, typography (Georgia/system-ui), seasonal gradients and animation, overlay depth shadows, cart totals and product selection.
+- Not yet validated in a real browser: computed cascade at 320/390/430/768/1440px, mobile Safari, contrast and live CDN publication. A manual visual QA pass is required before calling this complete.
+- Future work: review other legacy overrides only after inspecting computed styles; do not replace them automatically.
