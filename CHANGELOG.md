@@ -292,3 +292,11 @@ Owner accepted stage 2 and authorized stage 3 for home pages only. Updated RU/EN
 - Added the existing burgundy `theme-color` (`#6A0E0E`) to pages missing it, including portfolio, service landing pages and legal pages, in RU/EN/KA. No SEO URLs or business content changed.
 - Added localized Portfolio links to desktop and mobile menus on the eight service landing pages and basket for each language. Existing home/catalog navigation and contact links retained.
 - The Safari bottom toolbar is browser-controlled: `theme-color` is a hint and does not guarantee a burgundy or transparent toolbar. Manual testing in Yandex Browser and Safari is pending.
+
+## 2026-12-25 — Stage 4 Anti-Slop Design Normalization
+
+1. Portfolio: `portfolio.css` refined for image-first square covers, typographic captions, quiet tags and restrained dividers; `portfolio/index.html`, `en/portfolio/index.html`, `ka/portfolio/index.html` cache key updated. All 17 project records and images retained. Filtering, lightbox, modal and direct project query handling unchanged.
+2. Digital services: `stage4-services.css` added; nine RU/EN/KA web-development, graphic-design and qr-menu landing pages show existing manifest-backed projects and localized direct `?project=` links. Kimbap is identified as a printed menu with QR code, not a digital QR-menu system.
+3. Printing: `stage4-print.css` added and linked to fifteen localized print landing pages. Hero imagery and editorial typography normalized; pricing and commercial controls unchanged.
+4. Static checks: all 27 affected HTML pages inspected in batches for CSS references, theme metadata and relevant portfolio links. All three portfolio pages retain 17 cards; case IDs match the current manifest. This does not constitute rendered visual QA or functional browser testing.
+5. Not performed: physical mobile Safari/Yandex tests, full desktop breakpoint screenshots, keyboard/VoiceOver interactions, JS runtime regression tests, CDN deployment verification.
