@@ -39,3 +39,25 @@
 .portfolio-zoom::backdrop{background:rgba(41,21,17,.25);}
 .portfolio-content{scroll-padding-bottom:20px;}
 @media(hover:none){.portfolio-dialog .portfolio-close:hover,.portfolio-zoom > button:hover,.portfolio-dialog .portfolio-next:hover{background:#fcf8ef!important;}}
+
+
+/* Stage 1 accessibility: override the final modal chrome's suppressed keyboard focus.
+   Keep existing icon artwork, dialog geometry, colors and pointer-click appearance. */
+.portfolio-dialog .portfolio-close:focus-visible,
+.portfolio-dialog .portfolio-next:focus-visible,
+.portfolio-zoom > button:focus-visible{
+  outline:3px solid #521c20!important;
+  outline-offset:3px!important;
+  box-shadow:0 0 0 2px #fcf8ef!important;
+}
+@media(max-width:899px){
+  .portfolio-dialog .portfolio-close,
+  .portfolio-dialog .portfolio-next,
+  .portfolio-zoom > button{
+    min-width:44px!important;
+    min-height:44px!important;
+    width:44px!important;
+    height:44px!important;
+    box-sizing:border-box;
+  }
+}
