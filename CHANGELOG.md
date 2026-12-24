@@ -300,3 +300,10 @@ Owner accepted stage 2 and authorized stage 3 for home pages only. Updated RU/EN
 3. Printing: `stage4-print.css` added and linked to fifteen localized print landing pages. Hero imagery and editorial typography normalized; pricing and commercial controls unchanged.
 4. Static checks: all 27 affected HTML pages inspected in batches for CSS references, theme metadata and relevant portfolio links. All three portfolio pages retain 17 cards; case IDs match the current manifest. This does not constitute rendered visual QA or functional browser testing.
 5. Not performed: physical mobile Safari/Yandex tests, full desktop breakpoint screenshots, keyboard/VoiceOver interactions, JS runtime regression tests, CDN deployment verification.
+
+### 2026-12-25 — Stage 4 owner screenshot corrections
+- Portfolio technical tags now wrap as complete metadata tokens, without orphaned separator bullets or broken measurements.
+- Modal and zoom close controls use stable border, background and cross geometry across interaction states; keyboard focus remains visible.
+- Digital landing case imagery uses explicit dimensions and a compact horizontal thumbnail/text arrangement on mobile. The two existing case images per landing remain unchanged.
+- CSS cache versions bumped for all RU/EN/KA portfolio and digital landing pages; two visible case images now load eagerly.
+- Source-level verification only. Live Safari visual confirmation is pending owner review.
