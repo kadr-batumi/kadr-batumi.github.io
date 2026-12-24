@@ -286,3 +286,9 @@ Verified all 52 HTML files in the current Git tree. The 45 substantive pages sha
 ## 2026-12-24 — stage 3 home editorial normalization
 
 Owner accepted stage 2 and authorized stage 3 for home pages only. Updated RU/EN/KA home service presentation into two editorial sections: six print categories and two design/development categories, preserving all eight card images, labels, URLs and descriptions. Cards now use unboxed image-led surfaces and restrained hover underlines; no new marketing claims or dependencies. Refined existing hero headline measure, copy rhythm and icon hover without changing title, banner, SEO or seasonal behavior. Updated home-only CSS versions to `home-shared-2.css?v=2` and `home-shared-5.css?v=2`. Changes are scoped to the three home pages and their shared home CSS; no catalog, basket, portfolio or landing CSS was edited. Browser and Safari visual verification is still pending. Stop for owner visual acceptance before any further redesign.
+
+## 2026-12-24 — mobile browser theme and portfolio navigation
+
+- Added the existing burgundy `theme-color` (`#6A0E0E`) to pages missing it, including portfolio, service landing pages and legal pages, in RU/EN/KA. No SEO URLs or business content changed.
+- Added localized Portfolio links to desktop and mobile menus on the eight service landing pages and basket for each language. Existing home/catalog navigation and contact links retained.
+- The Safari bottom toolbar is browser-controlled: `theme-color` is a hint and does not guarantee a burgundy or transparent toolbar. Manual testing in Yandex Browser and Safari is pending.
