@@ -6,6 +6,10 @@ Read and follow [DESIGN_GUIDELINES.md](DESIGN_GUIDELINES.md) before every design
 
 Current status (2026-12-24): owner accepted stage 2 and authorized stage 3 home editorial normalization. Stage 3 source changes are committed for RU/EN/KA home pages; visual acceptance is pending. Do not extend the redesign to portfolio, catalog, landing pages or a subsequent stage without owner approval. Preserve all approved constraints and perform real-device QA before claiming browser acceptance.
 
+
+## Stage 4 status (2026-12-25)
+Owner authorized Stage 4 (portfolio, digital services, print services) after accepting Stage 3. Source edits are committed to main in all three locales; **visual acceptance remains pending**. See DESIGN_GUIDELINES.md Stage 4 and CHANGELOG.md. Do not proceed to Stage 5 without new approval. No prices, analytics, legal documents, SEO URLs, seasonal decorations, assets or calculators were intentionally modified.
+
 ## Current status — owner acceptance, 2026-12-11
 
 **Main technical refactoring: COMPLETE. Price reconciliation: ACCEPTED AND CLOSED. Operating mode: maintenance.**
