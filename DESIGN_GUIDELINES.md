@@ -86,3 +86,9 @@ Scope: targeted normalization, not a redesign. Approved tokens were defined in `
 - Image-led service links have no additional card border or background; their image crops and text remain intact. Fine horizontal rules divide disciplines. Avoid extra nested containers.
 - Stage 3 home CSS versions: `home-shared-2.css?v=2` and `home-shared-5.css?v=2`. Test long Georgian words at 320px and image/card alignment at 390/430/768/1440px.
 - No publication or Safari visual verification is claimed. Stop for owner visual acceptance.
+
+## Stage 4 implementation (2026-12-25, pending owner visual acceptance)
+- Portfolio: a scoped final layer in `portfolio.css` prioritizes existing square project imagery, removes cover borders, aligns caption spacing and typography, and presents technical tags as quiet inline metadata. All 17 existing projects and image assets remain unchanged; existing filtering, dialogs and `?project=` logic remain untouched. Portfolio pages use `portfolio.css?v=11`.
+- Digital landing pages: `stage4-services.css` and localized inline HTML case links to manifest-backed projects on web development, graphic design and QR-menu. The QR-menu example explicitly describes a *printed* menu with QR code, not a delivered digital QR-menu implementation. All links preserve language and project ID.
+- Print landing pages: `stage4-print.css` refines the existing hero, editorial headings, spacing and dividers. Prices, tables, images, controls and order sections remain unchanged.
+- RU/EN/KA source checks: 17 portfolio cards in each locale; selected digital case IDs exist in the existing manifest; 27 target HTML pages reference the appropriate styles and share the burgundy theme metadata. Live browser visual QA, CSS computed cascade, keyboard/VoiceOver and mobile Safari testing have not been performed.
