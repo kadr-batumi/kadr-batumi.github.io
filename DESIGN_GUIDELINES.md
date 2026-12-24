@@ -1,0 +1,61 @@
+# KADR Design Guidelines
+
+Status: mandatory for all future visual/UI changes. Owner-approved first-stage visual normalization, 2026-12-24.
+
+## Purpose and scope
+Preserve KADR's established paper-and-burgundy identity. Apply editorial typography, Swiss composition (clear grid, deliberate alignment, visual hierarchy, restrained ornament), and consistent interaction patterns. This document is a review standard, **not authorization for a redesign or bulk CSS migration**.
+
+## Existing identity
+- Keep the existing Georgia serif display headings and the current system-ui body typography unless a separate visual comparison and owner approval authorize a change.
+- Existing colors already present in the source: primary ink/burgundy `#521c20` (legacy `#481819`, `#551e20`), paper `#f5eddf`, light surface `#fcf8ef`, borders `#cdbba5`; existing contextual colors remain until individually reviewed. These are **reference tokens**, not a mandate to replace all legacy values.
+- Do not introduce colors without checking the actual existing palette and contrast. Avoid neon glow and gratuitous glassmorphism, gradients, or shadow effects. Brand-justified seasonal decorations may remain.
+- Use authentic KADR projects, actual UI and printed work. No invented client logos, testimonials, performance figures, business metrics, or outcomes.
+
+## Proposed design tokens (for new or individually approved components)
+```css
+:root {
+  --kadr-ink: #521c20;
+  --kadr-paper: #f5eddf;
+  --kadr-surface: #fcf8ef;
+  --kadr-border: #cdbba5;
+  --kadr-radius-xs: 4px;
+  --kadr-radius-sm: 8px;
+  --kadr-radius-md: 12px;
+  --kadr-space-1: 4px;
+  --kadr-space-2: 8px;
+  --kadr-space-3: 12px;
+  --kadr-space-4: 16px;
+  --kadr-space-6: 24px;
+  --kadr-space-8: 32px;
+  --kadr-space-12: 48px;
+  --kadr-space-16: 64px;
+  --kadr-border-subtle: 1px solid var(--kadr-border);
+  --kadr-shadow-overlay: 0 8px 24px #48181920;
+  --kadr-motion-fast: 150ms;
+  --kadr-motion-base: 200ms;
+  --kadr-motion-slow: 250ms;
+}
+```
+These values document approved candidates. Do **not** inject the block globally or replace existing CSS mechanically. Validate contrast and computed styles first.
+
+## Typography and layout
+- Display: Georgia serif; body and controls: existing system-ui. Preserve current brand hierarchy.
+- Define component roles before implementing: display/H1, H2, H3, body, lead, label, caption, price. Prefer responsive `clamp()` for large headings, comfortable line height, readable text measures, and intentional letter spacing.
+- Align elements to an explicit responsive grid, consistent baselines and spacing scale. Prefer purposeful asymmetry over arbitrary decorative balance.
+- Avoid nesting cards inside cards, excessive badges and redundant icons. Icons should communicate an action or category, not fill empty space.
+- Radius guidance: 4px for small controls, 8px for secondary surfaces, 12px for larger surfaces. Exceptions (circular icon controls, pill chips, existing product images) require a documented functional or brand reason.
+- Prefer borders and spacing to shadows. Use a restrained overlay shadow only where depth clarifies layering.
+
+## Interaction and accessibility
+- Distinct hover, active, focus-visible and disabled states. Hover should not be the only affordance; disabled states must remain legible.
+- Keyboard focus must be clearly visible via `:focus-visible`, with sufficient contrast; do not indiscriminately suppress outlines. Avoid focus rings after normal pointer clicks.
+- Target mobile touch areas of at least 44 × 44 CSS px without enlarging icons unnecessarily. Keep sufficient spacing between adjacent targets.
+- Respect `prefers-reduced-motion` for CSS and JavaScript animation. Use 150–250ms for routine transitions; any continuous decorative animation must be justified and pausable or reduced.
+- Mobile-first; validate Safari on iPhone, keyboard interaction, dialogs, dropdowns, safe areas and reduced motion. Static inspection alone is not browser QA.
+
+## Localization and release safety
+- RU, EN and KA must remain visually and functionally consistent; test long translations and Georgian text wrapping.
+- Keep URLs, canonical/hreflang, sitemap, metadata, legal pages, calculators, tariffs, commerce behavior and seasonal expiry dates unchanged unless separately authorized.
+- Do not bulk-delete CSS overrides. Determine computed cascade, reason for the override, and effect on each language and breakpoint first.
+- Before changing UI: capture current state, scope the smallest change, check keyboard/mobile/reduced motion and all three languages, and report limitations honestly.
+- Stage 1 authorization is limited to this standard, opaque non-blurred header with identical geometry/sticky/menu/garland, and confirmed accessibility corrections. Stop for owner acceptance before broader visual normalization.
