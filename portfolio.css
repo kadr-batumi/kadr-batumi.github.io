@@ -98,3 +98,19 @@
 .portfolio-tags span{border:0;background:transparent;padding:2px 0;border-radius:0;color:#79645a}
 .portfolio-tags span+span::before{content:"·";margin:0 9px;color:#a48d79}
 @media(max-width:600px){.portfolio-main{padding-inline:16px}.portfolio-grid{column-gap:14px;row-gap:26px}.portfolio-card span{padding-top:9px;font-size:14px}.portfolio-filters{justify-content:flex-start}}
+
+/* Owner review fixes: technical metadata breaks between tokens, never within one. */
+.portfolio-tags{display:flex;flex-wrap:wrap;align-items:baseline;column-gap:14px;row-gap:7px;margin:14px 0 18px;padding-top:14px}
+.portfolio-tags span{display:inline-block;flex:0 0 auto;max-width:100%;white-space:nowrap;overflow-wrap:normal;word-break:normal;hyphens:none;line-height:1.45;font-size:12px;padding:0;border:0;background:transparent;color:#79645a}
+.portfolio-tags span+span::before{content:none}
+/* Stable close icon geometry through zoom open/close, pointer and keyboard focus. */
+.portfolio-dialog .portfolio-close,.portfolio-zoom>button,
+.portfolio-dialog .portfolio-close:hover,.portfolio-zoom>button:hover,
+.portfolio-dialog .portfolio-close:active,.portfolio-zoom>button:active,
+.portfolio-dialog .portfolio-close:focus,.portfolio-zoom>button:focus,
+.portfolio-dialog .portfolio-close:focus-visible,.portfolio-zoom>button:focus-visible{
+ border:1px solid #521c20!important;outline:0!important;outline-offset:0!important;box-shadow:none!important;background:#fcf8ef!important;color:#521c20!important;transform:none!important;transition:none!important;
+}
+.portfolio-dialog .portfolio-close:focus-visible,.portfolio-zoom>button:focus-visible{outline:2px solid #521c20!important;outline-offset:3px!important}
+.portfolio-dialog .portfolio-close::before,.portfolio-dialog .portfolio-close::after,
+.portfolio-zoom>button::before,.portfolio-zoom>button::after{width:14px!important;height:1.5px!important;left:50%!important;top:50%!important;background:currentColor!important;border:0!important;clip-path:none!important}
