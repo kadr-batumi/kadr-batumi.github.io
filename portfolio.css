@@ -31,6 +31,10 @@
 .portfolio-dialog .portfolio-close:active,.portfolio-zoom>button:active{background:#fcf8ef;box-shadow:none;transform:none}
 .portfolio-dialog .portfolio-close:focus:not(:focus-visible),.portfolio-zoom>button:focus:not(:focus-visible){outline:none;box-shadow:none}
 .portfolio-dialog .portfolio-close:focus-visible,.portfolio-zoom>button:focus-visible{outline:2px solid #521c20;outline-offset:3px}
+/* Native dialog focus after showModal()/close() must never outline the entire panel. */
+.portfolio-dialog:focus,.portfolio-dialog:focus-visible,.portfolio-zoom:focus,.portfolio-zoom:focus-visible{outline:none;box-shadow:none}
+/* Pointer focus restoration on iOS can match :focus-visible. Only keyboard focus gets a ring. */
+.portfolio-pointer-input .portfolio-close:focus-visible,.portfolio-pointer-input.portfolio-zoom>button:focus-visible{outline:none;outline-offset:0;box-shadow:none}
 .portfolio-next{background:#fcf8ef;box-shadow:none;-webkit-tap-highlight-color:transparent}
 .portfolio-next:focus-visible{outline:2px solid #521c20;outline-offset:2px}
 .portfolio-zoom{width:min(calc(100% - 28px),900px);max-height:88dvh;padding:12px 14px 14px;overflow:hidden;box-sizing:border-box}
