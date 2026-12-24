@@ -1,0 +1,13 @@
+/* Stage 4: restrained print-service composition. No changes to product controls or tariffs. */
+.landing>.crumb{margin-bottom:clamp(22px,3vw,34px)}
+.lp-hero{gap:clamp(22px,3.4vw,44px)}
+.lp-hero h1{font-family:Georgia,serif;font-weight:400;letter-spacing:-.025em;line-height:1.13}
+.lp-hero img{display:block;width:100%;aspect-ratio:3/2;object-fit:cover;border:0;border-radius:8px;box-shadow:none;filter:none}
+.lp-hero p{max-width:58ch;line-height:1.65}
+.lp-section{margin-top:clamp(34px,4.5vw,56px)}
+.lp-section>h2,.lp-section>.kadr-currency-heading h2{font-family:Georgia,serif;font-weight:400;letter-spacing:-.015em}
+.lp-description{border-top:1px solid #cdbba5;padding-top:24px}
+.lp-description>p{max-width:70ch}
+.lp-table-wrap{box-shadow:none;filter:none}
+.lp-faq{border-top:1px solid #cdbba5;padding-top:24px}
+@media(max-width:700px){.lp-hero{gap:20px}.lp-section{margin-top:36px}.lp-description,.lp-faq{padding-top:20px}}
