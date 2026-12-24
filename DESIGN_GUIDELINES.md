@@ -79,3 +79,10 @@ Scope: targeted normalization, not a redesign. Approved tokens were defined in `
 - No confirmed source-level RU/EN/KA mismatch in the revised catalog dialog, portfolio modal, filters, or legal language controls. The existing RU-only homepage portfolio stylesheet load was already present and does not create a modal on that page; not altered in this limited fix.
 - The primary domain and stylesheet were unreachable through the available web tool; publication, Safari, visual comparison and computed cascade remain unverified. Manual iPhone checklist is in `TECHNICAL_BACKLOG.md`.
 - Stage 3 remains blocked pending owner approval.
+
+### Stage 3 home editorial treatment (2026-12-24)
+- Keep existing hero H1, hero banner, Georgia, paper/burgundy palette and winter decorations. Balance text by measure and spacing; no slogans, badges or invented figures.
+- Home services: one heading for all services, followed by two typographic division labels and eight original links: six print, two digital. Use 3-column print and 2-column digital grids on wide screens; both use 2 columns on narrow screens.
+- Image-led service links have no additional card border or background; their image crops and text remain intact. Fine horizontal rules divide disciplines. Avoid extra nested containers.
+- Stage 3 home CSS versions: `home-shared-2.css?v=2` and `home-shared-5.css?v=2`. Test long Georgian words at 320px and image/card alignment at 390/430/768/1440px.
+- No publication or Safari visual verification is claimed. Stop for owner visual acceptance.

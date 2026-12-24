@@ -4,7 +4,7 @@
 
 Read and follow [DESIGN_GUIDELINES.md](DESIGN_GUIDELINES.md) before every design, CSS, component, visual interaction, copy, or new-page change. It is the authoritative KADR visual standard; preserve the existing brand, Georgia, paper/burgundy palette, mobile/Safari behavior, RU/EN/KA consistency and accessibility. Design tokens are guidance for new or explicitly reviewed components, not authorization for bulk replacement. Never invent metrics or projects. Do not alter prices, legal documents, SEO/URLs, seasonal expiry or business logic as a side effect.
 
-Current status (2026-12-24): stages 1 and 2 were provisionally accepted; stage 2 technical verification completed in source. Do not start stage 3 without explicit owner approval. Preserve all approved constraints and perform real-device QA before claiming browser acceptance.
+Current status (2026-12-24): owner accepted stage 2 and authorized stage 3 home editorial normalization. Stage 3 source changes are committed for RU/EN/KA home pages; visual acceptance is pending. Do not extend the redesign to portfolio, catalog, landing pages or a subsequent stage without owner approval. Preserve all approved constraints and perform real-device QA before claiming browser acceptance.
 
 ## Current status — owner acceptance, 2026-12-11
 

@@ -32,3 +32,7 @@ After CDN refresh, test RU/EN/KA at 320/390/430px and, where possible, tablet 76
 7. Enable iOS Reduce Motion; verify seasonal motion and navigation. If a hardware keyboard is available, Tab through modal controls and verify a visible focus state.
 
 The web tool could not fetch `https://kadr.services/` or `/style.css?v=36`; this is an inspection limitation, not evidence of a production outage. Do not mark live CSS or Safari as tested until independently confirmed.
+
+## Stage 3 home visual acceptance (2026-12-24)
+
+Check `/`, `/en/`, `/ka/` at 320, 390, 430, 768 and 1440px: hero H1 wrapping, image balance, copy measure, seasonal garland/snow, icon focus, section spacing, six print links in the first group, two digital links in the second group, image crops, 2-column mobile grids, CTA and footer. Verify Georgian wrapping and no horizontal scroll. Use keyboard Tab and iOS Reduce Motion when possible. Live publication and browser rendering remain unverified.
