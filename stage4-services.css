@@ -11,3 +11,10 @@
 .lp-case:focus-visible{outline:2px solid #521c20;outline-offset:5px}
 .lp-case-more{display:inline-flex;align-items:center;min-height:44px;margin-top:16px;color:#521c20;text-underline-offset:4px}
 @media(max-width:600px){.lp-case-list{gap:16px}.lp-case strong{font-size:14px}.lp-case span{font-size:13px}}
+
+/* Mobile visual acceptance fixes: keep examples compact regardless of inherited landing image rules. */
+.lp-cases .lp-case-list{align-items:start}
+.lp-cases .lp-case{display:grid;grid-template-columns:minmax(0,1fr);align-content:start;gap:0;min-height:0}
+.lp-cases .lp-case img{display:block!important;width:100%!important;height:auto!important;max-height:none!important;aspect-ratio:1/1!important;object-fit:cover!important;object-position:center!important;align-self:start;flex:none}
+.lp-cases .lp-case strong{margin-top:10px}
+@media(max-width:600px){.lp-cases .lp-case-list{grid-template-columns:1fr;gap:18px}.lp-cases .lp-case{grid-template-columns:112px minmax(0,1fr);column-gap:14px;align-items:center;border-bottom:1px solid #cdbba5;padding-bottom:18px}.lp-cases .lp-case img{grid-row:1/3;width:112px!important;height:112px!important;aspect-ratio:1!important;object-fit:cover!important;border-radius:6px}.lp-cases .lp-case strong{grid-column:2;grid-row:1;margin:0 0 3px;align-self:end}.lp-cases .lp-case span{grid-column:2;grid-row:2;align-self:start}.lp-cases .lp-case-more{margin-top:10px}}
