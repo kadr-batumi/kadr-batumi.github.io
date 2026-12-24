@@ -71,3 +71,11 @@ Scope: targeted normalization, not a redesign. Approved tokens were defined in `
 - Preserved deliberately: site hero geometry, grid columns, image assets, portfolio data, typography (Georgia/system-ui), seasonal gradients and animation, overlay depth shadows, cart totals and product selection.
 - Not yet validated in a real browser: computed cascade at 320/390/430/768/1440px, mobile Safari, contrast and live CDN publication. A manual visual QA pass is required before calling this complete.
 - Future work: review other legacy overrides only after inspecting computed styles; do not replace them automatically.
+
+### Stage 2 closing technical check (2026-12-24)
+
+- Inspected the full Git tree (52 HTML files). 27 service/legal pages had stale shared CSS query strings; aligned them to `style.css?v=36` and `legal.css?v=2`. The other 18 styled pages were already current; 7 redirect/verification shells do not load these styles.
+- `--kadr-*` tokens are isolated from legacy `--ink`/`--line` and are applied only to reviewed selectors. No new `!important`, generic global selectors, or duplicate rule blocks were introduced by this closing correction.
+- No confirmed source-level RU/EN/KA mismatch in the revised catalog dialog, portfolio modal, filters, or legal language controls. The existing RU-only homepage portfolio stylesheet load was already present and does not create a modal on that page; not altered in this limited fix.
+- The primary domain and stylesheet were unreachable through the available web tool; publication, Safari, visual comparison and computed cascade remain unverified. Manual iPhone checklist is in `TECHNICAL_BACKLOG.md`.
+- Stage 3 remains blocked pending owner approval.

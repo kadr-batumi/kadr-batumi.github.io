@@ -178,3 +178,7 @@ Commercial offers end 2027-01-01 00:00: products.js kadrSeasonalActive and S12/S
 ## 2026-12-20 — legal documents update completed
 The RU/EN/KA terms, privacy and personal-data documents were updated and accepted by a final technical and content audit. The public site is hosted primarily on Cloudflare Pages; GitHub Pages remains an active backup host. All nine legal pages were verified live against the committed content, with Cloudflare email obfuscation treated as an expected delivery-layer transformation. No prices, commercial pages, design, calculators or functionality were changed. Remaining follow-up items are maintained in `TECHNICAL_BACKLOG.md`.
 
+
+## 2026-12-24 — stage 2 CSS cache consistency verification
+
+Verified all 52 HTML files in the current Git tree. The 45 substantive pages share `style.css?v=36` and `legal.css?v=2` after repairing 27 previously stale service/legal pages. The other 7 HTML files are redirect/verification shells without these styles. Existing component-specific versions remain `business-cards.css?v=7` and `portfolio.css?v=10` where loaded. No changes to prices, copy, SEO, JavaScript, seasonal expiry or visual layout. Token variables are `--kadr-*` namespaced; existing legacy selectors and `!important` overrides were not mass-refactored. Live `kadr.services` HTML and CSS could not be retrieved by the available web tool, and Safari/computed-style QA remains pending. The third stage is not authorized.

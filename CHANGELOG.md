@@ -278,3 +278,7 @@ Updated visible hero heading and copy in RU/EN/KA to distinguish local printing 
 - Updated RU, EN and KA privacy policies to disclose Cloudflare Pages as the primary host and GitHub Pages as the active backup host.
 - Recorded completion of the legal-document update and final audit in README and HANDOFF.
 - Added `TECHNICAL_BACKLOG.md` for follow-up work intentionally outside this legal-document change.
+
+## 2026-12-24 — stage 2 CSS cache consistency verification
+
+Verified all 52 HTML files in the current Git tree. The 45 substantive pages share `style.css?v=36` and `legal.css?v=2` after repairing 27 previously stale service/legal pages. The other 7 HTML files are redirect/verification shells without these styles. Existing component-specific versions remain `business-cards.css?v=7` and `portfolio.css?v=10` where loaded. No changes to prices, copy, SEO, JavaScript, seasonal expiry or visual layout. Token variables are `--kadr-*` namespaced; existing legacy selectors and `!important` overrides were not mass-refactored. Live `kadr.services` HTML and CSS could not be retrieved by the available web tool, and Safari/computed-style QA remains pending. The third stage is not authorized.
