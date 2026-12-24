@@ -1,5 +1,11 @@
 # KADR — maintenance guide
 
+## Mandatory visual design standard (owner-approved, 2026-12-24)
+
+Read and follow [DESIGN_GUIDELINES.md](DESIGN_GUIDELINES.md) before every design, CSS, component, visual interaction, copy, or new-page change. It is the authoritative KADR visual standard; preserve the existing brand, Georgia, paper/burgundy palette, mobile/Safari behavior, RU/EN/KA consistency and accessibility. Design tokens are guidance for new or explicitly reviewed components, not authorization for bulk replacement. Never invent metrics or projects. Do not alter prices, legal documents, SEO/URLs, seasonal expiry or business logic as a side effect.
+
+Current authorization: stage 1 only (documentation, opaque header without glassmorphism, confirmed accessibility corrections). Stop for owner visual acceptance before wider visual normalization.
+
 ## Current status — owner acceptance, 2026-12-11
 
 **Main technical refactoring: COMPLETE. Price reconciliation: ACCEPTED AND CLOSED. Operating mode: maintenance.**
