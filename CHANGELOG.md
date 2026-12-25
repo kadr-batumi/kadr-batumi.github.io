@@ -312,3 +312,10 @@ Owner accepted stage 2 and authorized stage 3 for home pages only. Updated RU/EN
 - Digital landing case imagery uses explicit dimensions and a compact horizontal thumbnail/text arrangement on mobile. The two existing case images per landing remain unchanged.
 - CSS cache versions bumped for all RU/EN/KA portfolio and digital landing pages; two visible case images now load eagerly.
 - Source-level verification only. Live Safari visual confirmation is pending owner review.
+
+## 2026-12-25 — Unified commercial landing navigation
+- Standardized the related-services section on all 24 landing pages (8 services × RU/EN/KA): consistent heading, three localized linked rows, and preserved catalog/home actions.
+- Replaced repeated 'Real projects' heading plus link with a single localized portfolio CTA on nine digital-service pages.
+- Added scoped styles in stage4-services.css?v=3 and loaded the stylesheet on print-service pages.
+- No changes to pricing, checkout, copy outside these navigation blocks, legal text, SEO metadata, images or analytics.
+- Source-level checks confirmed the expected navigation and CSS reference on 24/24 pages; real-device browser and production cache verification remain pending.
