@@ -1,3 +1,13 @@
+## Final Anti-Slop acceptance checks (2026-12-25)
+Status: Stage 4 accepted; Stage 5 cancelled; final project sign-off pending. This is a testing backlog, not authorization to redesign or edit copy.
+- P1 verification gap: on real iPhone Safari test portfolio dialog → photo zoom → close → return focus; verify no double close rings, blue dialog outline, size jump, clipped technical tags or background scroll leak.
+- P1 verification gap: on RU/EN/KA test catalog calculator, quantities, cart persistence, totals and WhatsApp checkout preview without sending; consent accept/reject/revoke and GA4 consent gating.
+- P2 verification gap: browser widths 320/375/390/430/768/1024/1440/1920; overflow, table readability, navigation, keyboard focus-visible, contrast, reduced motion and modal geometry.
+- P2 verification gap: published CSS/JS cache consistency, internal links, canonical/hreflang, sitemap, robots, llms, JSON-LD, analytics and noindex basket; verify live Cloudflare deployment separately from main commits.
+- P2 verification gap: run Lighthouse in a browser for mobile/desktop, record actual scores and LCP/CLS/INP only if measured. Inspect missing images, lazy loading and network failures.
+- P2 seasonal check: confirm promotions expire at 2027-01-01 00:00 Asia/Tbilisi and decorative expiry remains unchanged; do not disable early.
+- Pre-existing separate issue: image GPS metadata review requires its own authorization; do not modify assets in this audit.
+
 # Technical backlog
 
 ## Legal documents follow-up, 2026-12-20
