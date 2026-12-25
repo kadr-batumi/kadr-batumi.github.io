@@ -1,3 +1,6 @@
+## 2026-12-25 — Final Anti-Slop handoff
+Owner accepted Stage 4 and cancelled Stage 5 editorial changes. Preserve existing copy, prices, approved visual patterns and all RU/EN/KA content. Current task: final technical regression review and documentation, not a redesign. The final acceptance gate is still open. The source-only inspection cannot establish Safari rendering, actual checkout/WhatsApp behavior, GA4 delivery, Lighthouse scores or production deployment. Check these manually before closure; see TECHNICAL_BACKLOG.md. Do not claim tests that were not run.
+
 # KADR WEB — handoff
 
 ## 2026-12-19 — international starting prices (maintenance)
