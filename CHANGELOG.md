@@ -1,3 +1,8 @@
+## 2026-12-25 — Final Anti-Slop technical handoff (documentation only)
+- Owner accepted Stage 4; cancelled Stage 5 copy editing. Existing texts, translations and approved UI are frozen as the maintenance baseline.
+- Updated existing maintenance documents without modifying HTML, CSS, JavaScript, prices, legal text, SEO, assets or seasonal behavior.
+- Final browser/device regression, live deployment verification and Lighthouse are not represented as completed; owner acceptance remains pending.
+
 ## 2026-12-20 — Primary domain migration
 
 - Switch public absolute URLs to https://kadr.services across localized HTML, sitemap, robots and llms. Preserve paths, prices, design and functionality. Legacy GitHub Pages remains available; HTTP redirects and search console migration require separate verification.
