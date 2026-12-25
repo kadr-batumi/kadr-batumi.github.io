@@ -1,3 +1,6 @@
+## Final Anti-Slop maintenance status (2026-12-25)
+Stage 4 is owner-approved; Stage 5 text editing is cancelled. Preserve all current copy and translations. The approved UI and DESIGN_GUIDELINES.md are binding for future changes. Final technical acceptance remains with the owner. Do not treat old 'Stage 4 pending' / 'Stage 5 awaiting authorization' statements below as current instructions. Audit and fix only reproducible, unambiguous defects; no redesign, bulk CSS refactor, commercial/SEO/legal changes or speculative browser-test claims. Work on main only when explicitly tasked.
+
 # KADR — maintenance guide
 
 ## Mandatory visual design standard (owner-approved, 2026-12-24)
