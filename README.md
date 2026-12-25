@@ -1,3 +1,6 @@
+## 2026-12-25 — Anti-Slop final maintenance status
+Stage 4 visually accepted by owner; Stage 5 copy editing cancelled. Existing texts and translations stay unchanged. DESIGN_GUIDELINES.md is the mandatory UI baseline, AGENTS.md the maintenance procedure. Final technical audit is source-limited until actual browser/device checks can be performed; final project closure requires owner acceptance. Do not mistake historical test results for new execution.
+
 # kadr-batumi.github.io
 
 ## 2026-12-19 — international starting prices (maintenance)
