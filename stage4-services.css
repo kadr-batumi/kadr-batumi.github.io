@@ -18,3 +18,16 @@
 .lp-cases .lp-case img{display:block!important;width:100%!important;height:auto!important;max-height:none!important;aspect-ratio:1/1!important;object-fit:cover!important;object-position:center!important;align-self:start;flex:none}
 .lp-cases .lp-case strong{margin-top:10px}
 @media(max-width:600px){.lp-cases .lp-case-list{grid-template-columns:1fr;gap:18px}.lp-cases .lp-case{grid-template-columns:112px minmax(0,1fr);column-gap:14px;align-items:center;border-bottom:1px solid #cdbba5;padding-bottom:18px}.lp-cases .lp-case img{grid-row:1/3;width:112px!important;height:112px!important;aspect-ratio:1!important;object-fit:cover!important;border-radius:6px}.lp-cases .lp-case strong{grid-column:2;grid-row:1;margin:0 0 3px;align-self:end}.lp-cases .lp-case span{grid-column:2;grid-row:2;align-self:start}.lp-cases .lp-case-more{margin-top:10px}}
+
+/* Unified landing-page portfolio action and related-service navigation (owner-approved). */
+.landing .lp-cases{padding-top:24px;padding-bottom:24px}
+.landing .lp-cases .lp-case-more{display:inline-flex;align-items:center;justify-content:center;box-sizing:border-box;min-height:44px;margin:0;padding:11px 18px;border:1px solid #521c20;border-radius:12px;background:#521c20;color:#fcf8ef;text-decoration:none;font:inherit;line-height:1.35;transition:background-color .15s ease,border-color .15s ease}
+.landing .lp-cases .lp-case-more:hover{background:#481819;border-color:#481819}
+.landing .lp-cases .lp-case-more:active{background:#381316}
+.landing .lp-cases .lp-case-more:focus-visible{outline:2px solid #521c20;outline-offset:3px}
+.landing .lp-end .lp-related{display:grid;gap:0;margin:0 0 20px}
+.landing .lp-end .lp-related a{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:44px;padding:11px 0;border-bottom:1px solid #cdbba5;color:#521c20;text-decoration:none;line-height:1.35}
+.landing .lp-end .lp-related a::after{content:'↗';font-size:1.05em;flex:none}
+.landing .lp-end .lp-related a:hover{text-decoration:underline;text-underline-offset:4px}
+.landing .lp-end .lp-related a:focus-visible{outline:2px solid #521c20;outline-offset:3px}
+@media(prefers-reduced-motion:reduce){.landing .lp-cases .lp-case-more{transition:none}}
