@@ -1,3 +1,7 @@
+## Canonical URL correction (2026-12-26)
+
+Owner confirmed Cloudflare redirects `/catalog.html` to `/catalog` and `/terms.html` to `/terms`. Updated only confirmed root canonical references in sitemap, llms.txt and technical head metadata/JSON-LD. Other .html paths, including EN/KA, were not independently HTTP-verified and remain unchanged. Source files retain .html filenames for GitHub Pages compatibility. No visible content, UI, legal body, analytics, robots or navigation changed. Live HTTP status, alternate-language redirects and deployment still require verification.
+
 ## SEO / GEO technical normalization (2026-12-26)
 
 Scope approved by owner: metadata-only and public llms.txt changes; no visible copy, design, prices, cart, legal pages, analytics, robots or seasonal changes.

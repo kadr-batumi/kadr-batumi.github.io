@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns:xhtml="http://www.w3.org/1999/xhtml" xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 <url><loc>https://kadr.services/</loc></url>
-<url><loc>https://kadr.services/catalog.html</loc></url>
+<url><loc>https://kadr.services/catalog</loc></url>
 <url><loc>https://kadr.services/print-documents/</loc></url>
 <url><loc>https://kadr.services/en/</loc></url>
 <url><loc>https://kadr.services/ka/</loc></url>
@@ -15,7 +15,7 @@
 <url><loc>https://kadr.services/ka/terms.html</loc></url>
 <url><loc>https://kadr.services/ka/privacy.html</loc></url>
 <url><loc>https://kadr.services/ka/personal-data.html</loc></url>
-<url><loc>https://kadr.services/terms.html</loc></url>
+<url><loc>https://kadr.services/terms</loc></url>
 <url><loc>https://kadr.services/privacy.html</loc></url>
 <url><loc>https://kadr.services/personal-data.html</loc></url>
 <url><loc>https://kadr.services/photo-printing/</loc><xhtml:link rel="alternate" hreflang="ru" href="https://kadr.services/photo-printing/"/><xhtml:link rel="alternate" hreflang="en" href="https://kadr.services/en/photo-printing/"/><xhtml:link rel="alternate" hreflang="ka" href="https://kadr.services/ka/photo-printing/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://kadr.services/photo-printing/"/></url>
