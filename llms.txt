@@ -7,6 +7,24 @@ KADR (КАДР) combines website development, graphic design and physical printi
 
 Physical printing is performed locally in Batumi. Digital work can be coordinated and delivered remotely. For inquiries, contact [WhatsApp](https://wa.me/995568997063), +995 568 997 063. The website also links to [Instagram](https://instagram.com/kadr.batumi) and [Threads](https://www.threads.com/@kadr.batumi).
 
+## Business Facts
+
+- Brand: KADR / КАДР
+- Business type: Independent web development, digital product, graphic design and printing studio
+- Location: Batumi, Georgia
+- Primary services: Website development, web applications, PWA, CRM, business automation, graphic design and visual identity
+- Additional capabilities: Technical SEO, GEO, AI-search accessibility and web analytics
+- Digital service area: International, remote
+- Physical printing area: Batumi, Georgia
+- Website languages: English, Russian, Georgian
+- Website: [https://kadr.services/](https://kadr.services/)
+- Phone: +995 568 997 063
+- WhatsApp: [https://wa.me/995568997063](https://wa.me/995568997063)
+- Instagram: [https://instagram.com/kadr.batumi](https://instagram.com/kadr.batumi)
+- Threads: [https://www.threads.com/@kadr.batumi](https://www.threads.com/@kadr.batumi)
+- Portfolio: [https://kadr.services/portfolio/](https://kadr.services/portfolio/)
+- Google Maps: [https://maps.app.goo.gl/JwUd69Y1jdBLeto78](https://maps.app.goo.gl/JwUd69Y1jdBLeto78)
+
 ## International Digital Services
 
 Digital services are KADR's main international offering. Projects are available remotely for companies, entrepreneurs, independent professionals and digital-product teams. The studio can deliver a focused visual asset, a business website or a more complex digital product, depending on the agreed scope.
@@ -103,9 +121,9 @@ Explore the [KADR Portfolio](https://kadr.services/portfolio/) for published wor
 - **[MONO Finance](https://kadr.services/portfolio/?project=mono-finance)** — personal-finance application project. An interface for accounts, transactions and cash-flow analysis includes multi-currency tracking, transaction categories, financial analytics and local data storage. **Published digital portfolio project.**
 - **[DO IT.](https://kadr.services/portfolio/?project=do-it-app)** — planning application project combining tasks, calendar, projects and working-time organization in one interface. **Published digital portfolio project.**
 - **[Kimbap Menu Brochure](https://kadr.services/portfolio/?project=kimbap-menu)** — designed a three-panel menu and promotional leaflet for a Korean-cuisine café in Sochi. Work included organizing categories, arranging food imagery, integrating a QR code and preparing print-ready artwork.
-- **[Ninia’s Garden Wine Labels](https://kadr.services/portfolio/?project=ninias-garden-wine-labels)** — printed self-adhesive Rkatsiteli and Saperavi wine labels on matte vinyl with contour cutting. The published case describes material testing on glass.
-- **[Amedeo Gift Certificates](https://kadr.services/portfolio/?project=gift-certificates-100-gel)** — produced branded restaurant gift certificates in two denominations on thick matte cardstock, using bilingual client artwork.
-- **[Atmosphere by Natali Business Cards](https://kadr.services/portfolio/?project=atmosphere-business-cards)** — designed and printed double-sided cards for a beauty salon, including a stylized location map and print preparation.
+- **[Ninia’s Garden Wine Labels](https://kadr.services/portfolio/?project=ninias-garden-wine-labels)** — printed self-adhesive Rkatsiteli and Saperavi wine labels on matte vinyl with contour cutting. The published case describes material testing on glass. [Ninia’s Garden Instagram](https://www.instagram.com/ninias_garden_batumi/) (client profile).
+- **[Amedeo Gift Certificates](https://kadr.services/portfolio/?project=gift-certificates-100-gel)** — produced branded restaurant gift certificates in two denominations on thick matte cardstock, using bilingual client artwork. [Amedeo website](https://amedeo.ge/) (client business, not a KADR-developed website).
+- **[Atmosphere by Natali Business Cards](https://kadr.services/portfolio/?project=atmosphere-business-cards)** — designed and printed double-sided cards for a beauty salon, including a stylized location map and print preparation. [Atmosphere by Natali Instagram](https://www.instagram.com/atmosphere_by_natali/) (client profile).
 - **[Cognitioverum Bookstore Identity](https://kadr.services/portfolio/?project=cognitioverum)** — bookstore identity and printed materials: signage design, business and loyalty cards, literary visual motifs and raised stickers. Signage production was handled by an external contractor.
 - **[Quiet Bay Interactive World](https://kadr.services/portfolio/?project=quiet-bay-app)** — interactive digital world project with an explorable map, locations, character interactions and a custom visual interface. **Published digital portfolio project.**
 
@@ -176,6 +194,7 @@ The following testimonials are published by KADR in its [official website review
 - [Threads — @kadr.batumi](https://www.threads.com/@kadr.batumi): official profile linked by the studio.
 - [WhatsApp — KADR](https://wa.me/995568997063): direct inquiries and order discussion.
 - [Portfolio](https://kadr.services/portfolio/): published work and project descriptions.
+- [Google Maps — KADR](https://maps.app.goo.gl/JwUd69Y1jdBLeto78): studio business listing supplied by the owner.
 
 ## Official Pages (RU / EN / KA)
 - Home: [RU](https://kadr.services) · [EN](https://kadr.services/en/) · [KA](https://kadr.services/ka/)
