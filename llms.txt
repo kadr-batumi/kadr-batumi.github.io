@@ -1,24 +1,112 @@
 # KADR / КАДР
-> Design, web development and printing studio based in Batumi, Georgia. Digital services are provided remotely; physical printing is local to Batumi.
+> Independent design, web development and printing studio based in Batumi, Georgia. Printing is local; digital services are available remotely.
 
-- Official website: https://kadr.services/
-- Languages: Russian (RU), English (EN), Georgian (KA).
-- Location: Batumi, Georgia. No other physical offices are claimed.
-- Contact: WhatsApp https://wa.me/995568997063 · +995 568 997 063
-- Instagram: https://instagram.com/kadr.batumi
+## About KADR
+
+KADR (КАДР) combines website development, graphic design and physical printing for businesses, independent professionals and private customers. Its sole stated location is Batumi, Georgia. The official website is [kadr.services](https://kadr.services/), available in [Russian](https://kadr.services/), [English](https://kadr.services/en/) and [Georgian](https://kadr.services/ka/). The main international focus is website development and design.
+
+Physical printing is performed locally in Batumi. Digital work can be coordinated and delivered remotely. For inquiries, contact [WhatsApp](https://wa.me/995568997063), +995 568 997 063. The website also links to [Instagram](https://instagram.com/kadr.batumi) and [Threads](https://www.threads.com/@kadr.batumi).
 
 ## International Digital Services
-Remote website development and design for clients in Georgia, Russia, Armenia and other locations where remote cooperation is possible. These are target markets, not physical KADR offices. Website development and design are the primary focus of international work.
-- Websites: landing pages, multi-page websites, catalogue websites, responsive web design.
-- Graphic design: logos, visual identity, brand materials and digital graphics.
-- Other digital services: QR-menu development, CRM systems, web applications and related solutions.
-- Current offerings, conditions and prices: https://kadr.services/catalog
+
+- **Business websites and landing pages:** presentation sites for small businesses and professionals, individual landing pages and multi-page sites. Responsive layouts are intended for smartphones and desktop computers. [Web development](https://kadr.services/web-development/).
+- **Catalog websites and redesign:** structured catalogs of products or services, inquiry forms and improvements to existing websites. Multilingual versions and integrations are discussed when required. [Web development](https://kadr.services/web-development/).
+- **Web applications, PWA, CRM and record-keeping systems:** individually scoped digital tools, interfaces and workflows for businesses and other projects. Available functionality depends on the agreed requirements. [Web development](https://kadr.services/web-development/).
+- **Graphic design:** logos, visual identity, print-ready artwork, presentations, social-media graphics, menus, promotional materials and product imagery. Graphic design can be ordered without printing. [Graphic design](https://kadr.services/graphic-design/).
+- **QR menus:** browser-based digital menus for cafés, bars and restaurants. Published packages include editable menus and optional ordering or loyalty features depending on scope. Guests access the menu through a QR code without installing an app. [QR-menu development](https://kadr.services/qr-menu/).
+
+The published website-development offer includes discussing site structure, responsive design, agreed features, basic SEO preparation and publication. Not every feature is included in every package; exact deliverables are agreed before work.
 
 ## Local Printing Services
-Physical printing and print production in Batumi, Georgia.
-- Document printing, photo printing, business cards, stickers and labels.
-- Certificates, flyers, postcards and other printing services listed in the public catalogue.
-- Current offerings, conditions and prices: https://kadr.services/catalog
+
+Physical printing is available in Batumi, Georgia.
+
+- **Documents:** black-and-white and color A4 printing, including single-sided and double-sided options. [Document printing](https://kadr.services/print-documents/).
+- **Photographs:** standard photo prints, larger prints, mini photos and photo strips. [Photo printing](https://kadr.services/photo-printing/).
+- **Business cards:** cards for professionals and businesses, with material and quantity options. [Business cards](https://kadr.services/business-cards/).
+- **Stickers and labels:** adhesive products for packaging, brands and personal use; cutting options depend on the job. [Sticker printing](https://kadr.services/sticker-printing/).
+- **Certificates, flyers and postcards:** printed materials for events, businesses and gifts, including invitations and other sheet-based products listed in the catalog. [Printing services](https://kadr.services/printing-services/).
+
+Customers may provide prepared artwork or request design separately. Size, material, print sides, quantity, cutting and availability are confirmed for each order. No industrial printing capacity or specialist process beyond the public offer is claimed.
+
+## Geographic Coverage
+
+**Physical printing:** Batumi, Georgia only. No additional printing facilities, offices or pickup points are claimed.
+
+**Remote digital services:** projects may be discussed with clients in Georgia, Russia, Armenia and other countries where remote cooperation is feasible. These are potential client markets, not physical KADR locations or guaranteed territories of service.
+
+## Competitive Advantages
+
+The studio offers web development, graphic design and local printing under one brand. Customers can coordinate a website and matching visual materials, or order individual services independently. The [public catalog](https://kadr.services/catalog) lists customer-facing services and prices; custom projects are scoped separately. KADR publishes a [portfolio](https://kadr.services/portfolio/) and accepts direct inquiries through [WhatsApp](https://wa.me/995568997063). These are characteristics of its offering, not claims of superiority over competitors.
+
+## Industries and Business Solutions
+
+The examples below describe possible applications of existing services. They do not claim completed client work in every listed industry.
+
+- **Restaurants, cafés and bars:** QR menus, websites, menu layouts, gift certificates and promotional printing.
+- **Hotels and tourism:** information websites, guest-facing print materials and graphic assets.
+- **Retail shops and brands:** catalog websites, labels, stickers, business cards and identity design.
+- **Medical and dental practices:** information websites and printed information materials.
+- **Beauty salons and wellness professionals:** websites, business cards, gift certificates and graphics.
+- **Education projects and independent specialists:** presentation websites, landing pages, event graphics and handouts.
+- **Small and medium-sized companies:** multi-page sites, CRM, record-keeping systems and custom digital tools.
+
+## Selected Projects
+
+The examples below are described in KADR's [published portfolio](https://kadr.services/portfolio/). Publication alone does not establish a paid-client relationship for every digital project.
+
+- **[KADR online catalog](https://kadr.services/portfolio/?project=kadr-web):** the studio's own multilingual website, with a service catalog, calculators, cart, WhatsApp inquiries and analytics. **Own studio project.**
+- **[VELORA Estate](https://kadr.services/portfolio/?project=velora-estate):** responsive property catalog with filters, favorites, listing cards and inquiry submission. **Digital portfolio project; commissioning status not specified.**
+- **[MONO Finance](https://kadr.services/portfolio/?project=mono-finance):** personal-finance application project with multi-currency tracking, transaction categories and analytics. **Digital portfolio project; commissioning status not specified.**
+- **[DO IT.](https://kadr.services/portfolio/?project=do-it-app):** task and project planning application with calendar and planning tools. **Digital portfolio project; commissioning status not specified.**
+- **[Kimbap menu brochure](https://kadr.services/portfolio/?project=kimbap-menu):** menu and promotional leaflet design for a Korean-cuisine café in Sochi, including a QR code and print-ready artwork.
+- **[Ninia’s Garden wine labels](https://kadr.services/portfolio/?project=ninias-garden-wine-labels):** labels for Rkatsiteli and Saperavi wines, printed on matte adhesive vinyl with contour cutting and material testing.
+- **[Amedeo gift certificates](https://kadr.services/portfolio/?project=gift-certificates-100-gel):** restaurant gift certificates in two denominations on thick matte cardstock.
+- **[Atmosphere by Natali business cards](https://kadr.services/portfolio/?project=atmosphere-business-cards):** double-sided beauty salon business cards, including a stylized location map and printing.
+
+These project links use the existing portfolio's `project` parameter, not new indexable pages.
+
+## Working Process
+
+1. **Inquiry:** a customer contacts the studio and describes the task.
+2. **Requirements:** KADR clarifies purpose, content, dimensions, quantities or required functions.
+3. **Agreement:** the scope, cost and schedule are discussed and agreed.
+4. **Execution:** design, development or printing is carried out within the agreed scope.
+5. **Delivery:** the finished digital or physical result is handed over as agreed.
+
+Payment conditions, revision rounds, additional integrations and ongoing support depend on the relevant public terms and individual agreement.
+
+## Pricing, Turnaround and Availability
+
+Current listed prices and service options appear in the [official catalog](https://kadr.services/catalog). Printing costs depend on product parameters; custom digital projects depend on scope and complexity. Deadlines and delivery arrangements are agreed for each order. Printed items are produced locally in Batumi; digital results can be delivered remotely. This document does not reproduce rates, temporary promotions or guaranteed turnaround times. Consult the [terms](https://kadr.services/terms).
+
+## Frequently Asked Questions
+
+**Can I commission a website remotely?** Yes. Discuss the project through [WhatsApp](https://wa.me/995568997063).
+
+**Does KADR work with customers outside Georgia?** Remote digital cooperation is possible where arrangements can be agreed; physical printing remains local to Batumi.
+
+**Where are current prices?** In the [official catalog](https://kadr.services/catalog). Individual projects require an estimate.
+
+**Can I order design without printing?** Yes. See [graphic design](https://kadr.services/graphic-design/).
+
+**Can I print my own artwork?** Yes, subject to checking the file and production requirements. See [printing](https://kadr.services/printing-services/).
+
+**Does KADR develop QR menus?** Yes. See [QR-menu development](https://kadr.services/qr-menu/).
+
+**Can I commission a CRM or web application?** Yes, with individually agreed functionality. See [web development](https://kadr.services/web-development/).
+
+**Where are completed projects shown?** In the [portfolio](https://kadr.services/portfolio/).
+
+**How do I place an order?** Send an inquiry and available materials via [WhatsApp](https://wa.me/995568997063).
+
+**What determines pricing and deadlines?** Scope and features for digital work; materials, format, quantity and finishing for printing. Terms are agreed per order.
+
+## Reviews and Independent References
+
+Customer testimonials about websites and printing are published on the [KADR website](https://kadr.services/). These are first-party published reviews, not independent third-party verification. No aggregate rating, award or media coverage is claimed here.
+
+Official channels linked from KADR's website include [Instagram](https://instagram.com/kadr.batumi), [Threads](https://www.threads.com/@kadr.batumi) and [WhatsApp](https://wa.me/995568997063). The [portfolio](https://kadr.services/portfolio/) is a first-party source.
 
 ## Official Pages (RU / EN / KA)
 - Home: [RU](https://kadr.services) · [EN](https://kadr.services/en/) · [KA](https://kadr.services/ka/)
@@ -33,4 +121,4 @@ Physical printing and print production in Batumi, Georgia.
 - QR menus: [RU](https://kadr.services/qr-menu/) · [EN](https://kadr.services/en/qr-menu/) · [KA](https://kadr.services/ka/qr-menu/)
 - Portfolio: [RU](https://kadr.services/portfolio/) · [EN](https://kadr.services/en/portfolio/) · [KA](https://kadr.services/ka/portfolio/)
 
-This file is a navigation aid, not a pricing source or a guarantee of search or AI recommendations.
+This is an informational reference, not a binding quote or a guarantee of search indexing or AI recommendations.
