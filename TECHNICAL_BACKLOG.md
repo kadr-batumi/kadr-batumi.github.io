@@ -1,3 +1,7 @@
+## Final canonical URL alignment (2026-12-26)
+
+Owner manually verified HTTP redirects from all remaining 10 published .html URLs to extensionless final URLs: /en/catalog, /ka/catalog, /en/terms, /ka/terms, /privacy, /en/privacy, /ka/privacy, /personal-data, /en/personal-data and /ka/personal-data. The root /catalog and /terms redirects were previously owner-confirmed. Technical URL references in HTML head metadata and JSON-LD, sitemap.xml and llms.txt were normalized to these 12 extensionless URLs. HTML filenames, visible HTML body, UI, legal content, prices, scripts, navigation, robots and analytics were not changed. Reserved GitHub Pages files remain .html; the clean URLs are Cloudflare canonical targets, and GitHub Pages fallback compatibility is not independently HTTP-tested. No live HTTP or deployment status was independently verified during this change.
+
 ## Canonical URL correction (2026-12-26)
 
 Owner confirmed Cloudflare redirects `/catalog.html` to `/catalog` and `/terms.html` to `/terms`. Updated only confirmed root canonical references in sitemap, llms.txt and technical head metadata/JSON-LD. Other .html paths, including EN/KA, were not independently HTTP-verified and remain unchanged. Source files retain .html filenames for GitHub Pages compatibility. No visible content, UI, legal body, analytics, robots or navigation changed. Live HTTP status, alternate-language redirects and deployment still require verification.

@@ -22,7 +22,7 @@ Physical printing and print production in Batumi, Georgia.
 
 ## Official Pages (RU / EN / KA)
 - Home: [RU](https://kadr.services) · [EN](https://kadr.services/en/) · [KA](https://kadr.services/ka/)
-- Catalog: [RU](https://kadr.services/catalog) · [EN](https://kadr.services/en/catalog.html) · [KA](https://kadr.services/ka/catalog.html)
+- Catalog: [RU](https://kadr.services/catalog) · [EN](https://kadr.services/en/catalog) · [KA](https://kadr.services/ka/catalog)
 - Document printing: [RU](https://kadr.services/print-documents/) · [EN](https://kadr.services/en/print-documents/) · [KA](https://kadr.services/ka/print-documents/)
 - Photo printing: [RU](https://kadr.services/photo-printing/) · [EN](https://kadr.services/en/photo-printing/) · [KA](https://kadr.services/ka/photo-printing/)
 - Business cards: [RU](https://kadr.services/business-cards/) · [EN](https://kadr.services/en/business-cards/) · [KA](https://kadr.services/ka/business-cards/)
