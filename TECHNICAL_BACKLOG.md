@@ -1,3 +1,15 @@
+## SEO / GEO technical normalization (2026-12-26)
+
+Scope approved by owner: metadata-only and public llms.txt changes; no visible copy, design, prices, cart, legal pages, analytics, robots or seasonal changes.
+
+- llms.txt: concise RU/EN/KA links for existing home, catalog, eight commercial service landings and portfolio; separates Batumi printing from remote digital work. No price duplication. Public Instagram and WhatsApp retained; Threads and Google Maps ownership/redirect verification pending, so they were not asserted as verified identities.
+- Home and catalog JSON-LD (RU/EN/KA): stable Organization @id https://kadr.services/#organization; removed misleading city-only areaServed from mixed local/digital organization; added contactPoint, description, knowsAbout and hasOfferCatalog reference. Catalog OfferCatalog uses a shared @id.
+- Web development, graphic design and QR-menu JSON-LD (RU/EN/KA): unique localized Service @id; provider references the single Organization; removed Batumi-only areaServed. No unverified country-level areaServed claims were added. Print Service areas remain Batumi.
+- Canonical, hreflang, x-default, sitemap, og:url, robots and .html URLs unchanged: live HTTP and Cloudflare redirect verification unavailable. Do not normalize URL formats until actual redirect targets and backup GitHub Pages behavior are verified.
+- Metadata titles/descriptions for digital pages remain Batumi-oriented and match current visible page positioning. Revising them to international-only claims without visible copy alignment could be misleading; requires owner decision under no-visible-copy constraint.
+- Portfolio/review JS delivery remains unchanged pending owner approval for architecture work.
+- Deployment, live HTTP status/Content-Type, real crawler access, full binary/EXIF scan, and Rich Results Test require independent checks. Git source validation is not live verification.
+
 ## Final Anti-Slop acceptance checks (2026-12-25)
 Status: Stage 4 accepted; Stage 5 cancelled; final project sign-off pending. This is a testing backlog, not authorization to redesign or edit copy.
 - P1 verification gap: on real iPhone Safari test portfolio dialog → photo zoom → close → return focus; verify no double close rings, blue dialog outline, size jump, clipped technical tags or background scroll leak.
