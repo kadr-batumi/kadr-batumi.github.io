@@ -1,52 +1,36 @@
 # KADR / КАДР
+> Design, web development and printing studio based in Batumi, Georgia. Digital services are provided remotely; physical printing is local to Batumi.
 
-> Printing, graphic design and web development studio serving Batumi, Georgia. Website languages: Russian, English and Georgian.
+- Official website: https://kadr.services/
+- Languages: Russian (RU), English (EN), Georgian (KA).
+- Location: Batumi, Georgia. No other physical offices are claimed.
+- Contact: WhatsApp https://wa.me/995568997063 · +995 568 997 063
+- Instagram: https://instagram.com/kadr.batumi
 
-Contact: WhatsApp +995 568 997 063 (https://wa.me/995568997063); Instagram https://instagram.com/kadr.batumi
+## International Digital Services
+Remote website development and design for clients in Georgia, Russia, Armenia and other locations where remote cooperation is possible. These are target markets, not physical KADR offices. Website development and design are the primary focus of international work.
+- Websites: landing pages, multi-page websites, catalogue websites, responsive web design.
+- Graphic design: logos, visual identity, brand materials and digital graphics.
+- Other digital services: QR-menu development, CRM systems, web applications and related solutions.
+- Current offerings, conditions and prices: https://kadr.services/catalog.html
 
-## Catalogs
-- [Russian](https://kadr.services/catalog.html)
-- [English](https://kadr.services/en/catalog.html)
-- [Georgian](https://kadr.services/ka/catalog.html)
+## Local Printing Services
+Physical printing and print production in Batumi, Georgia.
+- Document printing, photo printing, business cards, stickers and labels.
+- Certificates, flyers, postcards and other printing services listed in the public catalogue.
+- Current offerings, conditions and prices: https://kadr.services/catalog.html
 
-## Services
-- [Document printing](https://kadr.services/print-documents/)
-- [Document printing EN](https://kadr.services/en/print-documents/)
-- [Document printing KA](https://kadr.services/ka/print-documents/)
+## Official Pages (RU / EN / KA)
+- Home: [RU](https://kadr.services) · [EN](https://kadr.services/en/) · [KA](https://kadr.services/ka/)
+- Catalog: [RU](https://kadr.services/catalog.html) · [EN](https://kadr.services/en/catalog.html) · [KA](https://kadr.services/ka/catalog.html)
+- Document printing: [RU](https://kadr.services/print-documents/) · [EN](https://kadr.services/en/print-documents/) · [KA](https://kadr.services/ka/print-documents/)
+- Photo printing: [RU](https://kadr.services/photo-printing/) · [EN](https://kadr.services/en/photo-printing/) · [KA](https://kadr.services/ka/photo-printing/)
+- Business cards: [RU](https://kadr.services/business-cards/) · [EN](https://kadr.services/en/business-cards/) · [KA](https://kadr.services/ka/business-cards/)
+- Stickers: [RU](https://kadr.services/sticker-printing/) · [EN](https://kadr.services/en/sticker-printing/) · [KA](https://kadr.services/ka/sticker-printing/)
+- Printing services: [RU](https://kadr.services/printing-services/) · [EN](https://kadr.services/en/printing-services/) · [KA](https://kadr.services/ka/printing-services/)
+- Web development: [RU](https://kadr.services/web-development/) · [EN](https://kadr.services/en/web-development/) · [KA](https://kadr.services/ka/web-development/)
+- Graphic design: [RU](https://kadr.services/graphic-design/) · [EN](https://kadr.services/en/graphic-design/) · [KA](https://kadr.services/ka/graphic-design/)
+- QR menus: [RU](https://kadr.services/qr-menu/) · [EN](https://kadr.services/en/qr-menu/) · [KA](https://kadr.services/ka/qr-menu/)
+- Portfolio: [RU](https://kadr.services/portfolio/) · [EN](https://kadr.services/en/portfolio/) · [KA](https://kadr.services/ka/portfolio/)
 
-Catalogs cover photo printing, stickers, business cards, print collateral, graphic design, websites, apps and QR menus. Client prices are in GEL; consult the catalog for current rates, quantities and conditions. Custom work requires a quote. Orders are confirmed via WhatsApp.
-
-## Photo printing
-- [Photo printing RU](https://kadr.services/photo-printing/)
-- [Photo printing EN](https://kadr.services/en/photo-printing/)
-- [Photo printing KA](https://kadr.services/ka/photo-printing/)
-
-## Sticker printing
-- [Sticker printing RU](https://kadr.services/sticker-printing/)
-- [Sticker printing EN](https://kadr.services/en/sticker-printing/)
-- [Sticker printing KA](https://kadr.services/ka/sticker-printing/)
-
-## Business card printing
-- [Business cards RU](https://kadr.services/business-cards/)
-- [Business cards EN](https://kadr.services/en/business-cards/)
-- [Business cards KA](https://kadr.services/ka/business-cards/)
-
-## Printing services
-- [Printing services RU](https://kadr.services/printing-services/)
-- [Printing services EN](https://kadr.services/en/printing-services/)
-- [Printing services KA](https://kadr.services/ka/printing-services/)
-
-## Web development
-- https://kadr.services/web-development/
-- https://kadr.services/en/web-development/
-- https://kadr.services/ka/web-development/
-
-## Graphic design
-- [Graphic design RU](https://kadr.services/graphic-design/)
-- [Graphic design EN](https://kadr.services/en/graphic-design/)
-- [Graphic design KA](https://kadr.services/ka/graphic-design/)
-
-## QR menu development
-- [QR menu development RU](https://kadr.services/qr-menu/)
-- [QR menu development EN](https://kadr.services/en/qr-menu/)
-- [QR menu development KA](https://kadr.services/ka/qr-menu/)
+This file is a navigation aid, not a pricing source or a guarantee of search or AI recommendations.
